@@ -1,0 +1,50 @@
+---
+title: "BioGenies moves to the Bioinformatics Center 📦"
+description: "We packed up at Centrum Futuri, moved the heaviest load in one trip thanks to Mariia and Jarek’s mom, and set up our new office at the Bioinformatics Center."
+date: "10/30/2026"
+categories:
+  - Team
+author: "BioGenies Lab"
+image: "../fig/posts/2026_10_30/moving-day-elevator.jpg"
+lightbox: true
+---
+
+On **30 October 2026**, we moved out of **Centrum Futuri** and into the brand-new **Bioinformatics Center**. Here’s how we went from stacks of monitor boxes to a new office with a blue sofa and a proper coffee corner. ☕
+
+## Packing up at Centrum Futuri
+
+The day before the big move, we boxed up the monitors, rolled up the posters and discovered just how much tea we’d been keeping in the office. Before long, the desks were covered in boxes and the bags were ready for the lift.
+
+::: {layout-ncol=2}
+![Boxes and bags starting to pile up at Centrum Futuri](../fig/posts/2026_10_30/packing-desks.jpg)
+
+![The old office packed up](../fig/posts/2026_10_30/packed-office.jpg)
+:::
+
+**Mariia** did a lot of the work. We joked that peaceful times had made our men weak. The lift, at least, held up its end of the bargain. 😄
+
+![Mariias selfie in a lift](../fig/posts/2026_10_30/packing-elevator.jpg){width=560px}
+
+## Two cars, one trip
+
+On 30 October, it was time for the heaviest stuff. **Mariia and Jarek’s mom** each brought a car, and between the two cars we fit everything we’d come to collect. **One trip** was all it took. Huge thanks to both of you for making it happen! 💚
+
+![Mariia and Jareks mom in a lift packed with boxes](../fig/posts/2026_10_30/moving-day-elevator.jpg){width=560px}
+
+## Settling in at the Bioinformatics Center
+
+The first photos from the new office show bare desks, a blue sofa and a row of bags waiting to be unpacked.
+
+::: {layout-ncol=2}
+![Michałs desk and blue sofa in his new office](../fig/posts/2026_10_30/new-office-sofa-before.jpg)
+
+![Bags and boxes started to lined up in the new office](../fig/posts/2026_10_30/new-office-boxes.jpg)
+:::
+
+By **3 November**, the monitors were on the desks, the printer had found a spot and the coffee machine and kettle had their own corner. If you drop by, there’s a blue sofa and plenty of tea.
+
+::: {layout-ncol=2}
+![Desks with monitors set up and a coffee machine and kettle in peasants room](../fig/posts/2026_10_30/new-office-desks.jpg)
+
+![Michałs luxurious room](../fig/posts/2026_10_30/new-office-sofa-after.jpg)
+:::

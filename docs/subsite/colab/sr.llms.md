@@ -4,7 +4,7 @@ Academic CV and research profile of Stefan Rödiger, a BioGenies collaborator.
 
 ## Publications
 
-118 publications listed · most recent first
+117 publications listed · most recent first
 
 [Streptavidin–biotin immobilization enhances functional miRNA hybridization compared with direct EDC/amine coupling on multiplex microbeads](https://doi.org/10.1038/s41598-026-68714-0)
 
@@ -42,7 +42,7 @@ Authorship: last, corresponding
 
 <https://doi.org/10.1177/23523689261464452>
 
-Earlier publications (115)
+Earlier publications (114)
 
 2026 3
 
@@ -52,7 +52,7 @@ bioRxiv (Cold Spring Harbor Laboratory) · 2026-04-13
 
 Authors & citation details
 
-Wim Trypsteen, Matthijs Vynck, Alexandra S. Whale, Stefan Rödiger, David Dobnik, Alexandra Bogožalec Košir, Mojca Milavec, Mikael Kubista, Michael Walter Pfaffl, Young‐Kyung Bae, Stephen Andrew Bustin, Megan H. Cleveland, Alfonso De Falco, Denise M. O’Sullivan, Alison S. Devonshire, Carole A. Foy, Stephanie I. Fraley, David Gleerup, Hua‐Jun He, Jan Hellemans, Guro Elisabeth Lind, David Porco, Erica L. Romsos, Olivier Thas, Daniela Drandi, Valérie Taly, Marie de Tayrac, Jim F. Huggett, Jo Vandesompele, Ward De Spiegelaere
+Wim Trypsteen, Matthijs Vynck, Alexandra S. Whale, Stefan Rödiger, David Dobnik, Alexandra Bogožalec Košir, Mojca Milavec, Mikael Kubista, Michael Walter Pfaffl, Young‐Kyung Bae, Stephen Andrew Bustin, Megan H. Cleveland, Alfonso De Falco, Amin Forootan, Denise M. O’Sullivan, Alison S. Devonshire, Carole A. Foy, Stephanie I. Fraley, Stephanie I. Fraley, David Gleerup, Hua‐Jun He, Jan Hellemans, Guro Elisabeth Lind, David Porco, Erica L. Romsos, Olivier Thas, Daniela Drandi, Valérie Taly, Marie de Tayrac, Jim F. Huggett, Jo Vandesompele, Ward De Spiegelaere
 
 Authorship: coauthor
 
@@ -126,7 +126,7 @@ Scientific Reports · 2025-07-01
 
 Authors & citation details
 
-Roei Tulchinsky, Yehuda Shovman, Milena Tocut, Tima Davidson, Abdullah Nasser, Stefan Rödiger, Peter Schierack, Howard Amital, Dirk Roggenbuck, Yehuda Shoenfeld, Yehuda Shoenfeld, Ora Shovman
+Roei Tulchinsky, Yehuda Shovman, Milena Tocut, Tima Davidson, Abdullah Nasser, Stefan Rödiger, Peter Schierack, Howard Amital, Dirk Roggenbuck, Yehuda Shoenfeld, Ora Shovman
 
 Authorship: coauthor
 
@@ -134,7 +134,7 @@ Authorship: coauthor
 
 [MIQE 2.0: Revision of the Minimum Information for Publication of Quantitative Real-Time PCR Experiments Guidelines](https://doi.org/10.1093/clinchem/hvaf043)
 
-Clinical Chemistry · 2025-04-07
+Clinical Chemistry · 2025-04-24
 
 Authors & citation details
 
@@ -150,7 +150,7 @@ Poultry Science · 2025-03-23
 
 Authors & citation details
 
-Muhammad Moman Khan, Muhammad Ahmed Mushtaq, Muhammad Suleman, Rizwan Aslam, Mashkoor Mohsin, Stefan Rödiger, Yasra Sarwar, Peter Schierack, Aamir Ali
+Muhammad Moman Khan, Muhammad Ahmed Mushtaq, Muhammad Suleman, Muhammad Suleman, Muhammad Suleman, Muhammad Suleman, Rizwan Aslam, Mashkoor Mohsin, Stefan Rödiger, Yasra Sarwar, Peter Schierack, Aamir Ali
 
 Authorship: coauthor
 
@@ -170,13 +170,13 @@ Authorship: first, corresponding
 
 2024 9
 
-[Scientific reasoning driven by influential data: resuscitate dfstat !](https://doi.org/10.1101/2024.10.30.621016)
+[Scientific reasoning driven by influential data: resuscitate dfstat!](https://doi.org/10.1101/2024.10.30.621016)
 
 bioRxiv (Cold Spring Harbor Laboratory) · 2024-10-30
 
 Authors & citation details
 
-Andrej‐Nikolai Spiess, Stefan Rödiger, Matthias Schaks, Michał Jan Burdukiewicz, Joel Tellinghuisen
+Andrej‐Nikolai Spiess, Stefan Rödiger, Matthias Schaks, Michał Burdukiewicz, Joel Tellinghuisen
 
 Authorship: coauthor
 
@@ -248,7 +248,7 @@ Computational and Structural Biotechnology Journal · 2024-04-30
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -272,7 +272,7 @@ European Urology · 2024-03-01
 
 Authors & citation details
 
-Stefan Rödiger, Mandy Sowa, Peter Schierack, Kerstin Junker, Dirk Roggenbuck
+Abdullah Nasser, Stefan Rödiger, Mandy Sowa, Peter Schierack, Kerstin Junker, Dirk Roggenbuck
 
 Authorship: coauthor
 
@@ -348,7 +348,7 @@ Briefings in Bioinformatics · 2022-08-21
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -360,7 +360,7 @@ The Journal of Open Source Software · 2022-08-21
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Благодатских Константин Александрович, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Konstantin А. Blagodatskikh, Stefan Rödiger
 
 Authorship: last
 
@@ -384,7 +384,7 @@ Science & Justice · 2022-06-07
 
 Authors & citation details
 
-Thomas Fischer, Martina Marchetti‐Deschmann, Ana Cristina Almeida Assis, Michal Levin‐Elad, Manuel Algarra, Marko Barac, Iva Bogdanović Radović, Flavio Cicconi, Britt S. R. Claes, Nunzianda Frascione, Sony George, Alexandra Guedes, Cameron Heaton, Ron M. A. Heeren, V. Lazic, José Luis Lerma, Martin Nosko, Ilze Oshina, A. Palucci, Aleksandra Pawlaczyk, Kristýna Pospíšková, Marcel de Puit, Mimoza M. Ristova, Francesco Saverio Romolo, Ivo Šafařı́k, Zdravko Siketić, Jānis Spīgulis, M. I. Szynkowska, Andrei M. Tsiatsiuyeu, Lorna A. Dawson, Stefan Rödiger, Simona Francese
+Thomas Fischer, Martina Marchetti‐Deschmann, Ana Cristina Almeida Assis, Michal Levin‐Elad, Manuel Algarra, Marko Barac, Iva Bogdanović Radović, Flavio Cicconi, Britt S. R. Claes, Nunzianda Frascione, Sony George, Alexandra Guedes, Cameron Heaton, Ron M. A. Heeren, V. Lazic, José Luis Lerma, Martin Nosko, Ilze Oshina, A. Palucci, Aleksandra Pawlaczyk, Kristýna Pospíšková, Marcel de Puit, Mimoza M. Ristova, Francesco Saverio Romolo, Ivo Šafařík, Zdravko Siketić, Jānis Spīgulis, M. I. Szynkowska, Andrei M. Tsiatsiuyeu, Lorna A. Dawson, Stefan Rödiger, Simona Francese
 
 Authorship: coauthor
 
@@ -401,6 +401,18 @@ Malgorzata Czarnecka, Stefan Rödiger, Katja Hanack
 Authorship: coauthor
 
 <https://doi.org/10.3390/ijms23116275>
+
+[Initiative on \#4openScienceStandsForUkraine scientists and students](https://doi.org/10.1051/fopen/2022007)
+
+4open · 2022-05-18
+
+Authors & citation details
+
+Björn L.D.M. Brücher, Björn Brembs, Detlef Klaus Bartsch, Ronald M. Przygodzki, Romain‐Daniel Gosselin, Marjan Slak Rupnik, Valentin Calu, Christof Birkenmaier, Oliver Hayden, Annette Schmidt, Elias Mandela, Hubert J. Stein, Cesar Restrepo, Rainer Ullrich Pliquett, Björn Petersen, Lúcio Lara Santos, Amir Szold, Mesut Tez, Franco Roviello, Paolo Macrì, Michael A. Scherer, Boris Pasche, Karol Połom, Stefan Wesarg, Bruno Zilberstein, І. А. Кryvoruchko, І. А. Кryvoruchko, José Manuel Correia da Costa, Giuseppe R. Nigri, Volkmar Weissig, Sergio Ralon, Mohammad Kermansaravi, Masaharu Seno, Michael Baum, Jan L. A. Voskuil, Yoav Mintz, Stefan Rödiger, Gudrun Schueler, Hartmut Kühn, Paolo Delrio, Grzegorz T. Wallner, Pentti A. Nieminen, David G. Armstrong, Martin Schlegel, Martin Daumer, Vahur Ööpik, Raimund J.C. Araujo, José Florencio F. Lapeña, Georgios Anogianakis, Jochen Salber, Reshef Tenne, Ijaz S. Jamall
+
+Authorship: coauthor
+
+<https://doi.org/10.1051/fopen/2022007>
 
 [Genotyping of familial Mediterranean fever gene (MEFV)—Single nucleotide polymorphism—Comparison of Nanopore with conventional Sanger sequencing](https://doi.org/10.1371/journal.pone.0265622)
 
@@ -438,19 +450,7 @@ Authorship: coauthor
 
 <https://doi.org/10.1128/aem.02279-21>
 
-[Initiative on \#4openScienceStandsForUkraine scientists and students](https://doi.org/10.1051/fopen/2022007)
-
-4open · 2022-01-01
-
-Authors & citation details
-
-Björn L.D.M. Brücher, Björn Brembs, Detlef Klaus Bartsch, Ronald M. Przygodzki, Romain‐Daniel Gosselin, Marjan Slak Rupnik, Valentin Calu, Christof Birkenmaier, Oliver Hayden, Annette Schmidt, Elias Mandela, Hubert J Stein, Cesar Restrepo, Rainer Ullrich Pliquett, Björn Petersen, Lúcio Lara Santos, Amir Szold, Mesut Tez, Paolo Macrì, Michael A. Scherer, Boris Pasche, Karol Połom, Stefan Wesarg, Bruno Zilberstein, І. А. Кryvoruchko, José Manuel Correia da Costa, Giuseppe R. Nigri, Volkmar Weissig, Sergio Ralon, Mohammad Kermansaravi, Masaharu Seno, Michael Baum, Michael Baum, Michael Baum, Jan L. A. Voskuil, Yoav Mintz, Stefan Rödiger, Gudrun Schueler, Hartmut Kühn, Paolo Delrio, Grzegorz T. Wallner, Pentti A. Nieminen, David G. Armstrong, David G. Armstrong, David G. Armstrong, David G. Armstrong, Martin Schlegel, Martin Daumer, Vahur Ööpik, Raimund J.C. Araujo, José Florencio F. Lapeña, Georgios Anogianakis, Jochen Salber, Reshef Tenne, Ijaz S. Jamall
-
-Authorship: coauthor
-
-<https://doi.org/10.1051/fopen/2022007>
-
-2021 8
+2021 9
 
 [A semi-automated, isolation-free, high-throughput SARS-CoV-2 reverse transcriptase (RT) loop-mediated isothermal amplification (LAMP) test](https://doi.org/10.1038/s41598-021-00827-0)
 
@@ -482,7 +482,7 @@ Analytical Biochemistry · 2021-09-20
 
 Authors & citation details
 
-Carsten Schmidt, Uwe Schedler, Franziska Werner, Franziska Werner, Franziska Werner, Franziska Werner, Stefan Rödiger, Dirk Roggenbuck, Peter Schierack
+Carsten Schmidt, Uwe Schedler, Franziska Werner, Franziska Werner, Franziska Werner, Stefan Rödiger, Dirk Roggenbuck, Peter Schierack
 
 Authorship: coauthor
 
@@ -518,7 +518,7 @@ Annals of Translational Medicine · 2021-04-01
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Burdukiewicz
 
 Authorship: coauthor, corresponding
 
@@ -530,7 +530,7 @@ bioRxiv (Cold Spring Harbor Laboratory) · 2021-04-01
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Благодатских Константин Александрович, Jim F. Huggett, Matthew N. McCall, Peter Schierack, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Konstantin А. Blagodatskikh, Jim F. Huggett, Matthew N. McCall, Peter Schierack, Stefan Rödiger
 
 Authorship: last, corresponding
 
@@ -548,7 +548,31 @@ Authorship: coauthor
 
 <https://doi.org/10.3390/microorganisms9020372>
 
-2020 11
+[Phylogenetic Characterization and Multilocus Sequence Typing of Extended-Spectrum Beta Lactamase-Producing Escherichia coli from Food-Producing Animals, Beef, and Humans in Southwest Nigeria](https://doi.org/10.1089/mdr.2019.0397)
+
+Microbial Drug Resistance · 2021-01-01
+
+Authors & citation details
+
+Olusolabomi Jose Adefioye, Stefan Rödiger, Peter Schierack, Olugbenga Adekunle Olowe
+
+Authorship: coauthor
+
+<https://doi.org/10.1089/mdr.2019.0397>
+
+2020 10
+
+[The Digital MIQE Guidelines Update: Minimum Information for Publication of Quantitative Digital PCR Experiments for 2020](https://doi.org/10.1093/clinchem/hvaa125)
+
+Clinical Chemistry · 2020-08-01
+
+Authors & citation details
+
+Alexandra S. Whale, Ward De Spiegelaere, Wim Trypsteen, Afif M. Abdel Nour, Young‐Kyung Bae, Vladimír Beneš, Daniel G. Burke, Megan H. Cleveland, Philippe Corbisier, Alison S. Devonshire, Lianhua Dong, Daniela Drandi, Carole A. Foy, Jeremy A. Garson, Hua‐Jun He, Jan Hellemans, Mikael Kubista, Mojca Milavec, Denise M. O’Sullivan, Michael Walter Pfaffl, Stefan Rödiger, Erica L. Romsos, Valérie Taly, Andreas Untergasser, Carl T. Wittwer, Stephen Andrew Bustin, Jo Vandesompele, Jim F. Huggett
+
+Authorship: coauthor
+
+<https://doi.org/10.1093/clinchem/hvaa125>
 
 [Genomic and Phenotypic Analysis of an ESBL-Producing E. coli ST1159 Clonal Lineage From Wild Birds in Mongolia](https://doi.org/10.3389/fmicb.2020.01699)
 
@@ -562,41 +586,29 @@ Authorship: coauthor
 
 <https://doi.org/10.3389/fmicb.2020.01699>
 
+[Analysis of three-dimensional biofilms on different material surfaces](https://doi.org/10.1039/d0bm00455c)
+
+Biomaterials Science · 2020-06-21
+
+Authors & citation details
+
+Stefan Rödiger, Anne Kammel, Karin Schwibbert, Romano Weiss, Alexander Böhm, Dirk Roggenbuck, Peter Schierack
+
+Authorship: coauthor
+
+<https://doi.org/10.1039/d0bm00455c>
+
 [Proteomic Screening for Prediction and Design of Antimicrobial Peptides with AmpGram](https://doi.org/10.3390/ijms21124310)
 
 International Journal of Molecular Sciences · 2020-06-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
 
 Authorship: coauthor
 
 <https://doi.org/10.3390/ijms21124310>
-
-[The Digital MIQE Guidelines Update: Minimum Information for Publication of Quantitative Digital PCR Experiments for 2020](https://doi.org/10.1093/clinchem/hvaa125)
-
-Clinical Chemistry · 2020-06-15
-
-Authors & citation details
-
-Alexandra S. Whale, Ward De Spiegelaere, Wim Trypsteen, Afif M. Abdel Nour, Young‐Kyung Bae, Vladimı́r Beneš, Daniel G. Burke, Megan H. Cleveland, Philippe Corbisier, Alison S. Devonshire, Lianhua Dong, Daniela Drandi, Carole A. Foy, Jeremy A. Garson, Hua‐Jun He, Jan Hellemans, Mikael Kubista, Mojca Milavec, Denise M. O’Sullivan, Michael Walter Pfaffl, Stefan Rödiger, Erica L. Romsos, Valérie Taly, Andreas Untergasser, Carl T. Wittwer, Stephen Andrew Bustin, Jo Vandesompele, Jim F. Huggett
-
-Authorship: coauthor
-
-<https://doi.org/10.1093/clinchem/hvaa125>
-
-[Phylogenetic Characterization and Multilocus Sequence Typing of Extended-Spectrum Beta Lactamase-Producing Escherichia coli from Food-Producing Animals, Beef, and Humans in Southwest Nigeria](https://doi.org/10.1089/mdr.2019.0397)
-
-Microbial Drug Resistance · 2020-06-10
-
-Authors & citation details
-
-Olusolabomi Jose Adefioye, Stefan Rödiger, Peter Schierack, Olugbenga Adekunle Olowe
-
-Authorship: coauthor
-
-<https://doi.org/10.1089/mdr.2019.0397>
 
 [Multiparametrische Antikörperdetektion für die Diagnostik](https://doi.org/10.1007/s12268-020-1375-5)
 
@@ -616,13 +628,13 @@ Algal Research · 2020-04-28
 
 Authors & citation details
 
-Ronny Reimann, Michał Jan Burdukiewicz, Peter Schierack, Stefan Rödiger
+Ronny Reimann, Michał Burdukiewicz, Peter Schierack, Stefan Rödiger
 
 Authorship: last, corresponding
 
 <https://doi.org/10.1016/j.algal.2020.101908>
 
-[Lage und Zukunft des wissenschaftlichen Nachwuchses](https://doi.org/10.1007/s00287-020-01250-x)
+[Lage und Zukunft des wissenschaftlichen Nachwuchses: Eine Stellungnahme des Beirats des Wissenschaftlichen Nachwuchses (WiN) der Gesellschaft für Informatik (GI e. V.)](https://doi.org/10.1007/s00287-020-01250-x)
 
 Informatik-Spektrum · 2020-02-26
 
@@ -658,18 +670,6 @@ Authorship: last, corresponding
 
 <https://doi.org/10.1021/acs.langmuir.9b02339>
 
-[Analysis of three-dimensional biofilms on different material surfaces](https://doi.org/10.1039/d0bm00455c)
-
-Biomaterials Science · 2020-01-01
-
-Authors & citation details
-
-Stefan Rödiger, Anne Kammel, Karin Schwibbert, Romano Weiss, Alexander Böhm, Dirk Roggenbuck, Peter Schierack
-
-Authorship: coauthor
-
-<https://doi.org/10.1039/d0bm00455c>
-
 [Autoantibody testing by enzyme-linked immunosorbent assay-a case in which the solid phase decides on success and failure](https://doi.org/10.1016/j.heliyon.2020.e03270)
 
 Heliyon · 2020-01-01
@@ -690,7 +690,7 @@ Analytical and Bioanalytical Chemistry · 2019-11-01
 
 Authors & citation details
 
-Franziska Dinter, Michał Jan Burdukiewicz, Peter Schierack, Gregory Dame, Stefan Rödiger
+Franziska Dinter, Michał Burdukiewicz, Peter Schierack, Gregory Dame, Stefan Rödiger
 
 Authorship: last, corresponding
 
@@ -714,7 +714,7 @@ Scientific African · 2019-09-12
 
 Authors & citation details
 
-Olugbenga Adekunle Olowe, Olusolabomi Jose Adefioye, Titilayo Adenike Ajayeoba, Aamir Ali, Michał Jan Burdukiewicz, Stefan Rödiger, Peter Schierack
+Olugbenga Adekunle Olowe, Olusolabomi Jose Adefioye, Titilayo Adenike Ajayeoba, Aamir Ali, Michał Burdukiewicz, Stefan Rödiger, Peter Schierack
 
 Authorship: coauthor
 
@@ -752,13 +752,13 @@ Authors & citation details
 
 Youngeun Choi, Carsten Schmidt, Philip Tinnefeld, Ilko Bald, Stefan Rödiger
 
-Authorship: last
+Authorship: last, corresponding
 
 <https://doi.org/10.1038/s41598-019-41136-x>
 
 [Identification of Chitinase-3-Like Protein 1 as a Novel Neutrophil Antigenic Target in Crohn’s Disease](https://doi.org/10.1093/ecco-jcc/jjz012)
 
-Journal of Crohn s and Colitis · 2019-02-05
+Journal of Crohn s and Colitis · 2019-02-07
 
 Authors & citation details
 
@@ -836,7 +836,7 @@ Biomolecular Detection and Quantification · 2018-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Благодатских Константин Александрович, Peter Schierack, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Konstantin А. Blagodatskikh, Peter Schierack, Stefan Rödiger
 
 Authorship: last, corresponding
 
@@ -848,7 +848,7 @@ Frontiers in Microbiology · 2018-08-22
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
 
 Authorship: coauthor
 
@@ -860,7 +860,7 @@ ESMO Open · 2018-06-01
 
 Authors & citation details
 
-Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
+Mandy Sowa, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
 
 Authorship: coauthor
 
@@ -904,18 +904,6 @@ Authorship: coauthor
 
 2017 6
 
-[Integration of cardiovascular disease biomarkers in a microfluidic microbead chip](https://doi.org/10.7490/f1000research.1115161.1)
-
-2017-12-14
-
-Authors & citation details
-
-Franziska Dinter, Claudia Deutschmann, Peter Schierack, Gregory Dame, Stefan Rödiger
-
-Authorship: last, corresponding
-
-<https://doi.org/10.7490/f1000research.1115161.1>
-
 [γH2AX and related biomarker in elderly people with emphasis on diffuse large B-cell lymphoma](https://doi.org/10.7490/f1000research.1115160.1)
 
 2017-12-14
@@ -928,37 +916,49 @@ Authorship: last, corresponding
 
 <https://doi.org/10.7490/f1000research.1115160.1>
 
+[Integration of cardiovascular disease biomarkers in a microfluidic microbead chip](https://doi.org/10.7490/f1000research.1115161.1)
+
+2017-12-14
+
+Authors & citation details
+
+Franziska Dinter, Claudia Deutschmann, Peter Schierack, Gregory Dame, Stefan Rödiger
+
+Authorship: last, corresponding
+
+<https://doi.org/10.7490/f1000research.1115161.1>
+
+[Amyloidogenic motifs revealed by n-gram analysis](https://doi.org/10.1038/s41598-017-13210-9)
+
+Scientific Reports · 2017-10-11
+
+Authors & citation details
+
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
+
+Authorship: coauthor
+
+<https://doi.org/10.1038/s41598-017-13210-9>
+
 [Genotypic and Phenotypic Characteristics Associated with Biofilm Formation by Human Clinical Escherichia coli Isolates of Different Pathotypes](https://doi.org/10.1128/aem.01660-17)
 
 Applied and Environmental Microbiology · 2017-10-06
 
 Authors & citation details
 
-Alexander Böhm, Michał Jan Burdukiewicz, Aamir Ali, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
+Alexander Böhm, Michał Burdukiewicz, Aamir Ali, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
 
 Authorship: coauthor
 
 <https://doi.org/10.1128/aem.01660-17>
 
-[Amyloidogenic motifs revealed by n-gram analysis](https://doi.org/10.1038/s41598-017-13210-9)
-
-Scientific Reports · 2017-10-05
-
-Authors & citation details
-
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
-
-Authorship: coauthor
-
-<https://doi.org/10.1038/s41598-017-13210-9>
-
 [Enabling reproducible real-time quantitative PCR research: the RDML package](https://doi.org/10.1093/bioinformatics/btx528)
 
-Bioinformatics · 2017-08-24
+Bioinformatics · 2017-08-26
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Благодатских Константин Александрович
+Stefan Rödiger, Michał Burdukiewicz, Andrej‐Nikolai Spiess, Konstantin А. Blagodatskikh
 
 Authorship: first
 
@@ -976,7 +976,7 @@ Authorship: coauthor
 
 <https://doi.org/10.1007/s00604-017-2088-4>
 
-2016 15
+2016 14
 
 [System-specific periodicity in quantitative real-time polymerase chain reaction data questions threshold-based quantitation](https://doi.org/10.1038/srep38951)
 
@@ -984,7 +984,7 @@ Scientific Reports · 2016-12-13
 
 Authors & citation details
 
-Andrej‐Nikolai Spiess, Stefan Rödiger, Michał Jan Burdukiewicz, Joel Tellinghuisen
+Andrej‐Nikolai Spiess, Stefan Rödiger, Michał Burdukiewicz, Joel Tellinghuisen
 
 Authorship: coauthor
 
@@ -996,7 +996,7 @@ Journal of Cellular Biotechnology · 2016-09-12
 
 Authors & citation details
 
-Stefan Rödiger, Michael Knaut
+Stefan Rödiger, Michael Knaut, Jan‐Heiner Küpper
 
 Authorship: coauthor
 
@@ -1008,23 +1008,11 @@ Authorship: coauthor
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Paweł Mackiewicz, Małgorzata Kotulska
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Paweł Mackiewicz, Małgorzata Kotulska
 
 Authorship: coauthor
 
 <https://doi.org/10.7490/f1000research.1112970.1>
-
-[Prediction of amyloidogenicity based on the n-gram analysis](https://doi.org/10.7287/peerj.preprints.2390v1)
-
-2016-08-24
-
-Authors & citation details
-
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
-
-Authorship: coauthor
-
-<https://doi.org/10.7287/peerj.preprints.2390v1>
 
 [Prediction of amyloidogenicity based on the n-gram analysis](https://doi.org/10.7287/peerj.preprints.2390)
 
@@ -1032,7 +1020,7 @@ Authorship: coauthor
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
 
 Authorship: coauthor
 
@@ -1044,7 +1032,7 @@ Biomolecular Detection and Quantification · 2016-08-10
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Stefan Rödiger, Piotr Sobczyk, Mario Menschikowski, Peter Schierack, Paweł Mackiewicz
+Michał Burdukiewicz, Stefan Rödiger, Piotr Sobczyk, Mario Menschikowski, Peter Schierack, Paweł Mackiewicz
 
 Authorship: coauthor
 
@@ -1080,7 +1068,7 @@ Authorship: first, corresponding
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Annika Reddig, Dirk Reinhold, Peter Schierack, Dirk Roggenbuck, Stefan Rödiger
+Michał Burdukiewicz, Annika Reddig, Dirk Reinhold, Peter Schierack, Dirk Roggenbuck, Stefan Rödiger
 
 Authorship: last, corresponding
 
@@ -1110,6 +1098,18 @@ Authorship: last, corresponding
 
 <https://doi.org/10.7490/f1000research.1111354.1>
 
+[dpcR: an R package for the analysis of digital PCR](https://doi.org/10.7490/f1000research.1111325.1)
+
+2016-02-25
+
+Authors & citation details
+
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Peter Schierack, Stefan Rödiger
+
+Authorship: last, corresponding
+
+<https://doi.org/10.7490/f1000research.1111325.1>
+
 [Analysis of data from experimental qPCR systems with RKWard](https://doi.org/10.7490/f1000research.1111324.1)
 
 2016-02-25
@@ -1121,18 +1121,6 @@ Stefan Rödiger, Alexander Böhm, Peter Schierack, Ingolf Schimke
 Authorship: first, corresponding
 
 <https://doi.org/10.7490/f1000research.1111324.1>
-
-[dpcR: an R package for the analysis of digital PCR](https://doi.org/10.7490/f1000research.1111325.1)
-
-2016-02-25
-
-Authors & citation details
-
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Peter Schierack, Stefan Rödiger
-
-Authorship: last, corresponding
-
-<https://doi.org/10.7490/f1000research.1111325.1>
 
 [Simultaneous detection of celiac disease-specific IgA antibodies and total IgA](https://doi.org/10.1007/s13317-016-0073-2)
 
@@ -1158,11 +1146,11 @@ Authorship: coauthor
 
 <https://doi.org/10.1016/j.aca.2015.12.030>
 
-2015 6
+2015 7
 
 [Digitale PCR in der Labordiagnostik](https://doi.org/10.1007/s12268-015-0610-y)
 
-BIOspektrum · 2015-08-26
+BIOspektrum · 2015-08-27
 
 Authors & citation details
 
@@ -1178,7 +1166,7 @@ Bioinformatics · 2015-04-24
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Peter Schierack
+Stefan Rödiger, Michał Burdukiewicz, Peter Schierack
 
 Authorship: first, corresponding
 
@@ -1198,7 +1186,7 @@ Authorship: coauthor
 
 [Intestinal E scherichia coli colonization in a mallard duck population over four consecutive winter seasons](https://doi.org/10.1111/1462-2920.12807)
 
-Environmental Microbiology · 2015-02-13
+Environmental Microbiology · 2015-04-08
 
 Authors & citation details
 
@@ -1207,6 +1195,18 @@ Stefan Rödiger, Dirk Roggenbuck, Sebastian Guenther, Katharina Schaufler, Peter
 Authorship: first
 
 <https://doi.org/10.1111/1462-2920.12807>
+
+[Impact of Smoothing on Parameter Estimation in Quantitative DNA Amplification Experiments](https://doi.org/10.1373/clinchem.2014.230656)
+
+Clinical Chemistry · 2015-02-01
+
+Authors & citation details
+
+Andrej‐Nikolai Spiess, Claudia Deutschmann, Michał Burdukiewicz, Peter Schierack, Stefan Rödiger
+
+Authorship: last
+
+<https://doi.org/10.1373/clinchem.2014.230656>
 
 [Second generation analysis of antinuclear antibody (ANA) by combination of screening and confirmatory testing](https://doi.org/10.1515/cclm-2015-0083)
 
@@ -1226,25 +1226,13 @@ The R Journal · 2015-01-01
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Благодатских Константин Александрович, Michael Jahn, Peter Schierack
+Stefan Rödiger, Michał Burdukiewicz, Konstantin А. Blagodatskikh, Michael Jahn, Peter Schierack
 
 Authorship: first
 
 <https://doi.org/10.32614/rj-2015-011>
 
-2014 7
-
-[Impact of Smoothing on Parameter Estimation in Quantitative DNA Amplification Experiments](https://doi.org/10.1373/clinchem.2014.230656)
-
-Clinical Chemistry · 2014-12-05
-
-Authors & citation details
-
-Andrej‐Nikolai Spiess, Claudia Deutschmann, Michał Jan Burdukiewicz, Peter Schierack, Stefan Rödiger
-
-Authorship: last
-
-<https://doi.org/10.1373/clinchem.2014.230656>
+2014 6
 
 [Increased proteasome activator 28 gamma (PA28γ) levels are unspecific but correlate with disease activity in rheumatoid arthritis](https://doi.org/10.1186/1471-2474-15-414)
 
@@ -1296,7 +1284,7 @@ Authorship: coauthor
 
 [Nucleic acid detection based on the use of microbeads: a review](https://doi.org/10.1007/s00604-014-1243-4)
 
-Microchimica Acta · 2014-04-10
+Microchimica Acta · 2014-04-11
 
 Authors & citation details
 
@@ -1308,7 +1296,7 @@ Authorship: first
 
 [Preface to the Special Issue on PCR on chip and related technologies](https://doi.org/10.1007/s00604-014-1246-1)
 
-Microchimica Acta · 2014-04-03
+Microchimica Acta · 2014-04-04
 
 Authors & citation details
 
@@ -1319,6 +1307,18 @@ Authorship: coauthor
 <https://doi.org/10.1007/s00604-014-1246-1>
 
 2013 7
+
+[Adhesion patterns of commensal and pathogenic Escherichia coli from humans and wild animals on human and porcine epithelial cell lines](https://doi.org/10.1186/1757-4749-5-31)
+
+Gut Pathogens · 2013-11-04
+
+Authors & citation details
+
+Alexander Böhm, Stefan Rödiger, Thomas Wex, Hermann Ansorge, Dirk Roggenbuck, Peter Schierack
+
+Authorship: coauthor
+
+<https://doi.org/10.1186/1757-4749-5-31>
 
 [Adhesion of Human and Animal Escherichia coli Strains in Association with Their Virulence-Associated Genes and Phylogenetic Origins](https://doi.org/10.1128/aem.01384-13)
 
@@ -1346,7 +1346,7 @@ Authorship: coauthor
 
 [Deoxyribonuclease activity of polyclonal IgGs: a putative serological marker in patients with spondyloarthritides](https://doi.org/10.1007/s12026-013-8424-9)
 
-Immunologic Research · 2013-04-16
+Immunologic Research · 2013-04-17
 
 Authors & citation details
 
@@ -1367,18 +1367,6 @@ Stefan Rödiger, Peter Schierack
 Authorship: first
 
 <https://doi.org/10.1007/s12268-013-0287-z>
-
-[Adhesion patterns of commensal and pathogenic Escherichia coli from humans and wild animals on human and porcine epithelial cell lines](https://doi.org/10.1186/1757-4749-5-31)
-
-Gut Pathogens · 2013-01-01
-
-Authors & citation details
-
-Alexander Böhm, Stefan Rödiger, Thomas Wex, Hermann Ansorge, Dirk Roggenbuck, Peter Schierack
-
-Authorship: coauthor
-
-<https://doi.org/10.1186/1757-4749-5-31>
 
 [Surface Melting Curve Analysis with R](https://doi.org/10.32614/rj-2013-024)
 
@@ -1406,17 +1394,17 @@ Authorship: first, corresponding
 
 2012 3
 
-[New Platform Technology for Comprehensive Serological Diagnostics of Autoimmune Diseases](https://doi.org/10.1155/2012/284740)
+[A Highly Versatile Microscope Imaging Technology Platform for the Multiplex Real-Time Detection of Biomolecules and Autoimmune Antibodies](https://doi.org/10.1007/10_2011_132)
 
-Clinical and Developmental Immunology · 2012-01-01
+Advances in biochemical engineering, biotechnology · 2012-03-23
 
 Authors & citation details
 
-Ulrich Sack, Peter Schierack, Stefan Rödiger, Karsten Conrad, Dimitrios Petrou Bogdanos, Dirk Reinhold, Dirk Roggenbuck
+Stefan Rödiger, Peter Schierack, Alexander Böhm, Carsten Schmidt, Ingolf Schimke, Dirk Roggenbuck
 
-Authorship: coauthor
+Authorship: first
 
-<https://doi.org/10.1155/2012/284740>
+<https://doi.org/10.1007/10_2011_132>
 
 [RKWard: A Comprehensive Graphical User Interface and Integrated Development Environment for Statistical Analysis withR](https://doi.org/10.18637/jss.v049.i09)
 
@@ -1430,23 +1418,23 @@ Authorship: first
 
 <https://doi.org/10.18637/jss.v049.i09>
 
-[A Highly Versatile Microscope Imaging Technology Platform for the Multiplex Real-Time Detection of Biomolecules and Autoimmune Antibodies](https://doi.org/10.1007/10_2011_132)
+[New Platform Technology for Comprehensive Serological Diagnostics of Autoimmune Diseases](https://doi.org/10.1155/2012/284740)
 
-Advances in biochemical engineering, biotechnology · 2012-01-01
+Clinical and Developmental Immunology · 2012-01-01
 
 Authors & citation details
 
-Stefan Rödiger, Peter Schierack, Alexander Böhm, Carsten Schmidt, Ingolf Schimke, Dirk Roggenbuck
+Ulrich Sack, Peter Schierack, Stefan Rödiger, Karsten Conrad, Dimitrios Petrou Bogdanos, Dirk Reinhold, Dirk Roggenbuck
 
-Authorship: first
+Authorship: coauthor
 
-<https://doi.org/10.1007/10_2011_132>
+<https://doi.org/10.1155/2012/284740>
 
 2011 1
 
 [Fluorescence Dye Adsorption Assay to Quantify Carboxyl Groups on the Surface of Poly(methyl methacrylate) Microbeads](https://doi.org/10.1021/ac103277s)
 
-Analytical Chemistry · 2011-03-17
+Analytical Chemistry · 2011-03-30
 
 Authors & citation details
 

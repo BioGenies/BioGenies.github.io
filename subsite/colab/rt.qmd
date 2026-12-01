@@ -1,6 +1,7 @@
 ---
 title: 'Ronja Tittel'
 description: "Academic CV and research profile of Ronja Tittel, a BioGenies collaborator."
+body-classes: researcher-profile
 related-news: [2025_07_02_ronja_award]
 profile-image: ../fig/ppl/rt.jpg
 sidebar: false
@@ -15,65 +16,27 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Ronja'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Ronja"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
 ## Biography
-  
 
 `r stringr::str_flatten(basic_info(whois)$bio)`
 
-
 ## Contact
-
 
 [Email](mailto:ronja.tittel@b-tu.de)
 [Email](mailto:ronja.tittel@web.de)
 [GitHub](https://github.com/RonjaTittel)
 
-
 ## Research stays
-
 
 ```{r, echo=FALSE, message=FALSE}
 research_stay(whois)
 ```
-
-<!-- # 💻🧫 **Experience** -->
-  
-<!-- ------------------------------------------------------------------------ -->
-    
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- work(whois) -->
-<!-- ``` -->
-
-<!-- # 🎓 **Education** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(education(whois)$new_col)` -->
-
-
-<!-- # 👏🏻 **Conferences, workshops, training schools** 🤝🏻  -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- conf_work(whois) -->
-<!-- ``` -->
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-

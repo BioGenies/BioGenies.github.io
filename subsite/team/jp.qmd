@@ -1,6 +1,6 @@
 ---
 title: 'Joanna (Asia) Pokora'
-description: "Research profile and academic CV of Joanna Pokora: publications, experience, education and BioGenies news."
+description: 'Academic CV, research experience and publications of Joanna (Asia) Pokora at BioGenies.'
 body-classes: researcher-profile
 profile-image: ../fig/ppl/jp.jpeg
 related-news: [2026_09_11_asia_msc]
@@ -16,64 +16,21 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Asia'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Asia"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
-<!-- # 📝 **Bio** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(basic_info(whois)$bio)` -->
-
 ## Contact
-
 
 [GitHub](https://github.com/JoannaPokora)
 
-
-<!-- # 🚀 **Research stays** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- research_stay(whois) -->
-<!-- ``` -->
-
-<!-- # 💻🧫 **Experience** -->
-  
-<!-- ------------------------------------------------------------------------ -->
-    
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- work(whois) -->
-<!-- ``` -->
-
-<!-- # 🎓 **Education** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(education(whois)$new_col)` -->
-
-
 ## Conferences, workshops and training
-
 
 ```{r, echo=FALSE, message=FALSE}
 conf_work(whois)
 ```
-
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-

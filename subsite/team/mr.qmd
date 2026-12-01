@@ -1,6 +1,6 @@
 ---
 title: 'Mariia Rutkowska'
-description: "Research profile and academic CV of Mariia Rutkowska: publications, experience, education and BioGenies news."
+description: 'Academic CV, research experience and publications of Mariia Rutkowska at BioGenies.'
 body-classes: researcher-profile
 profile-image: ../fig/ppl/mr.jpeg
 related-news: [2025_09_17_mariia_phd_school]
@@ -16,66 +16,45 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Mariia'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Mariia"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
 ## Biography
-  
 
 `r stringr::str_flatten(basic_info(whois)$bio)`
 
-
 ## Contact
-
 
 [Email](mailto:solovianova.mariia@gmail.com)
 [GitHub](https://github.com/mashasolovey)
 [ORCID](https://orcid.org/0009-0009-5868-6889)
 
-
 ## Research stays
-
 
 ```{r, echo=FALSE, message=FALSE}
 research_stay(whois)
 ```
 
-<!-- # 💻🧫 **Experience** -->
-  
-<!-- ------------------------------------------------------------------------ -->
-    
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- work(whois) -->
-<!-- ``` -->
+## Experience
+
+```{r, echo=FALSE, message=FALSE}
+work(whois)
+```
 
 ## Education
-  
 
 ```{r, echo=FALSE, message=FALSE}
 education_panel(whois)
 ```
 
-
 ## Conferences, workshops and training
-
 
 ```{r, echo=FALSE, message=FALSE}
 conf_work(whois)
 ```
-
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-

@@ -1,6 +1,6 @@
 ---
 title: 'Weronika Puchała'
-description: "Research profile and academic CV of Weronika Puchała: publications, experience, education and BioGenies news."
+description: 'Academic CV, research experience and publications of Weronika Puchała at BioGenies.'
 body-classes: researcher-profile
 profile-image: ../fig/ppl/wp.png
 related-news: [2025_11_12_weronika_phd]
@@ -16,75 +16,30 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Weronika'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Weronika"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
-<!-- # 📝 **Bio** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(basic_info(whois)$bio)` -->
-
 ## Contact
-
 
 [GitHub](https://github.com/werpuc)
 [ORCID](https://orcid.org/0000-0003-2163-1429)
 [LinkedIn](https://www.linkedin.com/in/weronika-pucha%C5%82a-831698a4/)
 [X](https://x.com/werpuc)
 
-
-<!-- # 🚀 **Research stays** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- research_stay(whois) -->
-<!-- ``` -->
-
-<!-- # 💻🧫 **Experience** -->
-  
-<!-- ------------------------------------------------------------------------ -->
-    
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- work(whois) -->
-<!-- ``` -->
-
-<!-- # 🎓 **Education** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(education(whois)$new_col)` -->
-
-
 ## Conferences, workshops and training
-
 
 ```{r, echo=FALSE, message=FALSE}
 conf_work(whois)
 ```
 
-
 ## Publications
-
 
 ```{r, echo=FALSE, message=FALSE, error=FALSE, warning=FALSE}
 pubs(whois, openalex_id)
 ```
-
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-

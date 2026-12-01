@@ -1,6 +1,6 @@
 # (Dawid) Sonor Kubkowski
 
-Research profile and academic CV of Dawid Sonor Kubkowski: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of (Dawid) Sonor Kubkowski at BioGenies.
 
 ![(Dawid) Sonor Kubkowski](../fig/ppl/sonor.jpg)
 

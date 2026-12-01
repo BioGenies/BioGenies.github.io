@@ -1,6 +1,7 @@
 ---
 title: 'Julia Szkóp'
 description: "Academic CV and research profile of Julia Szkóp, a BioGenies collaborator."
+body-classes: researcher-profile
 profile-image: ../fig/ppl/jsz.jpeg
 sidebar: false
 format:
@@ -14,64 +15,21 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Julia'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Julia"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
-<!-- # 📝 **Bio** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(basic_info(whois)$bio)` -->
-
 ## Contact
-
 
 [Email](mailto:jm.szkop@student.uw.edu.pl)
 
+## Conferences, workshops and training
 
-<!-- # 🚀 **Research stays** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- research_stay(whois) -->
-<!-- ``` -->
-
-<!-- # 💻🧫 **Experience** -->
-  
-<!-- ------------------------------------------------------------------------ -->
-    
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- work(whois) -->
-<!-- ``` -->
-
-<!-- # 🎓 **Education** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(education(whois)$new_col)` -->
-
-
-<!-- # 👏🏻 **Conferences, workshops, training schools** 🤝🏻  -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- conf_work(whois) -->
-<!-- ``` -->
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-
+```{r, echo=FALSE, message=FALSE}
+conf_work(whois)
+```

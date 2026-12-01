@@ -1,6 +1,6 @@
 # Michał Burdukiewicz
 
-Research profile and academic CV of Michał Burdukiewicz: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Michał Burdukiewicz at BioGenies.
 
 ![Michał Burdukiewicz](../fig/ppl/mb.jpeg)
 
@@ -1044,7 +1044,7 @@ Talks, posters & participation (1)
 
 ## Publications
 
-69 publications listed · most recent first
+65 publications listed · most recent first
 
 [Databases of liquid–liquid phase separation proteins and condensates](https://doi.org/10.1016/j.sbi.2026.103341)
 
@@ -1052,7 +1052,7 @@ Current Opinion in Structural Biology · 2026-07-21
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor
 
@@ -1064,7 +1064,7 @@ bioRxiv (Cold Spring Harbor Laboratory) · 2026-07-07
 
 Authors & citation details
 
-Adrian Godlewski, Krzysztof Sołowiej, Patrycja Mojsak, Joanna Godzień, Julia Siemińska, Adam Jacek Kretowski, Tomasz Łysoń, Michał Jan Burdukiewicz, Karol Adam Kamiński, Michał Ciborowski
+Adrian Godlewski, Krzysztof Sołowiej, Patrycja Mojsak, Joanna Godzień, Julia Siemińska, Adam Jacek Kretowski, Tomasz Łysoń, Michał Burdukiewicz, Karol Adam Kamiński, Michał Ciborowski
 
 Authorship: coauthor
 
@@ -1076,27 +1076,15 @@ Microbiome · 2026-03-28
 
 Authors & citation details
 
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
+Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Burdukiewicz, Mark Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
 
 Authorship: coauthor
 
 <https://doi.org/10.1186/s40168-025-02322-4>
 
-Earlier publications (66)
+Earlier publications (62)
 
-2026 4
-
-[Additional file 3 of Copper is an intestinal habitat filter affecting the gut microbiota interactions with Salmonella Typhimurium](https://doi.org/10.6084/m9.figshare.31969200)
-
-Figshare · 2026-03-28
-
-Authors & citation details
-
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwenaelle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
-
-Authorship: coauthor
-
-<https://doi.org/10.6084/m9.figshare.31969200>
+2026 3
 
 [HaDeX2: multi-dimensional analysis of hydrogen–deuterium exchange mass spectrometry data](https://doi.org/10.1093/bioinformatics/btag128)
 
@@ -1104,7 +1092,7 @@ Bioinformatics · 2026-02-28
 
 Authors & citation details
 
-Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Jan Burdukiewicz
+Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1116,7 +1104,7 @@ Zenodo (CERN European Organization for Nuclear Research) · 2026-02-20
 
 Authors & citation details
 
-Weronika Puchała, Michał Jan Burdukiewicz
+Weronika Puchała, Michał Burdukiewicz
 
 Authorship: last
 
@@ -1128,7 +1116,7 @@ Zenodo (CERN European Organization for Nuclear Research) · 2026-02-09
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Weronika Puchała
+Michał Burdukiewicz, Weronika Puchała
 
 Authorship: first
 
@@ -1142,7 +1130,7 @@ Genome biology · 2025-07-08
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor, corresponding
 
@@ -1154,7 +1142,7 @@ Protein Science · 2025-05-19
 
 Authors & citation details
 
-Aleksandra A. Kalitnik, Anna Lassota, Oliwia Polańska, Marlena Gąsior‐Głogowska, Monika Szefczyk, Agnieszka Barbach, Jarosław Chilimoniuk, Izabela Jęśkowiak, Alicja W. Wojciechowska, Jakub Wiktor Wojciechowski, Natalia Szulc, Małgorzata Kotulska, Michał Jan Burdukiewicz
+Aleksandra A. Kalitnik, Anna Lassota, Oliwia Polańska, Marlena Gąsior‐Głogowska, Monika Szefczyk, Agnieszka Barbach, Jarosław Chilimoniuk, Izabela Jęśkowiak, Alicja W. Wojciechowska, Jakub W. Wojciechowski, Natalia Szulc, Małgorzata Kotulska, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1166,7 +1154,7 @@ Journal of Proteome Research · 2025-03-19
 
 Authors & citation details
 
-Weronika Puchała, Michał Kistowski, Lilia Zhukova, Michał Jan Burdukiewicz, Michał Dadlez
+Weronika Puchała, Michał Kistowski, Lilia Zhukova, Michał Burdukiewicz, Michał Dadlez
 
 Authorship: coauthor
 
@@ -1178,7 +1166,7 @@ Frontiers in Molecular Biosciences · 2025-01-07
 
 Authors & citation details
 
-Patrycja Mojsak, Paulina Samczuk, Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
+Patrycja Mojsak, Paulina Samczuk, Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
 
 Authorship: coauthor
 
@@ -1186,13 +1174,13 @@ Authorship: coauthor
 
 2024 9
 
-[Scientific reasoning driven by influential data: resuscitate dfstat !](https://doi.org/10.1101/2024.10.30.621016)
+[Scientific reasoning driven by influential data: resuscitate dfstat!](https://doi.org/10.1101/2024.10.30.621016)
 
 bioRxiv (Cold Spring Harbor Laboratory) · 2024-10-30
 
 Authors & citation details
 
-Andrej‐Nikolai Spiess, Stefan Rödiger, Matthias Schaks, Michał Jan Burdukiewicz, Joel Tellinghuisen
+Andrej‐Nikolai Spiess, Stefan Rödiger, Matthias Schaks, Michał Burdukiewicz, Joel Tellinghuisen
 
 Authorship: coauthor
 
@@ -1204,7 +1192,7 @@ Computational and Structural Biotechnology Journal · 2024-10-29
 
 Authors & citation details
 
-Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Jan Burdukiewicz
+Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1216,7 +1204,7 @@ TrAC Trends in Analytical Chemistry · 2024-06-18
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
+Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
 
 Authorship: first
 
@@ -1228,7 +1216,7 @@ BMC Genomics · 2024-06-17
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Michał Jan Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
+Katarzyna Sidorczuk, Michał Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
 
 Authorship: coauthor
 
@@ -1240,7 +1228,7 @@ FEBS Open Bio · 2024-06-14
 
 Authors & citation details
 
-Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Jan Burdukiewicz, Salvador Ventura
+Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor, corresponding
 
@@ -1252,7 +1240,7 @@ Nucleic Acids Research · 2024-05-13
 
 Authors & citation details
 
-Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Jan Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
+Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
 
 Authorship: coauthor
 
@@ -1264,9 +1252,9 @@ Computational and Structural Biotechnology Journal · 2024-04-30
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Burdukiewicz
 
-Authorship: last
+Authorship: last, corresponding
 
 <https://doi.org/10.1016/j.csbj.2024.04.061>
 
@@ -1276,7 +1264,7 @@ Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy · 2024-03-06
 
 Authors & citation details
 
-Natalia Szulc, Marlena Gąsior‐Głogowska, P. Żyłka, Monika Szefczyk, Jakub Wiktor Wojciechowski, Andrzej Marek Żak, Witold Dyrka, Aleksandra Kaczorowska, Michał Jan Burdukiewicz, Mounir Tarek, Małgorzata Kotulska
+Natalia Szulc, Marlena Gąsior‐Głogowska, P. Żyłka, Monika Szefczyk, Jakub W. Wojciechowski, Andrzej Marek Żak, Witold Dyrka, Aleksandra Kaczorowska, Michał Burdukiewicz, Mounir Tarek, Małgorzata Kotulska
 
 Authorship: coauthor
 
@@ -1284,11 +1272,11 @@ Authorship: coauthor
 
 [imputomics: web server and R package for missing values imputation in metabolomics data](https://doi.org/10.1093/bioinformatics/btae098)
 
-Bioinformatics · 2024-02-19
+Bioinformatics · 2024-02-20
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1302,7 +1290,7 @@ Nucleic Acids Research · 2023-10-28
 
 Authors & citation details
 
-Aleksandra Elzbieta Badaczewska-Dawid, Carlos Pintado‐Grima, Javier García‐Pardo, Michał Jan Burdukiewicz, Valentín Iglesias, Sebastian Kmiecik, Salvador Ventura
+Aleksandra Elzbieta Badaczewska-Dawid, Carlos Pintado‐Grima, Javier García‐Pardo, Michał Burdukiewicz, Valentín Iglesias, Sebastian Kmiecik, Salvador Ventura
 
 Authorship: coauthor
 
@@ -1314,7 +1302,7 @@ Scientific Reports · 2023-05-24
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Jakub Kała, Henrik Nielsen, Filip Pietluch, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Jakub Kała, Henrik Nielsen, Filip Pietluch, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1326,7 +1314,7 @@ Microbial Genomics · 2023-04-27
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Jan Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
+Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
 
 Authorship: coauthor
 
@@ -1338,7 +1326,7 @@ Scientific Visualization · 2023-04-01
 
 Authors & citation details
 
-Jan Sawicki, Michał Jan Burdukiewicz
+Jan Sawicki, Michał Burdukiewicz
 
 Authorship: last
 
@@ -1350,7 +1338,7 @@ International Journal of Molecular Sciences · 2023-01-02
 
 Authors & citation details
 
-Przemysław Gagat, Anna Duda-Madej, Michał Ostrówka, Filip Pietluch, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Przemysław Gagat, Anna Duda-Madej, Michał Ostrówka, Filip Pietluch, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1362,13 +1350,13 @@ Database · 2023-01-01
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor, corresponding
 
 <https://doi.org/10.1093/database/baad084>
 
-2022 6
+2022 5
 
 [AmyloGraph: a comprehensive database of amyloid–amyloid interactions](https://doi.org/10.1093/nar/gkac882)
 
@@ -1376,7 +1364,7 @@ Nucleic Acids Research · 2022-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Natalia Szymańska, Jakub Wiktor Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
+Michał Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Jakub W. Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
 
 Authorship: first, corresponding
 
@@ -1388,7 +1376,7 @@ Briefings in Bioinformatics · 2022-08-21
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1400,7 +1388,7 @@ The Journal of Open Source Software · 2022-08-21
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Благодатских Константин Александрович, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Konstantin А. Blagodatskikh, Stefan Rödiger
 
 Authorship: first
 
@@ -1412,23 +1400,11 @@ Biomolecules · 2022-04-20
 
 Authors & citation details
 
-Monika Zaręba-Kozioł, Michał Jan Burdukiewicz, Aleksandra Wysłouch‐Cieszyńska
+Monika Zaręba-Kozioł, Michał Burdukiewicz, Aleksandra Wysłouch‐Cieszyńska
 
 Authorship: coauthor
 
 <https://doi.org/10.3390/biom12050613>
-
-[VisQualdex -- the comprehensive guide to good data visualization](https://doi.org/10.48550/arxiv.2201.08684)
-
-arXiv (Cornell University) · 2022-01-21
-
-Authors & citation details
-
-Michał Jan Burdukiewicz
-
-Authorship: last
-
-<https://doi.org/10.48550/arxiv.2201.08684>
 
 [The dynamic landscape of peptide activity prediction](https://doi.org/10.1016/j.csbj.2022.11.043)
 
@@ -1436,13 +1412,13 @@ Computational and Structural Biotechnology Journal · 2022-01-01
 
 Authors & citation details
 
-Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Jan Burdukiewicz
+Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
 <https://doi.org/10.1016/j.csbj.2022.11.043>
 
-2021 8
+2021 7
 
 [Genome placement of alpha-haemolysin cluster is associated with alpha-haemolysin sequence variation, adhesin and iron acquisition factor profile of Escherichia coli](https://doi.org/10.1099/mgen.0.000743)
 
@@ -1450,7 +1426,7 @@ Microbial Genomics · 2021-12-23
 
 Authors & citation details
 
-Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Burdukiewicz, Peter Schierack
 
 Authorship: coauthor
 
@@ -1458,11 +1434,11 @@ Authorship: coauthor
 
 [Identification of amyloidogenic proteins in the microbiomes of a rat Parkinson's disease model and wild‐type rats](https://doi.org/10.1002/pro.4137)
 
-Protein Science · 2021-06-02
+Protein Science · 2021-06-09
 
 Authors & citation details
 
-Line Friis Bakmann Christensen, Michał Jan Burdukiewicz, Florian‐Alexander Herbst, Henrik Kjeldal, Morten Simonsen Dueholm, Daniel E. Otzen
+Line Friis Bakmann Christensen, Michał Burdukiewicz, Florian‐Alexander Herbst, Henrik Kjeldal, Morten Simonsen Dueholm, Daniel E. Otzen
 
 Authorship: coauthor
 
@@ -1474,7 +1450,7 @@ International Journal of Molecular Sciences · 2021-05-12
 
 Authors & citation details
 
-Natalia Szulc, Marlena Gąsior‐Głogowska, Jakub Wiktor Wojciechowski, Monika Szefczyk, Andrzej Marek Żak, Michał Jan Burdukiewicz, Małgorzata Kotulska
+Natalia Szulc, Marlena Gąsior‐Głogowska, Jakub W. Wojciechowski, Monika Szefczyk, Andrzej Marek Żak, Michał Burdukiewicz, Małgorzata Kotulska
 
 Authorship: coauthor, corresponding
 
@@ -1486,23 +1462,11 @@ Scientific Reports · 2021-04-26
 
 Authors & citation details
 
-Natalia Szulc, Michał Jan Burdukiewicz, Marlena Gąsior‐Głogowska, Jakub Wiktor Wojciechowski, Jarosław Chilimoniuk, Paweł Mackiewicz, Tomas Šneideris, Vytautas Smirnovas, Małgorzata Kotulska
+Natalia Szulc, Michał Burdukiewicz, Marlena Gąsior‐Głogowska, Jakub W. Wojciechowski, Jarosław Chilimoniuk, Paweł Mackiewicz, Tomas Šneideris, Vytautas Smirnovas, Małgorzata Kotulska
 
 Authorship: coauthor, corresponding
 
 <https://doi.org/10.1038/s41598-021-86530-6>
-
-[Functional amyloids in the microbiomes of a rat Parkinson’s disease model and wild-type rats](https://doi.org/10.1101/2021.03.31.438001)
-
-bioRxiv (Cold Spring Harbor Laboratory) · 2021-04-05
-
-Authors & citation details
-
-Line Friis Bakmann Christensen, Michał Jan Burdukiewicz, Florian‐Alexander Herbst, Henrik Kjeldal, Morten Simonsen Dueholm, Daniel E. Otzen
-
-Authorship: coauthor
-
-<https://doi.org/10.1101/2021.03.31.438001>
 
 [countfitteR: efficient selection of count distributions to assess DNA damage](https://doi.org/10.21037/atm-20-6363)
 
@@ -1510,7 +1474,7 @@ Annals of Translational Medicine · 2021-04-01
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Burdukiewicz
 
 Authorship: last, corresponding
 
@@ -1522,7 +1486,7 @@ bioRxiv (Cold Spring Harbor Laboratory) · 2021-04-01
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Благодатских Константин Александрович, Jim F. Huggett, Matthew N. McCall, Peter Schierack, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Konstantin А. Blagodatskikh, Jim F. Huggett, Matthew N. McCall, Peter Schierack, Stefan Rödiger
 
 Authorship: first
 
@@ -1534,7 +1498,7 @@ Journal of Proteome Research · 2021-03-04
 
 Authors & citation details
 
-Pieter Verschaffelt, Tim Van Den Bossche, Wassim Gabriel, Michał Jan Burdukiewicz, Alessio Soggiù, Lennart Martens, Lennart Martens, Bernhard Y. Renard, Henning Schiebenhoefer, Bart Mesuere
+Pieter Verschaffelt, Tim Van Den Bossche, Wassim Gabriel, Michał Burdukiewicz, Alessio Soggiù, Lennart Martens, Bernhard Y. Renard, Henning Schiebenhoefer, Bart Mesuere
 
 Authorship: coauthor
 
@@ -1548,7 +1512,7 @@ Frontiers in Molecular Neuroscience · 2020-11-27
 
 Authors & citation details
 
-Pedro Miguel Martins, Susanna Navarro, Alexandra Silva, Maria Filipa Pinto, Zsuzsa Sárkány, Francisco Figueiredo, Pedro José Barbosa Pereira, Francisca Pinheiro, Zuzana Bednáriková, Michał Jan Burdukiewicz, Oxana V. Galzitskaya, Zuzana Gažová, Cláudio M. Gomes, Annalisa Pastore, Louise C. Serpell, Rostislav Škrabana, Vytautas Smirnovas, Mantas Žiaunys, Daniel E. Otzen, Salvador Ventura, Sandra Macedo‐Ribeiro
+Pedro Miguel Martins, Susanna Navarro, Alexandra Silva, Maria Filipa Pinto, Zsuzsa Sárkány, Francisco Figueiredo, Pedro José Barbosa Pereira, Francisca Pinheiro, Zuzana Bednáriková, Michał Burdukiewicz, Oxana V. Galzitskaya, Zuzana Gažová, Cláudio M. Gomes, Annalisa Pastore, Louise C. Serpell, Rostislav Škrabana, Vytautas Smirnovas, Mantas Žiaunys, Daniel E. Otzen, Salvador Ventura, Sandra Macedo‐Ribeiro
 
 Authorship: coauthor
 
@@ -1560,7 +1524,7 @@ Applied and Environmental Microbiology · 2020-11-02
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Adrianna Aleksandrowicz, Aamir Ali, István Szabó, Karsten Tedin, Josefin Bartholdson Scott, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Adrianna Aleksandrowicz, Aamir Ali, István Szabó, Karsten Tedin, Josefin Bartholdson Scott, Peter Schierack
 
 Authorship: coauthor
 
@@ -1572,11 +1536,23 @@ Pharmaceutics · 2020-10-31
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
 
 Authorship: first
 
 <https://doi.org/10.3390/pharmaceutics12111045>
+
+[HaDeX: an R package and web-server for analysis of data from hydrogen–deuterium exchange mass spectrometry experiments](https://doi.org/10.1093/bioinformatics/btaa587)
+
+Bioinformatics · 2020-06-24
+
+Authors & citation details
+
+Weronika Puchała, Michał Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
+
+Authorship: coauthor
+
+<https://doi.org/10.1093/bioinformatics/btaa587>
 
 [Proteomic Screening for Prediction and Design of Antimicrobial Peptides with AmpGram](https://doi.org/10.3390/ijms21124310)
 
@@ -1584,23 +1560,11 @@ International Journal of Molecular Sciences · 2020-06-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
 
 Authorship: first
 
 <https://doi.org/10.3390/ijms21124310>
-
-[HaDeX: an R package and web-server for analysis of data from hydrogen–deuterium exchange mass spectrometry experiments](https://doi.org/10.1093/bioinformatics/btaa587)
-
-Bioinformatics · 2020-06-16
-
-Authors & citation details
-
-Weronika Puchała, Michał Jan Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
-
-Authorship: coauthor
-
-<https://doi.org/10.1093/bioinformatics/btaa587>
 
 [Classification of dead and living microalgae Chlorella vulgaris by bioimage informatics and machine learning](https://doi.org/10.1016/j.algal.2020.101908)
 
@@ -1608,7 +1572,7 @@ Algal Research · 2020-04-28
 
 Authors & citation details
 
-Ronny Reimann, Michał Jan Burdukiewicz, Peter Schierack, Stefan Rödiger
+Ronny Reimann, Michał Burdukiewicz, Peter Schierack, Stefan Rödiger
 
 Authorship: coauthor
 
@@ -1620,7 +1584,7 @@ Biophysical Journal · 2020-02-01
 
 Authors & citation details
 
-Małgorzata Kotulska, Jakub Wiktor Wojciechowski, Michał Jan Burdukiewicz
+Małgorzata Kotulska, Jakub W. Wojciechowski, Michał Burdukiewicz
 
 Authorship: last
 
@@ -1634,7 +1598,7 @@ Analytical and Bioanalytical Chemistry · 2019-11-01
 
 Authors & citation details
 
-Franziska Dinter, Michał Jan Burdukiewicz, Peter Schierack, Gregory Dame, Stefan Rödiger
+Franziska Dinter, Michał Burdukiewicz, Peter Schierack, Gregory Dame, Stefan Rödiger
 
 Authorship: coauthor
 
@@ -1646,7 +1610,7 @@ Scientific African · 2019-09-12
 
 Authors & citation details
 
-Olugbenga Adekunle Olowe, Olusolabomi Jose Adefioye, Titilayo Adenike Ajayeoba, Aamir Ali, Michał Jan Burdukiewicz, Stefan Rödiger, Peter Schierack
+Olugbenga Adekunle Olowe, Olusolabomi Jose Adefioye, Titilayo Adenike Ajayeoba, Aamir Ali, Michał Burdukiewicz, Stefan Rödiger, Peter Schierack
 
 Authorship: coauthor
 
@@ -1658,7 +1622,7 @@ Authorship: coauthor
 
 Authors & citation details
 
-Weronika Puchała, Michał Jan Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
+Weronika Puchała, Michał Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
 
 Authorship: coauthor
 
@@ -1672,7 +1636,7 @@ International Journal of Molecular Sciences · 2018-11-22
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Jarosław Chilimoniuk, Przemysław Gagat, Paweł Mackiewicz
+Michał Burdukiewicz, Piotr Sobczyk, Jarosław Chilimoniuk, Przemysław Gagat, Paweł Mackiewicz
 
 Authorship: first
 
@@ -1684,7 +1648,7 @@ Biomolecular Detection and Quantification · 2018-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Благодатских Константин Александрович, Peter Schierack, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Konstantin А. Blagodatskikh, Peter Schierack, Stefan Rödiger
 
 Authorship: first
 
@@ -1696,7 +1660,7 @@ Frontiers in Microbiology · 2018-08-22
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
 
 Authorship: coauthor
 
@@ -1704,23 +1668,23 @@ Authorship: coauthor
 
 [Role of recombination and faithfulness to partner in sex chromosome degeneration](https://doi.org/10.1038/s41598-018-27219-1)
 
-Scientific Reports · 2018-06-06
+Scientific Reports · 2018-06-12
 
 Authors & citation details
 
-Dorota Mackiewicz, Michał Jan Burdukiewicz, Paweł Błażej
+Dorota Mackiewicz, Michał Burdukiewicz, Paweł Błażej
 
 Authorship: coauthor
 
 <https://doi.org/10.1038/s41598-018-27219-1>
 
-[PhyMet 2 : a database and toolkit for phylogenetic and metabolic analyses of methanogens](https://doi.org/10.1111/1758-2229.12648)
+[PhyMet 2: a database and toolkit for phylogenetic and metabolic analyses of methanogens](https://doi.org/10.1111/1758-2229.12648)
 
-Environmental Microbiology Reports · 2018-04-06
+Environmental Microbiology Reports · 2018-05-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Przemysław Gagat, Sławomir Jan Jabłoński, Jarosław Chilimoniuk, Michał Gaworski, Paweł Mackiewicz, Marcin Łukaszewicz
+Michał Burdukiewicz, Przemysław Gagat, Sławomir Jan Jabłoński, Jarosław Chilimoniuk, Michał Gaworski, Paweł Mackiewicz, Marcin Łukaszewicz
 
 Authorship: first
 
@@ -1728,43 +1692,43 @@ Authorship: first
 
 2017 3
 
+[Amyloidogenic motifs revealed by n-gram analysis](https://doi.org/10.1038/s41598-017-13210-9)
+
+Scientific Reports · 2017-10-11
+
+Authors & citation details
+
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
+
+Authorship: first
+
+<https://doi.org/10.1038/s41598-017-13210-9>
+
 [Genotypic and Phenotypic Characteristics Associated with Biofilm Formation by Human Clinical Escherichia coli Isolates of Different Pathotypes](https://doi.org/10.1128/aem.01660-17)
 
 Applied and Environmental Microbiology · 2017-10-06
 
 Authors & citation details
 
-Alexander Böhm, Michał Jan Burdukiewicz, Aamir Ali, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
+Alexander Böhm, Michał Burdukiewicz, Aamir Ali, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
 
 Authorship: coauthor
 
 <https://doi.org/10.1128/aem.01660-17>
 
-[Amyloidogenic motifs revealed by n-gram analysis](https://doi.org/10.1038/s41598-017-13210-9)
-
-Scientific Reports · 2017-10-05
-
-Authors & citation details
-
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
-
-Authorship: first
-
-<https://doi.org/10.1038/s41598-017-13210-9>
-
 [Enabling reproducible real-time quantitative PCR research: the RDML package](https://doi.org/10.1093/bioinformatics/btx528)
 
-Bioinformatics · 2017-08-24
+Bioinformatics · 2017-08-26
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Благодатских Константин Александрович
+Stefan Rödiger, Michał Burdukiewicz, Andrej‐Nikolai Spiess, Konstantin А. Blagodatskikh
 
 Authorship: coauthor
 
 <https://doi.org/10.1093/bioinformatics/btx528>
 
-2016 7
+2016 6
 
 [System-specific periodicity in quantitative real-time polymerase chain reaction data questions threshold-based quantitation](https://doi.org/10.1038/srep38951)
 
@@ -1772,7 +1736,7 @@ Scientific Reports · 2016-12-13
 
 Authors & citation details
 
-Andrej‐Nikolai Spiess, Stefan Rödiger, Michał Jan Burdukiewicz, Joel Tellinghuisen
+Andrej‐Nikolai Spiess, Stefan Rödiger, Michał Burdukiewicz, Joel Tellinghuisen
 
 Authorship: coauthor
 
@@ -1784,23 +1748,11 @@ Authorship: coauthor
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Paweł Mackiewicz, Małgorzata Kotulska
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Paweł Mackiewicz, Małgorzata Kotulska
 
 Authorship: first, corresponding
 
 <https://doi.org/10.7490/f1000research.1112970.1>
-
-[Prediction of amyloidogenicity based on the n-gram analysis](https://doi.org/10.7287/peerj.preprints.2390v1)
-
-2016-08-24
-
-Authors & citation details
-
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
-
-Authorship: first
-
-<https://doi.org/10.7287/peerj.preprints.2390v1>
 
 [Prediction of amyloidogenicity based on the n-gram analysis](https://doi.org/10.7287/peerj.preprints.2390)
 
@@ -1808,7 +1760,7 @@ Authorship: first
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
 
 Authorship: first
 
@@ -1820,7 +1772,7 @@ Biomolecular Detection and Quantification · 2016-08-10
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Stefan Rödiger, Piotr Sobczyk, Mario Menschikowski, Peter Schierack, Paweł Mackiewicz
+Michał Burdukiewicz, Stefan Rödiger, Piotr Sobczyk, Mario Menschikowski, Peter Schierack, Paweł Mackiewicz
 
 Authorship: first, corresponding
 
@@ -1832,7 +1784,7 @@ Authorship: first, corresponding
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Annika Reddig, Dirk Reinhold, Peter Schierack, Dirk Roggenbuck, Stefan Rödiger
+Michał Burdukiewicz, Annika Reddig, Dirk Reinhold, Peter Schierack, Dirk Roggenbuck, Stefan Rödiger
 
 Authorship: coauthor
 
@@ -1844,13 +1796,13 @@ Authorship: coauthor
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Peter Schierack, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Peter Schierack, Stefan Rödiger
 
 Authorship: first
 
 <https://doi.org/10.7490/f1000research.1111325.1>
 
-2015 3
+2015 4
 
 [chipPCR: an R package to pre-process raw data of amplification curves](https://doi.org/10.1093/bioinformatics/btv205)
 
@@ -1858,7 +1810,7 @@ Bioinformatics · 2015-04-24
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Peter Schierack
+Stefan Rödiger, Michał Burdukiewicz, Peter Schierack
 
 Authorship: coauthor
 
@@ -1870,11 +1822,23 @@ Frontiers in Cellular and Infection Microbiology · 2015-03-12
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Peter Schierack
 
 Authorship: coauthor
 
 <https://doi.org/10.3389/fcimb.2015.00023>
+
+[Impact of Smoothing on Parameter Estimation in Quantitative DNA Amplification Experiments](https://doi.org/10.1373/clinchem.2014.230656)
+
+Clinical Chemistry · 2015-02-01
+
+Authors & citation details
+
+Andrej‐Nikolai Spiess, Claudia Deutschmann, Michał Burdukiewicz, Peter Schierack, Stefan Rödiger
+
+Authorship: coauthor
+
+<https://doi.org/10.1373/clinchem.2014.230656>
 
 [R as an Environment for Reproducible Analysis of DNA Amplification Experiments](https://doi.org/10.32614/rj-2015-011)
 
@@ -1882,25 +1846,11 @@ The R Journal · 2015-01-01
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Благодатских Константин Александрович, Michael Jahn, Peter Schierack
+Stefan Rödiger, Michał Burdukiewicz, Konstantin А. Blagodatskikh, Michael Jahn, Peter Schierack
 
 Authorship: coauthor
 
 <https://doi.org/10.32614/rj-2015-011>
-
-2014 1
-
-[Impact of Smoothing on Parameter Estimation in Quantitative DNA Amplification Experiments](https://doi.org/10.1373/clinchem.2014.230656)
-
-Clinical Chemistry · 2014-12-05
-
-Authors & citation details
-
-Andrej‐Nikolai Spiess, Claudia Deutschmann, Michał Jan Burdukiewicz, Peter Schierack, Stefan Rödiger
-
-Authorship: coauthor
-
-<https://doi.org/10.1373/clinchem.2014.230656>
 
 ## Other activities
 

@@ -32,6 +32,26 @@ Explore the questions behind our work in plain language, from missing measuremen
 
 ## Latest news
 
+![](./subsite/fig/posts/2026_11_13/etbd-flash-talk.jpg)
+
+##### Better tick marks at ETBD 2026 🕷️
+
+Mariia gave a flash talk in Cluj-Napoca on gaps in European tick surveillance reporting and met tick researcher Andrei Mihalca.
+
+BioGenies Lab
+
+Nov 13, 2026
+
+![](./subsite/fig/posts/2026_10_30/moving-day-elevator.jpg)
+
+##### BioGenies moves to the Bioinformatics Center 📦
+
+We packed up at Centrum Futuri, moved the heaviest load in one trip thanks to Mariia and Jarek’s mom, and set up our new office at the Bioinformatics Center.
+
+BioGenies Lab
+
+Oct 30, 2026
+
 ##### Next stop, Geneva! Krysia is heading for a postdoc 🇨🇭🎓🚀
 
 Krysia will soon begin a postdoc at the University of Geneva, working with Jeffrey Näf 🇨🇭📊! We’re celebrating her next scientific chapter, while trying to work out how to…

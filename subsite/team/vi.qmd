@@ -1,6 +1,6 @@
 ---
 title: 'Valentín Iglesias'
-description: "Research profile and academic CV of Valentín Iglesias: publications, experience, education and BioGenies news."
+description: 'Academic CV, research experience and publications of Valentín Iglesias at BioGenies.'
 body-classes: researcher-profile
 profile-image: ../fig/ppl/vi.png
 related-news: [2025_12_16_rector_awards]
@@ -16,26 +16,16 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Valen'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Valen"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
-<!-- # 📝 **Bio** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(basic_info(whois)$bio)` -->
-
 ## Contact
-
 
 [Email](mailto:valentin.iglesias@umb.edu.pl)
 [GitHub](https://github.com/ValentinIglesias)
@@ -43,9 +33,7 @@ library(fontawesome)
 [LinkedIn](https://www.linkedin.com/in/valent%C3%ADn-iglesias-mas-06a6473b/)
 [X](https://x.com/ValentnIglesias)
 
-
 ## Research stays
-
 
 ```{r, echo=FALSE, message=FALSE}
 research_stay(whois)
@@ -53,39 +41,24 @@ research_stay(whois)
 
 ## Experience
 
-
 ```{r, echo=FALSE, message=FALSE}
 work(whois)
 ```
 
-
 ## Education
-  
 
 ```{r, echo=FALSE, message=FALSE}
 education_panel(whois)
 ```
 
-
 ## Conferences, workshops and training
-
 
 ```{r, echo=FALSE, message=FALSE}
 conf_work(whois)
 ```
 
-
 ## Publications
-
 
 ```{r, echo=FALSE, message=FALSE, error=FALSE, warning=FALSE}
 pubs(whois, openalex_id)
 ```
-
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-

@@ -596,13 +596,17 @@ EYSF
 
 ![](fig/flags/pl.svg) Warsaw, Poland
 
-Attended by [Michał Burdukiewicz](team/mb.llms.md) [Katarzyna (Kasia) Sidorczuk](colab/ks.llms.md)
+Attended by [Michał Burdukiewicz](team/mb.llms.md) [Dominika Sułot](team/dsu.llms.md) [Katarzyna (Kasia) Sidorczuk](colab/ks.llms.md)
 
-Talks, posters & participation (2)
+Talks, posters & participation (3)
 
 - **Michał Burdukiewicz ·** Poster
 
   The impact of negative data sampling on antimicrobial peptides prediction
+
+- **Dominika Sułot ·** Poster
+
+  AmyloGraph: A comprehensive database of amyloid-amyloid interactions
 
 - **Katarzyna (Kasia) Sidorczuk ·** Poster
 
@@ -1074,13 +1078,17 @@ IBID
 
 ![](fig/flags/de.svg) Senftenberg, Germany
 
-Attended by [Jarosław (Jarek) Chilimoniuk](team/jc.llms.md) [Katarzyna (Kasia) Sidorczuk](colab/ks.llms.md) [Michał Burdukiewicz](team/mb.llms.md)
+Attended by [Jarosław (Jarek) Chilimoniuk](team/jc.llms.md) [Dominika Sułot](team/dsu.llms.md) [Katarzyna (Kasia) Sidorczuk](colab/ks.llms.md) [Michał Burdukiewicz](team/mb.llms.md)
 
-Talks, posters & participation (3)
+Talks, posters & participation (4)
 
 - **Jarosław (Jarek) Chilimoniuk ·** Poster
 
   PhyMet2: database and algorithm predicting culturing conditions of methanogens
+
+- **Dominika Sułot ·** Poster
+
+  Regulation of biofilm growth
 
 - **Katarzyna (Kasia) Sidorczuk ·** Poster
 

@@ -1,6 +1,6 @@
 # Valentín Iglesias
 
-Research profile and academic CV of Valentín Iglesias: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Valentín Iglesias at BioGenies.
 
 ![Valentín Iglesias](../fig/ppl/vi.png)
 
@@ -338,7 +338,7 @@ bioRxiv (Cold Spring Harbor Laboratory) · 2025-12-12
 
 Authors & citation details
 
-Valentín Iglesias, Yunuen Avalos‐Padilla, Oriol Bárcenas, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Valentín Iglesias, Yunuen Avalos‐Padilla, Oriol Bárcenas, Xavier Fernàndez‐Busquets
 
 Authorship: first, corresponding
 
@@ -350,7 +350,7 @@ Nucleic Acids Research · 2025-11-17
 
 Authors & citation details
 
-María Victoria Nugnes, Kamel Eddine Adel Bouhraoua, Mehdi Zoubiri, Rita Pancsa, Erzsébet Fichó, Alexander Miguel Monzón, Ana M. Melo, Edoardo Salladini, Emanuela Leonardi, Federica Quaglia, Hamidreza Ghafouri, Emilie Pasche, Patrick Ruch, László Dobson, Marco Schiavina, Trinidad de los Ángeles Cordero Gil, Zsófia E. Kálmán, Ximena Aixa Castro, Valentín Iglesias, István Reményi, Mahta Mehdiabadi, Zsuzsanna Dosztányi, Péter Tompa, Damiano Piovesan, Silvio C. E. Tosatto, Maria Cristina Aspromonte
+María Victoria Nugnes, Kamel Eddine Adel Bouhraoua, Mehdi Zoubiri, Rita Pancsa, Erzsébet Fichó, Alexander Miguel Monzón, Ana M. Melo, Edoardo Salladini, Emanuela Leonardi, Federica Quaglia, Hamidreza Ghafouri, Emilie Pasche, Patrick Ruch, László Dobson, Marco Schiavina, Trinidad de los Ángeles Cordero Gil, Zsófia E. Kálmán, Ximena Aixa Castro, Valentín Iglesias, István Reményi, Mahta Mehdiabadi, Gábor Erdős, Zsuzsanna Dosztányi, Péter Tompa, Damiano Piovesan, Silvio C. E. Tosatto, Maria Cristina Aspromonte
 
 Authorship: coauthor
 
@@ -362,7 +362,7 @@ Genome biology · 2025-07-08
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor
 
@@ -390,9 +390,9 @@ Computational and Structural Biotechnology Journal · 2024-10-29
 
 Authors & citation details
 
-Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Jan Burdukiewicz
+Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Burdukiewicz
 
-Authorship: first
+Authorship: first, corresponding
 
 <https://doi.org/10.1016/j.csbj.2024.10.047>
 
@@ -402,7 +402,7 @@ Pharmaceutics · 2024-09-30
 
 Authors & citation details
 
-Claudia Camarero-Hoyos, Yunuen Avalos‐Padilla, Antonino Nicolò Fallica, Lucía Román-Álamo, Miriam Ramírez, Marc Orozco-Quer, Inga Sidén‐Kiamos, Valentín Iglesias, Benigno Crespo, Sara Viera, David Andreu, Elena Sulleiro, Francesc Zarzuela, Nerea Urtasun, Sandra Pérez‐Torras, Marçal Pastor‐Anglada, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Claudia Camarero-Hoyos, Yunuen Avalos‐Padilla, Antonino Nicolò Fallica, Lucía Román-Álamo, Miriam Ramírez, Marc Orozco-Quer, Inga Sidén‐Kiamos, Valentín Iglesias, Benigno Crespo, Sara Viera, David Andreu, Elena Sulleiro, Francesc Zarzuela, Nerea Urtasun, Sandra Pérez‐Torras, Marçal Pastor‐Anglada, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets
 
 Authorship: coauthor
 
@@ -426,7 +426,7 @@ FEBS Open Bio · 2024-06-14
 
 Authors & citation details
 
-Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Jan Burdukiewicz, Salvador Ventura
+Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: first
 
@@ -438,7 +438,7 @@ Nucleic Acids Research · 2024-05-13
 
 Authors & citation details
 
-Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Jan Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
+Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
 
 Authorship: coauthor
 
@@ -450,7 +450,7 @@ Antimicrobial Agents and Chemotherapy · 2024-02-13
 
 Authors & citation details
 
-Lucía Román-Álamo, Yunuen Avalos‐Padilla, Valentín Iglesias, Luís Rivas, Roser Fisa, Cristina Riera, David Andreu, Carlos Pintado‐Grima, Salvador Ventura, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Lucía Román-Álamo, Yunuen Avalos‐Padilla, Valentín Iglesias, Luís Rivas, Roser Fisa, Cristina Riera, David Andreu, Carlos Pintado‐Grima, Salvador Ventura, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets
 
 Authorship: coauthor
 
@@ -464,7 +464,7 @@ Nucleic Acids Research · 2023-10-28
 
 Authors & citation details
 
-Aleksandra Elzbieta Badaczewska-Dawid, Carlos Pintado‐Grima, Javier García‐Pardo, Michał Jan Burdukiewicz, Valentín Iglesias, Sebastian Kmiecik, Salvador Ventura
+Aleksandra Elzbieta Badaczewska-Dawid, Carlos Pintado‐Grima, Javier García‐Pardo, Michał Burdukiewicz, Valentín Iglesias, Sebastian Kmiecik, Salvador Ventura
 
 Authorship: coauthor, corresponding
 
@@ -512,7 +512,7 @@ Database · 2023-01-01
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor
 
@@ -526,7 +526,7 @@ Pharmaceutics · 2022-11-19
 
 Authors & citation details
 
-Carlota Roca, Yunuen Avalos‐Padilla, Beatriz Prieto‐Simón, Valentín Iglesias, Miriam Ramírez, Santıago Imperial, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Carlota Roca, Yunuen Avalos‐Padilla, Beatriz Prieto‐Simón, Valentín Iglesias, Miriam Ramírez, Santıago Imperial, Xavier Fernàndez‐Busquets
 
 Authorship: coauthor
 
@@ -538,27 +538,15 @@ Pharmaceutics · 2022-06-22
 
 Authors & citation details
 
-Arnau Biosca, Miriam Ramírez, Àlex Gomez‐Gómez, Aritz Lafuente, Valentín Iglesias, Óscar J. Pozo, Santıago Imperial, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Arnau Biosca, Miriam Ramírez, Àlex Gomez‐Gómez, Aritz Lafuente, Valentín Iglesias, Óscar J. Pozo, Santıago Imperial, Xavier Fernàndez‐Busquets
 
 Authorship: coauthor
 
 <https://doi.org/10.3390/pharmaceutics14071320>
 
-[A3D 2.0 Update for the Prediction and Optimization of Protein Solubility](https://doi.org/10.1007/978-1-0716-1859-2_3)
-
-Methods in molecular biology · 2022-01-01
-
-Authors & citation details
-
-Jordi Pujols, Valentín Iglesias, Jaime Santos, Sebastian Kmiecik, Salvador Ventura
-
-Authorship: coauthor
-
-<https://doi.org/10.1007/978-1-0716-1859-2_3>
-
 [Prediction of the Effect of pH on the Aggregation and Conditional Folding of Intrinsically Disordered Proteins with SolupHred and DispHred](https://doi.org/10.1007/978-1-0716-2095-3_8)
 
-Methods in molecular biology · 2022-01-01
+Methods in molecular biology · 2022-05-05
 
 Authors & citation details
 
@@ -568,7 +556,31 @@ Authorship: first
 
 <https://doi.org/10.1007/978-1-0716-2095-3_8>
 
+[A3D 2.0 Update for the Prediction and Optimization of Protein Solubility](https://doi.org/10.1007/978-1-0716-1859-2_3)
+
+Methods in molecular biology · 2022-01-28
+
+Authors & citation details
+
+Jordi Pujols, Valentín Iglesias, Jaime Santos, Sebastian Kmiecik, Salvador Ventura
+
+Authorship: coauthor
+
+<https://doi.org/10.1007/978-1-0716-1859-2_3>
+
 2021 7
+
+[DisProt in 2022: improved quality and accessibility of protein intrinsic disorder annotation](https://doi.org/10.1093/nar/gkab1082)
+
+Nucleic Acids Research · 2021-11-25
+
+Authors & citation details
+
+Federica Quaglia, Bálint Mészáros, Edoardo Salladini, András Hatos, Rita Pancsa, Lucia Beatriz Chemes, Mátyás Pajkos, Tamás Lázár, Samuel Peña‐Díaz, Jaime Santos, Veronika Ács, Nazanin Farahi, Erzsébet Fichó, Maria Cristina Aspromonte, Claudio Bassot, Anastasia Chasapi, Norman E. Davey, Radoslav Davidović, László Dobson, Arne Elofsson, Gábor Erdős, Pascale Gaudet, Michelle Gwinn Giglio, Juliana Glavina, Javier Iserte, Valentín Iglesias, Zsófia E. Kálmán, Matteo Lambrughi, Emanuela Leonardi, Sonia Longhi, Sandra Macedo‐Ribeiro, Emiliano Maiani, Julia Marchetti, Cristina Marino‐Buslje, Attila Mészáros, Alexander Miguel Monzón, Giovanni Minervini, Suvarna Nadendla, Juliet F. Nilsson, Marián Novotný, Christos Ouzounis, Nicolás Palópoli, Elena Papaleo, Pedro José Barbosa Pereira, Gabriele Pozzati, Vasilis J. Promponas, Jordi Pujols, Alma Carolina Sánchez-Rocha, Martin Salas, Luciana Rodriguez Sawicki, Éva Schád, Aditi Shenoy, Tamás Szaniszló, Konstantinos D. Tsirigos, Nevena Veljković, Gustavo D. Parisi, Salvador Ventura, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
+
+Authorship: coauthor
+
+<https://doi.org/10.1093/nar/gkab1082>
 
 [DispHScan: A Multi-Sequence Web Tool for Predicting Protein Disorder as a Function of pH](https://doi.org/10.3390/biom11111596)
 
@@ -581,18 +593,6 @@ Carlos Pintado‐Grima, Valentín Iglesias, Jaime Santos, Vladimir Nikolaevich U
 Authorship: coauthor
 
 <https://doi.org/10.3390/biom11111596>
-
-[DisProt in 2022: improved quality and accessibility of protein intrinsic disorder annotation](https://doi.org/10.1093/nar/gkab1082)
-
-Nucleic Acids Research · 2021-10-20
-
-Authors & citation details
-
-Federica Quaglia, Bálint Mészáros, Edoardo Salladini, András Hatos, Rita Pancsa, Lucia Beatriz Chemes, Mátyás Pajkos, Tamás Lázár, Samuel Peña‐Díaz, Jaime Santos, Veronika Ács, Nazanin Farahi, Erzsébet Fichó, Maria Cristina Aspromonte, Claudio Bassot, Anastasia Chasapi, Norman E. Davey, Radoslav S. Davidović, László Dobson, Arne Elofsson, Gábor Erdős, Pascale Gaudet, Michelle Gwinn Giglio, Juliana Glavina, Javier Iserte, Valentín Iglesias, Zsófia E. Kálmán, Matteo Lambrughi, Emanuela Leonardi, Sonia Longhi, Sandra Macedo‐Ribeiro, Emiliano Maiani, Julia Marchetti, Cristina Marino‐Buslje, Attila Mészáros, Alexander Miguel Monzón, Giovanni Minervini, Suvarna Nadendla, Juliet F. Nilsson, Marián Novotný, Christos A. Ouzounis, Nicolás Palópoli, Elena Papaleo, Pedro José Barbosa Pereira, Gabriele Pozzati, Vasilis J. Promponas, Jordi Pujols, Alma Carolina Sánchez-Rocha, Martin Salas, Luciana Rodriguez Sawicki, Éva Schád, Aditi Shenoy, Tamás Szaniszló, Konstantinos D. Tsirigos, Nevena Veljković, Gustavo D. Parisi, Salvador Ventura, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
-
-Authorship: coauthor
-
-<https://doi.org/10.1093/nar/gkab1082>
 
 [SGnn: A Web Server for the Prediction of Prion-Like Domains Recruitment to Stress Granules Upon Heat Stress](https://doi.org/10.3389/fmolb.2021.718301)
 
@@ -608,7 +608,7 @@ Authorship: first
 
 [Prion‐like proteins: from computational approaches to proteome‐wide analysis](https://doi.org/10.1002/2211-5463.13213)
 
-FEBS Open Bio · 2021-05-31
+FEBS Open Bio · 2021-06-17
 
 Authors & citation details
 
@@ -624,7 +624,7 @@ Nature Methods · 2021-04-19
 
 Authors & citation details
 
-Marco Necci, Damiano Piovesan, Md Tamjidul Hoque, Ian Walsh, Sumaiya Iqbal, Michele Vendruscolo, Pietro Sormanni, Chen Wang, Daniele Raimondi, Ronesh Sharma, Yaoqi Zhou, Thomas Litfin, Oxana V. Galzitskaya, Wim Vranken, Björn Wallner, Claudio Mirabello, Nawar Malhis, Zsuzsanna Dosztányi, Bálint Mészáros, Jianzhao Gao, Kui Wang, Gang Hu, Zhonghua Wu, Zhonghua Wu, Alok K. Sharma, Alok K. Sharma, Jack Hanson, Kuldip K. Paliwal, Isabelle Callebaut, Tristan Bitard‐Feildel, Gabriele Orlando, Zhenling Peng, Jinbo Xu, Sheng Wang, Sheng Wang, Sheng Wang, David T. Jones, David T. Jones, Domenico Cozzetto, Jing Ru Yan, Jing Ru Yan, Jörg A. Gsponer, Jianlin Jack Cheng, Tianqi Wu, Tianqi Wu, Lukasz Kurgan, Vasilis J. Promponas, Stella Tamana, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Anastasia Chasapi, Christos A. Ouzounis, A. Keith Dunker, Andrey V. Kajava, Jeremy Y. Leclercq, Burcu Aykaç Fas, Matteo Lambrughi, Emiliano Maiani, Elena Papaleo, Lucia Beatriz Chemes, Nicolás S. González Foutel, Valentín Iglesias, Jordi Pujols, Salvador Ventura, Nicolás Palópoli, Gustavo D. Parisi, Claudio Bassot, Arne Elofsson, John Lamb, Marco Salvatore, András Hatos, Alexander Miguel Monzón, Martina Bevilacqua, Ivan Mičetić, Giovanni Minervini, Lisanna Paladin, Federica Quaglia, Emanuela Leonardi, Norman E. Davey, Tamás Horváth, Nikoletta Murvai, Rita Pancsa, Éva Schád, Beáta Szabó, Ágnes Tantos, Sandra Macedo‐Ribeiro, José A. Manso, Pedro José Barbosa Pereira, Radoslav S. Davidović, Nevena Veljković, Mátyás Pajkos, Tamás Szaniszló, Mainak Guharoy, Tamás Lázár, Péter Tompa, Silvio C. E. Tosatto
+Marco Necci, Damiano Piovesan, Md Tamjidul Hoque, Ian Walsh, Sumaiya Iqbal, Michele Vendruscolo, Pietro Sormanni, Chen Wang, Daniele Raimondi, Ronesh Sharma, Yaoqi Zhou, Thomas Litfin, Oxana V. Galzitskaya, Wim Vranken, Björn Wallner, Claudio Mirabello, Nawar Malhis, Zsuzsanna Dosztányi, Gábor Erdős, Bálint Mészáros, Jianzhao Gao, Kui Wang, Gang Hu, Zhonghua Wu, Alok K. Sharma, Jack Hanson, Kuldip K. Paliwal, Isabelle Callebaut, Tristan Bitard‐Feildel, Gabriele Orlando, Zhenling Peng, Jinbo Xu, Sheng Wang, David T. Jones, Domenico Cozzetto, Jing Ru Yan, Joerg Gsponer, Jianlin Cheng, Tianqi Wu, Tianqi Wu, Lukasz Kurgan, Vasilis J. Promponas, Stella Tamana, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Anastasia Chasapi, Christos Ouzounis, A. Keith Dunker, Andrey V. Kajava, Jeremy Y. Leclercq, Burcu Aykaç Fas, Matteo Lambrughi, Emiliano Maiani, Elena Papaleo, Lucia Beatriz Chemes, Lucía Álvarez, Nicolás S. González Foutel, Valentín Iglesias, Jordi Pujols, Salvador Ventura, Nicolás Palópoli, Gustavo D. Parisi, Claudio Bassot, Arne Elofsson, John Lamb, Marco Salvatore, András Hatos, Alexander Miguel Monzón, Martina Bevilacqua, Ivan Mičetić, Giovanni Minervini, Lisanna Paladin, Federica Quaglia, Emanuela Leonardi, Norman E. Davey, Tamás Horváth, Nikoletta Murvai, Rita Pancsa, Éva Schád, Beáta Szabó, Ágnes Tantos, Sandra Macedo‐Ribeiro, José A. Manso, Pedro José Barbosa Pereira, Radoslav Davidović, Nevena Veljković, Mátyás Pajkos, Tamás Szaniszló, Mainak Guharoy, Tamás Lázár, Péter Tompa, Silvio C. E. Tosatto
 
 Authorship: coauthor
 
@@ -658,7 +658,7 @@ Authorship: coauthor
 
 [SolupHred: a server to predict the pH-dependent aggregation of intrinsically disordered proteins](https://doi.org/10.1093/bioinformatics/btaa909)
 
-Bioinformatics · 2020-10-09
+Bioinformatics · 2020-10-24
 
 Authors & citation details
 
@@ -686,7 +686,7 @@ Antimicrobial Agents and Chemotherapy · 2020-04-11
 
 Authors & citation details
 
-Arnau Biosca, Inga Sidén‐Kiamos, Valentín Iglesias, Salvador Ventura, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Arnau Biosca, Inga Sidén‐Kiamos, Valentín Iglesias, Salvador Ventura, Xavier Fernàndez‐Busquets
 
 Authorship: coauthor
 
@@ -732,11 +732,11 @@ Authorship: coauthor
 
 [DisProt: intrinsic protein disorder annotation in 2020](https://doi.org/10.1093/nar/gkz975)
 
-Nucleic Acids Research · 2019-10-12
+Nucleic Acids Research · 2019-11-12
 
 Authors & citation details
 
-András Hatos, Alexander Miguel Monzón, Nicolás Palópoli, Lucı́a Álvarez, Burcu Aykaç Fas, Claudio Bassot, Martina Bevilacqua, Anastasia Chasapi, Lucia Beatriz Chemes, Norman E. Davey, Radoslav S. Davidović, A. Keith Dunker, Arne Elofsson, Julien Gobeill, Nicolás S. González Foutel, Mainak Guharoy, Tamás Horváth, Valentín Iglesias, Andrey V. Kajava, John Lamb, Matteo Lambrughi, Tamás Lázár, Jeremy Y. Leclercq, Emanuela Leonardi, Sandra Macedo‐Ribeiro, Emiliano Maiani, José A. Manso, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Bálint Mészáros, Ivan Mičetić, Giovanni Minervini, Nikoletta Murvai, Marco Necci, Christos A. Ouzounis, Mátyás Pajkos, Lisanna Paladin, Rita Pancsa, Elena Papaleo, Gustavo D. Parisi, Emilie Pasche, Vasilis J. Promponas, Jordi Pujols, Federica Quaglia, Patrick Ruch, Marco Salvatore, Éva Schád, Beáta Szabó, Tamás Szaniszló, Stella Tamana, Ágnes Tantos, Nevena Veljković, Salvador Ventura, Wim Vranken, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
+András Hatos, Alexander Miguel Monzón, Nicolás Palópoli, Lucía Álvarez, Burcu Aykaç Fas, Claudio Bassot, Martina Bevilacqua, Anastasia Chasapi, Lucia Beatriz Chemes, Norman E. Davey, Radoslav Davidović, A. Keith Dunker, Arne Elofsson, Julien Gobeill, Nicolás S. González Foutel, Mainak Guharoy, Tamás Horváth, Valentín Iglesias, Andrey V. Kajava, John Lamb, Matteo Lambrughi, Tamás Lázár, Jeremy Y. Leclercq, Emanuela Leonardi, Sandra Macedo‐Ribeiro, Emiliano Maiani, José A. Manso, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Bálint Mészáros, Ivan Mičetić, Giovanni Minervini, Nikoletta Murvai, Marco Necci, Christos Ouzounis, Mátyás Pajkos, Lisanna Paladin, Rita Pancsa, Elena Papaleo, Gustavo D. Parisi, Emilie Pasche, Vasilis J. Promponas, Jordi Pujols, Federica Quaglia, Patrick Ruch, Marco Salvatore, Éva Schád, Beáta Szabó, Tamás Szaniszló, Stella Tamana, Ágnes Tantos, Nevena Veljković, Salvador Ventura, Wim Vranken, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
 
 Authorship: coauthor
 
@@ -756,7 +756,7 @@ Authorship: coauthor
 
 [Aggrescan3D (A3D) 2.0: prediction and engineering of protein solubility](https://doi.org/10.1093/nar/gkz321)
 
-Nucleic Acids Research · 2019-04-21
+Nucleic Acids Research · 2019-05-03
 
 Authors & citation details
 
@@ -765,6 +765,18 @@ Valentín Iglesias, Jordi Pujols, Mateusz Kurciński, Sebastian Kmiecik, Salvado
 Authorship: coauthor
 
 <https://doi.org/10.1093/nar/gkz321>
+
+[Formation of Cross-Beta Supersecondary Structure by Soft-Amyloid Cores: Strategies for Their Prediction and Characterization](https://doi.org/10.1007/978-1-4939-9161-7_12)
+
+Methods in molecular biology · 2019-04-04
+
+Authors & citation details
+
+M. Rosario Fernández, Irantzu Pallarès, Valentín Iglesias, Jaime Santos, Salvador Ventura
+
+Authorship: coauthor
+
+<https://doi.org/10.1007/978-1-4939-9161-7_12>
 
 [In silico Characterization of Human Prion-Like Proteins: Beyond Neurological Diseases](https://doi.org/10.3389/fphys.2019.00314)
 
@@ -780,7 +792,7 @@ Authorship: first
 
 [Aggrescan3D standalone package for structure-based prediction of protein aggregation properties](https://doi.org/10.1093/bioinformatics/btz143)
 
-Bioinformatics · 2019-02-27
+Bioinformatics · 2019-03-02
 
 Authors & citation details
 
@@ -802,18 +814,6 @@ Authorship: first
 
 <https://doi.org/10.1186/s12859-019-2601-3>
 
-[Formation of Cross-Beta Supersecondary Structure by Soft-Amyloid Cores: Strategies for Their Prediction and Characterization](https://doi.org/10.1007/978-1-4939-9161-7_12)
-
-Methods in molecular biology · 2019-01-01
-
-Authors & citation details
-
-M. Rosario Fernández, Irantzu Pallarès, Valentín Iglesias, Jaime Santos, Salvador Ventura
-
-Authorship: coauthor
-
-<https://doi.org/10.1007/978-1-4939-9161-7_12>
-
 2018 1
 
 [Discovering Putative Prion-Like Proteins in Plasmodium falciparum: A Computational and Experimental Analysis](https://doi.org/10.3389/fmicb.2018.01737)
@@ -822,7 +822,7 @@ Frontiers in Microbiology · 2018-08-07
 
 Authors & citation details
 
-Irantzu Pallarès, Natalia Sánchez de Groot, Valentín Iglesias, Ricardo Sant’Anna, Arnau Biosca, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets, Salvador Ventura
+Irantzu Pallarès, Natalia Sánchez de Groot, Valentín Iglesias, Ricardo Sant’Anna, Arnau Biosca, Xavier Fernàndez‐Busquets, Salvador Ventura
 
 Authorship: coauthor
 
@@ -832,7 +832,7 @@ Authorship: coauthor
 
 [Characterization of Soft Amyloid Cores in Human Prion-Like Proteins](https://doi.org/10.1038/s41598-017-09714-z)
 
-Scientific Reports · 2017-09-15
+Scientific Reports · 2017-09-21
 
 Authors & citation details
 
@@ -844,7 +844,7 @@ Authorship: coauthor
 
 [Perfecting prediction of mutational impact on the aggregation propensity of the ALS ‐associated hn RNPA 2 prion‐like protein](https://doi.org/10.1002/1873-3468.12698)
 
-FEBS Letters · 2017-05-25
+FEBS Letters · 2017-06-18
 
 Authors & citation details
 
@@ -856,7 +856,7 @@ Authorship: coauthor
 
 [Prion-like proteins and their computational identification in proteomes](https://doi.org/10.1080/14789450.2017.1304214)
 
-Expert Review of Proteomics · 2017-03-08
+Expert Review of Proteomics · 2017-03-20
 
 Authors & citation details
 

@@ -1,6 +1,6 @@
 # Weronika Puchała
 
-Research profile and academic CV of Weronika Puchała: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Weronika Puchała at BioGenies.
 
 ![Weronika Puchała](../fig/ppl/wp.png)
 
@@ -170,7 +170,7 @@ Zenodo (CERN European Organization for Nuclear Research) · 2026-09-08
 
 Authors & citation details
 
-Michał Kistowski, Weronika Puchała, Kamil Steczkiewicz, Igor Zhukov, Wojciech Bal, Michał Dadlez
+Michał Kistowski, Weronika Puchała, Jacek Olędzki, Kamil Steczkiewicz, Igor Zhukov, Wojciech Bal, Michał Dadlez
 
 Authorship: coauthor
 
@@ -194,7 +194,7 @@ Bioinformatics · 2026-02-28
 
 Authors & citation details
 
-Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Jan Burdukiewicz
+Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Burdukiewicz
 
 Authorship: first
 
@@ -210,7 +210,7 @@ Zenodo (CERN European Organization for Nuclear Research) · 2026-02-20
 
 Authors & citation details
 
-Weronika Puchała, Michał Jan Burdukiewicz
+Weronika Puchała, Michał Burdukiewicz
 
 Authorship: first
 
@@ -222,7 +222,7 @@ Zenodo (CERN European Organization for Nuclear Research) · 2026-02-09
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Weronika Puchała
+Michał Burdukiewicz, Weronika Puchała
 
 Authorship: last
 
@@ -236,7 +236,7 @@ Journal of Proteome Research · 2025-03-19
 
 Authors & citation details
 
-Weronika Puchała, Michał Kistowski, Lilia Zhukova, Michał Jan Burdukiewicz, Michał Dadlez
+Weronika Puchała, Michał Kistowski, Lilia Zhukova, Michał Burdukiewicz, Michał Dadlez
 
 Authorship: first
 
@@ -246,11 +246,11 @@ Authorship: first
 
 [HaDeX: an R package and web-server for analysis of data from hydrogen–deuterium exchange mass spectrometry experiments](https://doi.org/10.1093/bioinformatics/btaa587)
 
-Bioinformatics · 2020-06-16
+Bioinformatics · 2020-06-24
 
 Authors & citation details
 
-Weronika Puchała, Michał Jan Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
+Weronika Puchała, Michał Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
 
 Authorship: first
 
@@ -264,7 +264,7 @@ Authorship: first
 
 Authors & citation details
 
-Weronika Puchała, Michał Jan Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
+Weronika Puchała, Michał Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
 
 Authorship: first, corresponding
 

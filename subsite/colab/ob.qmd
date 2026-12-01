@@ -1,6 +1,7 @@
 ---
 title: 'Oriol Bárcenas'
 description: "Academic CV and research profile of Oriol Bárcenas, a BioGenies collaborator."
+body-classes: researcher-profile
 profile-image: ../fig/ppl/ob.png
 sidebar: false
 format:
@@ -14,73 +15,28 @@ knitr:
   opts_chunk:
     out.width: '95%'
 ---
-    
-```{r, echo=FALSE, message=FALSE,include=FALSE}
-load('../../data/bg_df_data.RData')
-whois <- 'Oriol'
 
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "Oriol"
 source('../../R/resume_fun.R')
 openalex_id <- basic_info(whois)$openalex_id
 library(fontawesome)
 ```
 
-
-
-<!-- # 📝 **Bio** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(basic_info(whois)$bio)` -->
-
 ## Contact
-
 
 [Email](mailto:Oriol.Barcenas@uab.cat)
 [ORCID](https://orcid.org/0000-0002-8439-4005)
 
-
-<!-- # 🚀 **Research stays** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- research_stay(whois) -->
-<!-- ``` -->
-
-<!-- # 💻🧫 **Experience** -->
-  
-<!-- ------------------------------------------------------------------------ -->
-    
-<!-- ```{r, echo=FALSE, message=FALSE} -->
-<!-- work(whois) -->
-<!-- ``` -->
-
-<!-- # 🎓 **Education** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(education(whois)$new_col)` -->
-
-
 ## Conferences, workshops and training
-
 
 ```{r, echo=FALSE, message=FALSE}
 conf_work(whois)
 ```
 
-
 ## Publications
-
 
 ```{r, echo=FALSE, message=FALSE, error=FALSE, warning=FALSE}
 pubs(whois, openalex_id)
 ```
-
-
-<!-- # 🧑🏻‍🔬 **Other activities** -->
-
-<!-- ------------------------------------------------------------------------ -->
-
-<!-- `r stringr::str_flatten(other_act(whois)$new_col)` -->
-

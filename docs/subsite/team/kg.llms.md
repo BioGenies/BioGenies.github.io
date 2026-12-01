@@ -1,6 +1,6 @@
 # Krystyna (Krysia) Grzesiak
 
-Research profile and academic CV of Krystyna (Krysia) Grzesiak: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Krystyna (Krysia) Grzesiak at BioGenies.
 
 ![Krystyna (Krysia) Grzesiak](../fig/ppl/kg.jpeg)
 
@@ -148,7 +148,7 @@ Talks, posters & participation (1)
 
 ## Publications
 
-6 publications listed · most recent first
+7 publications listed · most recent first
 
 [HaDeX2: multi-dimensional analysis of hydrogen–deuterium exchange mass spectrometry data](https://doi.org/10.1093/bioinformatics/btag128)
 
@@ -156,7 +156,7 @@ Bioinformatics · 2026-02-28
 
 Authors & citation details
 
-Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Jan Burdukiewicz
+Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -164,7 +164,7 @@ Authorship: coauthor
 
 [Do we Need Dozens of Methods for Real World Missing Value Imputation?](https://doi.org/10.48550/arxiv.2511.04833)
 
-arXiv (Cornell University) · 2025-11-06
+arXiv · 2025-11-06
 
 Authors & citation details
 
@@ -174,9 +174,25 @@ Authorship: first
 
 <https://doi.org/10.48550/arxiv.2511.04833>
 
+[Efficient Solvers for SLOPE in R, Python, Julia, and C++](https://doi.org/10.48550/arxiv.2511.02430)
+
+arXiv · 2025-11-04
+
+Authors & citation details
+
+Małgorzata Bogdan, Krystyna Grzesiak, Mathurin Massias, Jonas Wallin
+
+Authorship: coauthor
+
+<https://doi.org/10.48550/arxiv.2511.02430>
+
+Earlier publications (4)
+
+2025 2
+
 [How to rank imputation methods?](https://doi.org/10.48550/arxiv.2507.11297)
 
-arXiv (Cornell University) · 2025-07-15
+arXiv · 2025-07-15
 
 Authors & citation details
 
@@ -186,17 +202,13 @@ Authorship: coauthor
 
 <https://doi.org/10.48550/arxiv.2507.11297>
 
-Earlier publications (3)
-
-2025 1
-
 [Comparative analysis of anticoagulant influence on PMI estimation based on porcine blood metabolomics profile measured using GC-MS](https://doi.org/10.3389/fmolb.2024.1400622)
 
 Frontiers in Molecular Biosciences · 2025-01-07
 
 Authors & citation details
 
-Patrycja Mojsak, Paulina Samczuk, Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
+Patrycja Mojsak, Paulina Samczuk, Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
 
 Authorship: coauthor
 
@@ -210,7 +222,7 @@ TrAC Trends in Analytical Chemistry · 2024-06-18
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
+Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
 
 Authorship: coauthor
 
@@ -218,11 +230,11 @@ Authorship: coauthor
 
 [imputomics: web server and R package for missing values imputation in metabolomics data](https://doi.org/10.1093/bioinformatics/btae098)
 
-Bioinformatics · 2024-02-19
+Bioinformatics · 2024-02-20
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Burdukiewicz
 
 Authorship: first
 

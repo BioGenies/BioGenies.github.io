@@ -1,6 +1,6 @@
 # Mariia Rutkowska
 
-Research profile and academic CV of Mariia Rutkowska: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Mariia Rutkowska at BioGenies.
 
 ![Mariia Rutkowska](../fig/ppl/mr.jpeg)
 
@@ -35,6 +35,18 @@ Clinical Research Centre · Medical University of Białystok · Białystok · Po
 BoneLab Dresden · Dresden · Germany
 
 ![](../fig/flags/de.svg) Dresden, Germany
+
+## Experience
+
+![Medical University of Białystok logo](../fig/logo/MUB_logo.png)
+
+2025-07-01 – ongoing
+
+### Senior technician \| Bioinformatician
+
+Metabolomics Laboratory · Clinical Research Centre · Medical University of Białystok
+
+![](../fig/flags/pl.svg) Białystok, Poland
 
 ## Education
 

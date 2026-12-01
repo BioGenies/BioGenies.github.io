@@ -4,7 +4,7 @@ Academic CV and research profile of Rafał Kolenda, a BioGenies collaborator.
 
 ## Publications
 
-41 publications listed · most recent first
+37 publications listed · most recent first
 
 [Copper is an intestinal habitat filter affecting the gut microbiota interactions with Salmonella Typhimurium](https://doi.org/10.1186/s40168-025-02322-4)
 
@@ -12,23 +12,11 @@ Microbiome · 2026-03-28
 
 Authors & citation details
 
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
+Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Burdukiewicz, Mark Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
 
 Authorship: first, corresponding
 
 <https://doi.org/10.1186/s40168-025-02322-4>
-
-[Additional file 3 of Copper is an intestinal habitat filter affecting the gut microbiota interactions with Salmonella Typhimurium](https://doi.org/10.6084/m9.figshare.31969200)
-
-Figshare · 2026-03-28
-
-Authors & citation details
-
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwenaelle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
-
-Authorship: first
-
-<https://doi.org/10.6084/m9.figshare.31969200>
 
 [Reversible excision of the wzy locus in Salmonella Typhimurium may aid recovery following phage predation](https://doi.org/10.1371/journal.pgen.1011688)
 
@@ -42,10 +30,6 @@ Authorship: coauthor
 
 <https://doi.org/10.1371/journal.pgen.1011688>
 
-Earlier publications (38)
-
-2025 2
-
 [SanA is an inner membrane protein mediating Salmonella Typhimurium infection](https://doi.org/10.1128/spectrum.02833-24)
 
 Microbiology Spectrum · 2025-04-30
@@ -57,6 +41,10 @@ Adrianna Stypułkowska, Rafał Kolenda, Ewa Carolak, Joanna Czajkowska, Agata Du
 Authorship: coauthor
 
 <https://doi.org/10.1128/spectrum.02833-24>
+
+Earlier publications (34)
+
+2025 1
 
 [Avian pathogenic Escherichia coli-targeting phages for biofilm biocontrol in the poultry industry](https://doi.org/10.1016/j.vetmic.2024.110363)
 
@@ -70,19 +58,7 @@ Authorship: coauthor
 
 <https://doi.org/10.1016/j.vetmic.2024.110363>
 
-2024 8
-
-[Reversible excision of the wzy locus in Salmonella Typhimurium may aid recovery following phage predation](https://doi.org/10.1101/2024.09.17.613263)
-
-bioRxiv (Cold Spring Harbor Laboratory) · 2024-09-17
-
-Authors & citation details
-
-Oliver J. Charity, Gaetan J. A. Thilliez, Haider Al-Khanaq, Luke Acton, Rafał Kolenda, Matt Bawn, Liljana Petrovska, Robert A. Kingsley
-
-Authorship: coauthor
-
-<https://doi.org/10.1101/2024.09.17.613263>
+2024 6
 
 [adhesiomeR: a tool for Escherichia coli adhesin classification and analysis](https://doi.org/10.1186/s12864-024-10525-6)
 
@@ -90,7 +66,7 @@ BMC Genomics · 2024-06-17
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Michał Jan Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
+Katarzyna Sidorczuk, Michał Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
 
 Authorship: last, corresponding
 
@@ -102,7 +78,7 @@ Veterinary Research · 2024-05-31
 
 Authors & citation details
 
-Adrianna Aleksandrowicz, Rikke Brødsgaard Kjærup, Krzysztof Grzymajło, Javier Muñoz, Javier Muñoz, Dominika Borowska, Samantha Sives, Lonneke Vervelde, Tina Sørensen Dalgaard, Robert A. Kingsley, Rafał Kolenda
+Adrianna Aleksandrowicz, Rikke Brødsgaard Kjærup, Krzysztof Grzymajło, Javier Muñoz, Dominika Borowska, Samantha Sives, Lonneke Vervelde, Tina Sørensen Dalgaard, Robert A. Kingsley, Rafał Kolenda
 
 Authorship: last, corresponding
 
@@ -116,7 +92,7 @@ Authors & citation details
 
 Muhammad Moman Khan, Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Christina Ludwig, Aamir Ali, Robert A. Kingsley, Peter Schierack, Rafał Kolenda
 
-Authorship: last
+Authorship: last, corresponding
 
 <https://doi.org/10.1128/spectrum.02606-23>
 
@@ -134,11 +110,11 @@ Authorship: coauthor
 
 [imputomics: web server and R package for missing values imputation in metabolomics data](https://doi.org/10.1093/bioinformatics/btae098)
 
-Bioinformatics · 2024-02-19
+Bioinformatics · 2024-02-20
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -155,18 +131,6 @@ Adrianna Aleksandrowicz, Rafał Kolenda, Teresa L. M. Thurston, Jarosław Sucha�
 Authorship: coauthor
 
 <https://doi.org/10.3389/fmicb.2023.1340143>
-
-[SanA is an inner membrane protein mediating the early stages of Salmonella infection](https://doi.org/10.1101/2024.01.05.574334)
-
-bioRxiv (Cold Spring Harbor Laboratory) · 2024-01-05
-
-Authors & citation details
-
-Adrianna Aleksandrowicz, Rafał Kolenda, Teresa L. M. Thurston, Krzysztof Grzymajło
-
-Authorship: coauthor
-
-<https://doi.org/10.1101/2024.01.05.574334>
 
 2023 4
 
@@ -200,9 +164,9 @@ Microbial Genomics · 2023-04-27
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Jan Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
+Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
 
-Authorship: last
+Authorship: last, corresponding
 
 <https://doi.org/10.1099/mgen.0.000999>
 
@@ -218,19 +182,7 @@ Authorship: coauthor
 
 <https://doi.org/10.1016/j.fm.2023.104237>
 
-2022 4
-
-[Strain and serovar variants of Salmonella enterica exhibit diverse tolerance to food chain-related stress](https://doi.org/10.1101/2022.10.11.511718)
-
-bioRxiv (Cold Spring Harbor Laboratory) · 2022-10-11
-
-Authors & citation details
-
-Hannah V. Pye, Gaetan J. A. Thilliez, Luke Acton, Rafał Kolenda, Haider Al-Khanaq, Robert A. Kingsley
-
-Authorship: coauthor
-
-<https://doi.org/10.1101/2022.10.11.511718>
+2022 3
 
 [Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data](https://doi.org/10.1093/bib/bbac343)
 
@@ -238,7 +190,7 @@ Briefings in Bioinformatics · 2022-08-21
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -276,9 +228,9 @@ Microbial Genomics · 2021-12-23
 
 Authors & citation details
 
-Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Burdukiewicz, Peter Schierack
 
-Authorship: first
+Authorship: first, corresponding
 
 <https://doi.org/10.1099/mgen.0.000743>
 
@@ -326,9 +278,9 @@ Applied and Environmental Microbiology · 2020-11-02
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Adrianna Aleksandrowicz, Aamir Ali, István Szabó, Karsten Tedin, Josefin Bartholdson Scott, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Adrianna Aleksandrowicz, Aamir Ali, István Szabó, Karsten Tedin, Josefin Bartholdson Scott, Peter Schierack
 
-Authorship: first
+Authorship: first, corresponding
 
 <https://doi.org/10.1128/aem.02177-20>
 
@@ -390,7 +342,7 @@ Frontiers in Immunology · 2018-08-28
 
 Authors & citation details
 
-Mandy Sowa, Rafał Kolenda, Daniel C. Baumgart, Daniel C. Baumgart, Johann Pratschke, Mária Papp, Tamás Tornai, Jarosław Suchański, Dimitrios Petrou Bogdanos, Maria G. Mytilinaiou, Martin Walter Laass, Christoph Schramm, André Franke, Dirk Roggenbuck, Peter Schierack
+Mandy Sowa, Rafał Kolenda, Daniel C. Baumgart, Johann Pratschke, Mária Papp, Tamás Tornai, Jarosław Suchański, Dimitrios Petrou Bogdanos, Maria G. Mytilinaiou, Martin Walter Laass, Karsten Conrad, Christoph Schramm, André Franke, Dirk Roggenbuck, Peter Schierack
 
 Authorship: coauthor
 
@@ -402,7 +354,7 @@ Frontiers in Microbiology · 2018-08-22
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
 
 Authorship: first
 
@@ -442,7 +394,7 @@ Ecotoxicology and Environmental Safety · 2016-12-19
 
 Authors & citation details
 
-Maciej Durkalec, Rafał Kolenda, Tomasz B. Owczarek, Agnieszka Nawrocka, Jędrzej Grzegrzółka, Piotr Dzięgiel, Piotr Andrzej Socha, R. Kołacz, Peter Schierack
+Maciej Durkalec, Rafał Kolenda, Tomasz B. Owczarek, Agnieszka Nawrocka, Jędrzej Grzegrzółka, Piotr Dzięgiel, Piotr Andrzej Socha, R. Kołacz, Peter Schierack, J. Żmudzki
 
 Authorship: coauthor, corresponding
 
@@ -452,7 +404,7 @@ Authorship: coauthor, corresponding
 
 [First molecular characterization of Sarcocystis tenella in Tatra chamois (Rupicapra rupicapra tatrica) in Poland](https://doi.org/10.1007/s00436-015-4619-4)
 
-Parasitology Research · 2015-07-22
+Parasitology Research · 2015-07-24
 
 Authors & citation details
 
@@ -468,7 +420,7 @@ Frontiers in Cellular and Infection Microbiology · 2015-03-12
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Peter Schierack
 
 Authorship: first
 
@@ -490,7 +442,7 @@ Authorship: coauthor
 
 [Molecular characterization of Sarcocystis species from Polish roe deer based on ssu rRNA and cox1 sequence analysis](https://doi.org/10.1007/s00436-014-3966-x)
 
-Parasitology Research · 2014-06-19
+Parasitology Research · 2014-06-20
 
 Authors & citation details
 

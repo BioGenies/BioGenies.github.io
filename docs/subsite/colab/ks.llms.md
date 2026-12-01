@@ -214,7 +214,7 @@ Talks, posters & participation (1)
 
 ## Publications
 
-29 publications listed · most recent first
+26 publications listed · most recent first
 
 [Temporal strain-resolved metagenomics associates IBD dysbiosis with gastrointestinal inflammation](https://doi.org/10.1038/s41467-026-78621-7)
 
@@ -222,7 +222,7 @@ Nature Communications · 2026-10-21
 
 Authors & citation details
 
-Rebecca Ansorge, Stefano Romano, Clémence Frioux, Tamas Douglas Korcsmaros, Nathalie Juge, Katarzyna Sidorczuk, Falk Hildebrand
+Rebecca Ansorge, Stefano Romano, Clémence Frioux, Tamás Korcsmáros, Nathalie Juge, Katarzyna Sidorczuk, Falk Hildebrand
 
 Authorship: coauthor
 
@@ -234,7 +234,7 @@ Nature Communications · 2026-09-15
 
 Authors & citation details
 
-Nadia J. Fernandes, Mingzhu Cai, Frederick J. Warren, Anthony Duncan, José Iván Serrano-Contreras, Katarzyna Sidorczuk, Andrés Bernal, Andrés Bernal, Katerina Petropoulou, Natalia Pérez‐Moral, Isabel García‐Pérez, Cathrina H. Edwards, Elaine C. Holmes, Julien Wist, Gary Steven Frost
+Nadia J. Fernandes, Mingzhu Cai, Frederick J. Warren, Anthony Duncan, Hannah C. Harris, José Iván Serrano-Contreras, Katarzyna Sidorczuk, Andrés Bernal, Andrés Castillo, Katerina Petropoulou, Dominic M Blunt, Natalia Pérez‐Moral, Isabel García‐Pérez, Cathrina H. Edwards, Falk Hildebrand, Elaine C. Holmes, Julien Wist, Gary Steven Frost
 
 Authorship: coauthor
 
@@ -246,15 +246,15 @@ Code Ocean · 2026-08-12
 
 Authors & citation details
 
-Nadia J. Fernandes, Mingzhu Cai, Frederick J. Warren, José Iván Serrano-Contreras, Katarzyna Sidorczuk, Andres Bernal, Katerina Petropoulou, Dominic M Blunt, Natalia Pérez‐Moral, Isabel García‐Pérez, Falk Hildebrand, Elaine C. Holmes
+Nadia J. Fernandes, Mingzhu Cai, Frederick J. Warren, Anthony Duncan, José Iván Serrano-Contreras, Katarzyna Sidorczuk, Katerina Petropoulou, Dominic M Blunt, Natalia Pérez‐Moral, Isabel García‐Pérez, Falk Hildebrand, Elaine C. Holmes, Julien Wist
 
 Authorship: coauthor
 
 <https://doi.org/10.24433/co.3003445.v1>
 
-Earlier publications (26)
+Earlier publications (23)
 
-2026 4
+2026 3
 
 [Supplementation with effective microorganisms in earthen ponds affects common carp growth and abundance of specific bacterial families](https://doi.org/10.1186/s12864-026-13093-z)
 
@@ -262,7 +262,7 @@ BMC Genomics · 2026-06-23
 
 Authors & citation details
 
-Michalina Jakimowicz, Katarzyna Sidorczuk, David C. Huyben, Falk Hildebrand, Łukasz Napora-Rutkowski, Piotr Hajduk, Marek Sztuka, Magda Mielczarek, Magda Mielczarek, Dawid Słomian, Laura Jarosz, Joanna Szyda
+Michalina Jakimowicz, Katarzyna Sidorczuk, David C. Huyben, Falk Hildebrand, Łukasz Napora-Rutkowski, Marek Sztuka, Magda Mielczarek, Magda Mielczarek, Dawid Słomian, Joanna Szyda
 
 Authorship: coauthor
 
@@ -274,23 +274,11 @@ Microbiome · 2026-03-28
 
 Authors & citation details
 
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
+Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Burdukiewicz, Mark Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
 
 Authorship: coauthor
 
 <https://doi.org/10.1186/s40168-025-02322-4>
-
-[Additional file 3 of Copper is an intestinal habitat filter affecting the gut microbiota interactions with Salmonella Typhimurium](https://doi.org/10.6084/m9.figshare.31969200)
-
-Figshare · 2026-03-28
-
-Authors & citation details
-
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwenaelle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
-
-Authorship: coauthor
-
-<https://doi.org/10.6084/m9.figshare.31969200>
 
 [Deep Learning and feature selection in the bioinformatic modelling of functionally annotated microbial communities in aquaculture](https://doi.org/10.31274/wcgalp.23784)
 
@@ -304,15 +292,15 @@ Authorship: coauthor
 
 <https://doi.org/10.31274/wcgalp.23784>
 
-2025 7
+2025 5
 
 [Bioinformatics Processing of Whole Metagenome Shotgun Datasets](https://doi.org/10.1007/978-1-0716-5009-7_11)
 
-Springer protocols handbooks/Springer protocols · 2025-12-04
+Springer protocols handbooks/Springer protocols · 2025-12-05
 
 Authors & citation details
 
-Wing Koon, Katarzyna Sidorczuk, Alise Jany Ponsero, Sumeet K. Tiwari, Falk Hildebrand, Andrea Telatin
+Anthony Duncan, Wing Koon, Katarzyna Sidorczuk, Alise J. Ponsero, Sumeet K. Tiwari, Falk Hildebrand, Andrea Telatin
 
 Authorship: coauthor
 
@@ -320,31 +308,19 @@ Authorship: coauthor
 
 [Bioinformatics Processing of 16S Datasets](https://doi.org/10.1007/978-1-0716-5009-7_10)
 
-Springer protocols handbooks/Springer protocols · 2025-12-04
+Springer protocols handbooks/Springer protocols · 2025-12-05
 
 Authors & citation details
 
-Alise Jany Ponsero, Judit Tálas, Katarzyna Sidorczuk, Wing Koon, Falk Hildebrand, Andrea Telatin
+Alise J. Ponsero, Anthony Duncan, Judit Tálas, Katarzyna Sidorczuk, Wing Koon, Falk Hildebrand, Andrea Telatin
 
 Authorship: coauthor
 
 <https://doi.org/10.1007/978-1-0716-5009-7_10>
 
-[Dietary Modulation of The Human Small Intestine Metabolome and Microbiome](https://doi.org/10.1101/2025.11.25.25340785)
-
-medRxiv · 2025-11-27
-
-Authors & citation details
-
-Nadia J. Fernandes, Mingzhu Cai, Frederick J. Warren, Anthony Duncan, Hannah C. Harris, Katarzyna Sidorczuk, Andrés Bernal, Katerina Petropoulou, Dominic M Blunt, Natalia Pérez‐Moral, Isabel García‐Pérez, Cathrina H. Edwards, Falk Hildebrand, Elaine C. Holmes, Julien Wist, Gary Steven Frost
-
-Authorship: coauthor
-
-<https://doi.org/10.1101/2025.11.25.25340785>
-
 [Detecting signatures underlying the composition of biological data](https://doi.org/10.1093/nar/gkaf1388)
 
-Nucleic Acids Research · 2025-11-22
+Nucleic Acids Research · 2025-11-26
 
 Authors & citation details
 
@@ -366,29 +342,17 @@ Authorship: coauthor
 
 <https://doi.org/10.3390/ijms26125569>
 
-[1284: SPATIOTEMPORAL PROFILING OF THE HUMAN SMALL INTESTINAL MICROBIOME](https://doi.org/10.1016/s0016-5085(25)01662-2)
+[SPATIOTEMPORAL PROFILING OF THE HUMAN SMALL INTESTINAL MICROBIOME](https://doi.org/10.1016/s0016-5085(25)01662-2)
 
 Gastroenterology · 2025-05-01
 
 Authors & citation details
 
-Frederick J. Warren, Nadia J. Fernandes, Katarzyna Sidorczuk, Katerina Petropoulou, Hannah C. Harris, Isabel García‐Pérez, Falk Hildebrand, Gary Steven Frost
+Frederick J. Warren, Nadia J. Fernandes, Mingzhu Cai, Katarzyna Sidorczuk, Anthony Duncan, Katerina Petropoulou, Hannah C. Harris, Isabel García‐Pérez, Falk Hildebrand, Gary Steven Frost
 
 Authorship: coauthor
 
 <https://doi.org/10.1016/s0016-5085(25)01662-2>
-
-[Supplementation with Effective Microorganisms in Earthen Ponds Affects Common Carp Growth But Not Overall Microbial Communities](https://doi.org/10.1101/2025.07.07.663436)
-
-bioRxiv (Cold Spring Harbor Laboratory) · 2025-01-01
-
-Authors & citation details
-
-Michalina Jakimowicz, Katarzyna Sidorczuk, David C. Huyben, Falk Hildebrand, Łukasz Napora-Rutkowski, Marek Sztuka, Magda Mielczarek, Magda Mielczarek, Dawid Słomian, Joanna Szyda
-
-Authorship: coauthor
-
-<https://doi.org/10.1101/2025.07.07.663436>
 
 2024 2
 
@@ -398,7 +362,7 @@ BMC Genomics · 2024-06-17
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Michał Jan Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
+Katarzyna Sidorczuk, Michał Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
 
 Authorship: first
 
@@ -420,7 +384,7 @@ Authorship: coauthor
 
 [Why IBD is so hard to treat – and how scientists are making progress](https://doi.org/10.64628/ab.64f65khy6)
 
-2023-12-21
+The Conversation · 2023-12-21
 
 Authors & citation details
 
@@ -448,7 +412,7 @@ Scientific Reports · 2023-05-24
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Jakub Kała, Henrik Nielsen, Filip Pietluch, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Jakub Kała, Henrik Nielsen, Filip Pietluch, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: first
 
@@ -460,7 +424,7 @@ Microbial Genomics · 2023-04-27
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Jan Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
+Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
 
 Authorship: first
 
@@ -474,7 +438,7 @@ Briefings in Bioinformatics · 2022-08-21
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: first
 
@@ -486,7 +450,7 @@ Computational and Structural Biotechnology Journal · 2022-01-01
 
 Authors & citation details
 
-Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Jan Burdukiewicz
+Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -500,11 +464,23 @@ Microbial Genomics · 2021-12-23
 
 Authors & citation details
 
-Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Burdukiewicz, Peter Schierack
 
 Authorship: coauthor
 
 <https://doi.org/10.1099/mgen.0.000743>
+
+[Correction to: The Photosynthetic Adventure of Paulinella Spp](https://doi.org/10.1007/978-3-030-51849-3_24)
+
+Results and problems in cell differentiation · 2021-07-13
+
+Authors & citation details
+
+Przemysław Gagat, Katarzyna Sidorczuk, Filip Pietluch, Paweł Mackiewicz
+
+Authorship: coauthor
+
+<https://doi.org/10.1007/978-3-030-51849-3_24>
 
 [Whatever makes them stick – Adhesins of avian pathogenic Escherichia coli](https://doi.org/10.1016/j.vetmic.2021.109095)
 
@@ -518,9 +494,11 @@ Authorship: coauthor
 
 <https://doi.org/10.1016/j.vetmic.2021.109095>
 
-[Correction to: The Photosynthetic Adventure of Paulinella Spp](https://doi.org/10.1007/978-3-030-51849-3_24)
+2020 3
 
-Results and problems in cell differentiation · 2021-01-01
+[The Photosynthetic Adventure of Paulinella Spp](https://doi.org/10.1007/978-3-030-51849-3_13)
+
+Results and problems in cell differentiation · 2020-12-03
 
 Authors & citation details
 
@@ -528,9 +506,7 @@ Przemysław Gagat, Katarzyna Sidorczuk, Filip Pietluch, Paweł Mackiewicz
 
 Authorship: coauthor
 
-<https://doi.org/10.1007/978-3-030-51849-3_24>
-
-2020 3
+<https://doi.org/10.1007/978-3-030-51849-3_13>
 
 [CancerGram: An Effective Classifier for Differentiating Anticancer from Antimicrobial Peptides](https://doi.org/10.3390/pharmaceutics12111045)
 
@@ -538,7 +514,7 @@ Pharmaceutics · 2020-10-31
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
 
 Authorship: coauthor
 
@@ -550,23 +526,11 @@ International Journal of Molecular Sciences · 2020-06-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
 
 Authorship: coauthor
 
 <https://doi.org/10.3390/ijms21124310>
-
-[The Photosynthetic Adventure of Paulinella Spp](https://doi.org/10.1007/978-3-030-51849-3_13)
-
-Results and problems in cell differentiation · 2020-01-01
-
-Authors & citation details
-
-Przemysław Gagat, Katarzyna Sidorczuk, Filip Pietluch, Paweł Mackiewicz
-
-Authorship: coauthor
-
-<https://doi.org/10.1007/978-3-030-51849-3_13>
 
 2018 1
 

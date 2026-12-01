@@ -1,6 +1,6 @@
 # Laura Bąkała
 
-Research profile and academic CV of Laura Bąkała: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Laura Bąkała at BioGenies.
 
 ![Laura Bąkała](../fig/ppl/lb.png)
 
@@ -18,7 +18,7 @@ Nucleic Acids Research · 2022-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Natalia Szymańska, Jakub Wiktor Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
+Michał Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Jakub W. Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
 
 Authorship: coauthor
 
@@ -30,7 +30,7 @@ Briefings in Bioinformatics · 2022-08-21
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -42,7 +42,7 @@ Pharmaceutics · 2020-10-31
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
 
 Authorship: coauthor
 

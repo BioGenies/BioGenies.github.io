@@ -1,0 +1,24 @@
+---
+title: 'Kinga Nazaruk'
+description: 'Academic CV, research experience and publications of Kinga Nazaruk at BioGenies.'
+body-classes: researcher-profile
+sidebar: false
+format:
+  html:
+    grid:
+      sidebar-width: 0px
+      body-width: 1050px
+      margin-width: 220px
+      gutter-width: 1.5rem
+knitr:
+  opts_chunk:
+    out.width: '95%'
+---
+
+```{r, echo=FALSE, message=FALSE, include=FALSE}
+load('../../data/bg_df_data.RData')
+whois <- "KingaN"
+source('../../R/resume_fun.R')
+openalex_id <- basic_info(whois)$openalex_id
+library(fontawesome)
+```

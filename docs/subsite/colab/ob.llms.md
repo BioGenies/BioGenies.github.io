@@ -44,6 +44,18 @@ Talks, posters & participation (1)
 
 24 publications listed · most recent first
 
+[Biases and Limits of AlphaFold Predictions for Non-Globular Proteins](https://doi.org/10.48550/arxiv.2611.24546)
+
+arXiv · 2026-11-18
+
+Authors & citation details
+
+Maria Cristina Aspromonte, Alexander Miguel Monzón, Miguel Angel Andrade-Navarro, Oriol Bárcenas, Viktor Bartošík, Pau Bernadó, Juan Cortés, Zsuzsanna Dosztányi, Gábor Erdős, Isabella C. Felli, Helena Gradišar, San Hadži, Tamás Hegedűs, Tamás Hegedűs, Khalil Joron, Pavel Kadeřávek, Eitan Lerner, Dirk Linke, Pablo Mier, Ana Pantelić, Roberta Pierattelli, Marija Vidović, Metaxia Vlassi, Lukáš Žídek, Silvio C. E. Tosatto
+
+Authorship: coauthor
+
+<https://doi.org/10.48550/arxiv.2611.24546>
+
 [Shedding light on Gaussia Luciferase conformational space using multi-conformation enhanced sampling simulations](https://doi.org/10.64898/2026.09.18.752584)
 
 bioRxiv (Cold Spring Harbor Laboratory) · 2026-09-20
@@ -67,18 +79,6 @@ Carlos Pintado‐Grima, Oriol Bárcenas, Giulio Tesei, F. Emil Thomasen, Kresten
 Authorship: coauthor
 
 <https://doi.org/10.1002/pro.70782>
-
-[Full-Length Molecular Models of Brain-Derived α-Synuclein Fibrils Reveal a Fuzzy-Coat-Mediated Mechanism for Selective Peptide Binding](https://doi.org/10.64898/2026.04.16.718707)
-
-bioRxiv (Cold Spring Harbor Laboratory) · 2026-04-20
-
-Authors & citation details
-
-Carlos Pintado‐Grima, Oriol Bárcenas, Giulio Tesei, F. Emil Thomasen, Kresten Lindorff‐Larsen, Salvador Ventura
-
-Authorship: coauthor
-
-<https://doi.org/10.64898/2026.04.16.718707>
 
 Earlier publications (21)
 
@@ -152,7 +152,7 @@ bioRxiv (Cold Spring Harbor Laboratory) · 2025-12-12
 
 Authors & citation details
 
-Valentín Iglesias, Yunuen Avalos‐Padilla, Oriol Bárcenas, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Valentín Iglesias, Yunuen Avalos‐Padilla, Oriol Bárcenas, Xavier Fernàndez‐Busquets
 
 Authorship: coauthor
 
@@ -188,7 +188,7 @@ Genome biology · 2025-07-08
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor
 
@@ -214,7 +214,7 @@ Computational and Structural Biotechnology Journal · 2024-10-29
 
 Authors & citation details
 
-Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Jan Burdukiewicz
+Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -250,7 +250,7 @@ FEBS Open Bio · 2024-06-14
 
 Authors & citation details
 
-Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Jan Burdukiewicz, Salvador Ventura
+Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor
 
@@ -262,7 +262,7 @@ Nucleic Acids Research · 2024-05-13
 
 Authors & citation details
 
-Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Jan Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
+Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
 
 Authorship: first
 
@@ -272,7 +272,7 @@ Authorship: first
 
 [Expanding the Landscape of Amyloid Sequences with CARs-DB: A Database of Polar Amyloidogenic Peptides from Disordered Proteins](https://doi.org/10.1007/978-1-0716-3441-7_10)
 
-Methods in molecular biology · 2023-09-07
+Methods in molecular biology · 2023-09-08
 
 Authors & citation details
 
@@ -300,7 +300,7 @@ Database · 2023-01-01
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Burdukiewicz, Salvador Ventura
 
 Authorship: coauthor
 
@@ -338,9 +338,9 @@ Computational and Structural Biotechnology Journal · 2022-01-01
 
 Authors & citation details
 
-Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Jan Burdukiewicz
+Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Burdukiewicz
 
-Authorship: first
+Authorship: first, corresponding
 
 <https://doi.org/10.1016/j.csbj.2022.11.043>
 

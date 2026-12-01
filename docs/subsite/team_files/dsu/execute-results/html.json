@@ -1,0 +1,15 @@
+{
+  "hash": "84fec75df8c8e3145776de2f8ddc5477",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Dominika Sułot'\ndescription: 'Academic CV, research experience and publications of Dominika Sułot at BioGenies.'\nbody-classes: researcher-profile\nsidebar: false\nformat:\n  html:\n    grid:\n      sidebar-width: 0px\n      body-width: 1050px\n      margin-width: 220px\n      gutter-width: 1.5rem\nknitr:\n  opts_chunk:\n    out.width: '95%'\n---\n\n\n\n## Conferences, workshops and training\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"cv-conferences\">\n<p class=\"cv-section-note\">2 conference and training events</p>\n<div class=\"conference-events\">\n<article class=\"event-card\">\n<div class=\"event-mark\">\n<span>EYSF</span>\n</div>\n<div class=\"event-content\">\n<p class=\"event-date\">2021-10-21 – 2021-10-22</p>\n<h3>EMBO Young Scientists' Forum (EYSF)</h3>\n<span class=\"record-place\">\n<img class=\"country-flag\" src=\"../fig/flags/pl.svg\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\"/>\nWarsaw, Poland\n</span>\n<details class=\"event-contributions\">\n<summary>Talks, posters &amp; participation (1)</summary>\n<ul>\n<li>\n<span class=\"contribution-type\">Poster</span>\n<p>AmyloGraph: A comprehensive database of amyloid-amyloid interactions</p>\n</li>\n</ul>\n</details>\n</div>\n</article>\n<article class=\"event-card\">\n<div class=\"event-mark\">\n<span>IBID</span>\n</div>\n<div class=\"event-content\">\n<p class=\"event-date\">2018-05-23 – 2018-05-25</p>\n<h3>International Biotech Innovation Days</h3>\n<span class=\"record-place\">\n<img class=\"country-flag\" src=\"../fig/flags/de.svg\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\"/>\nSenftenberg, Germany\n</span>\n<details class=\"event-contributions\">\n<summary>Talks, posters &amp; participation (1)</summary>\n<ul>\n<li>\n<span class=\"contribution-type\">Poster</span>\n<p>Regulation of biofilm growth</p>\n</li>\n</ul>\n</details>\n</div>\n</article>\n</div>\n</div>\n```\n\n:::\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

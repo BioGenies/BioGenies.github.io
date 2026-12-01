@@ -16,7 +16,7 @@ Genome biology · 2025-07-08
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Burdukiewicz, Salvador Ventura
 
 <https://doi.org/10.1186/s13059-025-03668-6>
 

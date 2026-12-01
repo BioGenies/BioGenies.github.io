@@ -1,8 +1,20 @@
 # Jarosław (Jarek) Chilimoniuk
 
-Research profile and academic CV of Jarosław (Jarek) Chilimoniuk: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Jarosław (Jarek) Chilimoniuk at BioGenies.
 
 ![Jarosław (Jarek) Chilimoniuk](../fig/ppl/jc.png)
+
+## Biography
+
+👨‍🔬 I am a passionate researcher with experience in laboratory work 🧪, bioinformatics 🖥️, and administrative tasks 📑. My main focus is on amyloids 🌀, both in vivo 🧬 and in silico 🖥️, as well as data curation 📊 and analysis 📉. I specialize in developing and deploying Shiny apps 📱 for interactive data visualization, making complex biological data more accessible and user-friendly.
+
+🔍 I love exploring new approaches and experimenting with fresh ideas 💡. Trying different methods often gives me a new perspective 👀 on challenges, helping me overcome roadblocks 🚧 and push my research forward.
+
+🌍 I am highly mobile and enjoy working in different countries ✈️. Experiencing how various scientific communities tackle university challenges 🏛️, research struggles 🧑‍🔬, and work culture differences 🤝 gives me valuable insights and broadens my approach to problem-solving.
+
+🎲🎮📚🛹 Board games, computer games, books, and skateboarding? That’s life, that’s love! Whether strategizing over a game, getting lost in a great book, or cruising on my skateboard, I believe in balancing work with the things that bring joy and inspiration.
+
+⚡ With expertise in wet lab experiments 🏺, computational analysis 🤖, and project management 📋, I thrive at the intersection of biology 🧪 and informatics 💻, combining data-driven insights with hands-on scientific exploration. Always eager to learn, innovate, and collaborate 🤝, I am driven by curiosity and a passion for discovery 🚀
 
 ## Contact
 
@@ -590,7 +602,7 @@ Protein Science · 2025-05-19
 
 Authors & citation details
 
-Aleksandra A. Kalitnik, Anna Lassota, Oliwia Polańska, Marlena Gąsior‐Głogowska, Monika Szefczyk, Agnieszka Barbach, Jarosław Chilimoniuk, Izabela Jęśkowiak, Alicja W. Wojciechowska, Jakub Wiktor Wojciechowski, Natalia Szulc, Małgorzata Kotulska, Michał Jan Burdukiewicz
+Aleksandra A. Kalitnik, Anna Lassota, Oliwia Polańska, Marlena Gąsior‐Głogowska, Monika Szefczyk, Agnieszka Barbach, Jarosław Chilimoniuk, Izabela Jęśkowiak, Alicja W. Wojciechowska, Jakub W. Wojciechowski, Natalia Szulc, Małgorzata Kotulska, Michał Burdukiewicz
 
 Authorship: coauthor
 
@@ -602,7 +614,7 @@ Frontiers in Molecular Biosciences · 2025-01-07
 
 Authors & citation details
 
-Patrycja Mojsak, Paulina Samczuk, Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
+Patrycja Mojsak, Paulina Samczuk, Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
 
 Authorship: coauthor
 
@@ -614,9 +626,9 @@ Computational and Structural Biotechnology Journal · 2024-10-29
 
 Authors & citation details
 
-Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Jan Burdukiewicz
+Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Burdukiewicz
 
-Authorship: first
+Authorship: first, corresponding
 
 <https://doi.org/10.1016/j.csbj.2024.10.047>
 
@@ -630,7 +642,7 @@ TrAC Trends in Analytical Chemistry · 2024-06-18
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
+Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
 
 Authorship: coauthor
 
@@ -642,7 +654,7 @@ Computational and Structural Biotechnology Journal · 2024-04-30
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Burdukiewicz
 
 Authorship: first
 
@@ -650,11 +662,11 @@ Authorship: first
 
 [imputomics: web server and R package for missing values imputation in metabolomics data](https://doi.org/10.1093/bioinformatics/btae098)
 
-Bioinformatics · 2024-02-19
+Bioinformatics · 2024-02-20
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Burdukiewicz
 
 Authorship: first
 
@@ -668,7 +680,7 @@ Nucleic Acids Research · 2022-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Natalia Szymańska, Jakub Wiktor Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
+Michał Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Jakub W. Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
 
 Authorship: coauthor
 
@@ -694,7 +706,7 @@ Scientific Reports · 2021-04-26
 
 Authors & citation details
 
-Natalia Szulc, Michał Jan Burdukiewicz, Marlena Gąsior‐Głogowska, Jakub Wiktor Wojciechowski, Jarosław Chilimoniuk, Paweł Mackiewicz, Tomas Šneideris, Vytautas Smirnovas, Małgorzata Kotulska
+Natalia Szulc, Michał Burdukiewicz, Marlena Gąsior‐Głogowska, Jakub W. Wojciechowski, Jarosław Chilimoniuk, Paweł Mackiewicz, Tomas Šneideris, Vytautas Smirnovas, Małgorzata Kotulska
 
 Authorship: coauthor
 
@@ -706,7 +718,7 @@ Annals of Translational Medicine · 2021-04-01
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Burdukiewicz
 
 Authorship: first
 
@@ -720,7 +732,7 @@ International Journal of Molecular Sciences · 2020-06-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
 
 Authorship: coauthor
 
@@ -734,19 +746,19 @@ International Journal of Molecular Sciences · 2018-11-22
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Jarosław Chilimoniuk, Przemysław Gagat, Paweł Mackiewicz
+Michał Burdukiewicz, Piotr Sobczyk, Jarosław Chilimoniuk, Przemysław Gagat, Paweł Mackiewicz
 
 Authorship: coauthor
 
 <https://doi.org/10.3390/ijms19123709>
 
-[PhyMet 2 : a database and toolkit for phylogenetic and metabolic analyses of methanogens](https://doi.org/10.1111/1758-2229.12648)
+[PhyMet 2: a database and toolkit for phylogenetic and metabolic analyses of methanogens](https://doi.org/10.1111/1758-2229.12648)
 
-Environmental Microbiology Reports · 2018-04-06
+Environmental Microbiology Reports · 2018-05-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Przemysław Gagat, Sławomir Jan Jabłoński, Jarosław Chilimoniuk, Michał Gaworski, Paweł Mackiewicz, Marcin Łukaszewicz
+Michał Burdukiewicz, Przemysław Gagat, Sławomir Jan Jabłoński, Jarosław Chilimoniuk, Michał Gaworski, Paweł Mackiewicz, Marcin Łukaszewicz
 
 Authorship: coauthor
 

@@ -20,7 +20,7 @@ Current Opinion in Structural Biology · 2026-07-21
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Michał Burdukiewicz, Salvador Ventura
 
 <https://doi.org/10.1016/j.sbi.2026.103341>
 
@@ -40,7 +40,7 @@ Microbiome · 2026-03-28
 
 Authors & citation details
 
-Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Jan Burdukiewicz, Mark D. Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
+Rafał Kolenda, Marwa M. Hassan, Ainhoa Arrieta-Gisasola, Rebecca Ansorge, Katarzyna Sidorczuk, Luke Acton, Gaetan J. A. Thilliez, Dave Baker, Michał Burdukiewicz, Mark Stares, Hilary P. Browne, Gwénaëlle Le Gall, Mark P. Stevens, Trevor D. Lawley, Andreas J. Bäumler, Roberto La Ragione, Falk Hildebrand, Robert A. Kingsley
 
 <https://doi.org/10.1186/s40168-025-02322-4>
 
@@ -50,7 +50,7 @@ Bioinformatics · 2026-02-28
 
 Authors & citation details
 
-Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Jan Burdukiewicz
+Weronika Puchała, Krystyna Grzesiak, Dominik Rafacz, Michał Kistowski, Jochem H. Smit, Julien Marcoux, Michał Dadlez, Michał Burdukiewicz
 
 <https://doi.org/10.1093/bioinformatics/btag128>
 
@@ -60,7 +60,7 @@ Nucleic Acids Research · 2025-11-17
 
 Authors & citation details
 
-María Victoria Nugnes, Kamel Eddine Adel Bouhraoua, Mehdi Zoubiri, Rita Pancsa, Erzsébet Fichó, Alexander Miguel Monzón, Ana M. Melo, Edoardo Salladini, Emanuela Leonardi, Federica Quaglia, Hamidreza Ghafouri, Emilie Pasche, Patrick Ruch, László Dobson, Marco Schiavina, Trinidad de los Ángeles Cordero Gil, Zsófia E. Kálmán, Ximena Aixa Castro, Valentín Iglesias, István Reményi, Mahta Mehdiabadi, Zsuzsanna Dosztányi, Péter Tompa, Damiano Piovesan, Silvio C. E. Tosatto, Maria Cristina Aspromonte
+María Victoria Nugnes, Kamel Eddine Adel Bouhraoua, Mehdi Zoubiri, Rita Pancsa, Erzsébet Fichó, Alexander Miguel Monzón, Ana M. Melo, Edoardo Salladini, Emanuela Leonardi, Federica Quaglia, Hamidreza Ghafouri, Emilie Pasche, Patrick Ruch, László Dobson, Marco Schiavina, Trinidad de los Ángeles Cordero Gil, Zsófia E. Kálmán, Ximena Aixa Castro, Valentín Iglesias, István Reményi, Mahta Mehdiabadi, Gábor Erdős, Zsuzsanna Dosztányi, Péter Tompa, Damiano Piovesan, Silvio C. E. Tosatto, Maria Cristina Aspromonte
 
 <https://doi.org/10.1093/nar/gkaf1175>
 
@@ -70,7 +70,7 @@ Genome biology · 2025-07-08
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Michał Burdukiewicz, Salvador Ventura
 
 <https://doi.org/10.1186/s13059-025-03668-6>
 
@@ -80,7 +80,7 @@ Protein Science · 2025-05-19
 
 Authors & citation details
 
-Aleksandra A. Kalitnik, Anna Lassota, Oliwia Polańska, Marlena Gąsior‐Głogowska, Monika Szefczyk, Agnieszka Barbach, Jarosław Chilimoniuk, Izabela Jęśkowiak, Alicja W. Wojciechowska, Jakub Wiktor Wojciechowski, Natalia Szulc, Małgorzata Kotulska, Michał Jan Burdukiewicz
+Aleksandra A. Kalitnik, Anna Lassota, Oliwia Polańska, Marlena Gąsior‐Głogowska, Monika Szefczyk, Agnieszka Barbach, Jarosław Chilimoniuk, Izabela Jęśkowiak, Alicja W. Wojciechowska, Jakub W. Wojciechowski, Natalia Szulc, Małgorzata Kotulska, Michał Burdukiewicz
 
 <https://doi.org/10.1002/pro.70151>
 
@@ -90,7 +90,7 @@ Journal of Proteome Research · 2025-03-19
 
 Authors & citation details
 
-Weronika Puchała, Michał Kistowski, Lilia Zhukova, Michał Jan Burdukiewicz, Michał Dadlez
+Weronika Puchała, Michał Kistowski, Lilia Zhukova, Michał Burdukiewicz, Michał Dadlez
 
 <https://doi.org/10.1021/acs.jproteome.4c00700>
 
@@ -100,7 +100,7 @@ Frontiers in Molecular Biosciences · 2025-01-07
 
 Authors & citation details
 
-Patrycja Mojsak, Paulina Samczuk, Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
+Patrycja Mojsak, Paulina Samczuk, Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Karolina Pietrowska, Anna Niemcunowicz‐Janica, Adam Jacek Kretowski, Michał Ciborowski, Michał Szeremeta
 
 <https://doi.org/10.3389/fmolb.2024.1400622>
 
@@ -120,7 +120,7 @@ Computational and Structural Biotechnology Journal · 2024-10-29
 
 Authors & citation details
 
-Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Jan Burdukiewicz
+Valentín Iglesias, Jarosław Chilimoniuk, Carlos Pintado‐Grima, Oriol Bárcenas, Salvador Ventura, Michał Burdukiewicz
 
 <https://doi.org/10.1016/j.csbj.2024.10.047>
 
@@ -130,7 +130,7 @@ Pharmaceutics · 2024-09-30
 
 Authors & citation details
 
-Claudia Camarero-Hoyos, Yunuen Avalos‐Padilla, Antonino Nicolò Fallica, Lucía Román-Álamo, Miriam Ramírez, Marc Orozco-Quer, Inga Sidén‐Kiamos, Valentín Iglesias, Benigno Crespo, Sara Viera, David Andreu, Elena Sulleiro, Francesc Zarzuela, Nerea Urtasun, Sandra Pérez‐Torras, Marçal Pastor‐Anglada, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Claudia Camarero-Hoyos, Yunuen Avalos‐Padilla, Antonino Nicolò Fallica, Lucía Román-Álamo, Miriam Ramírez, Marc Orozco-Quer, Inga Sidén‐Kiamos, Valentín Iglesias, Benigno Crespo, Sara Viera, David Andreu, Elena Sulleiro, Francesc Zarzuela, Nerea Urtasun, Sandra Pérez‐Torras, Marçal Pastor‐Anglada, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets
 
 <https://doi.org/10.3390/pharmaceutics16101290>
 
@@ -150,7 +150,7 @@ TrAC Trends in Analytical Chemistry · 2024-06-18
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
+Michał Burdukiewicz, Jarosław Chilimoniuk, Krystyna Grzesiak, Adam Jacek Kretowski, Michał Ciborowski
 
 <https://doi.org/10.1016/j.trac.2024.117819>
 
@@ -160,7 +160,7 @@ BMC Genomics · 2024-06-17
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Michał Jan Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
+Katarzyna Sidorczuk, Michał Burdukiewicz, Joachim Fritscher, Robert A. Kingsley, Peter Schierack, Falk Hildebrand, Rafał Kolenda
 
 <https://doi.org/10.1186/s12864-024-10525-6>
 
@@ -170,7 +170,7 @@ FEBS Open Bio · 2024-06-14
 
 Authors & citation details
 
-Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Jan Burdukiewicz, Salvador Ventura
+Valentín Iglesias, Oriol Bárcenas, Carlos Pintado‐Grima, Michał Burdukiewicz, Salvador Ventura
 
 <https://doi.org/10.1002/2211-5463.13847>
 
@@ -180,7 +180,7 @@ Nucleic Acids Research · 2024-05-13
 
 Authors & citation details
 
-Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Jan Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
+Oriol Bárcenas, Mateusz Zalewski, Valentín Iglesias, Carlos Pintado‐Grima, Grzegorz Firlik, Michał Burdukiewicz, Sebastian Kmiecik, Salvador Ventura
 
 <https://doi.org/10.1093/nar/gkae382>
 
@@ -190,7 +190,7 @@ Computational and Structural Biotechnology Journal · 2024-04-30
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Anna Erol, Stefan Rödiger, Michał Burdukiewicz
 
 <https://doi.org/10.1016/j.csbj.2024.04.061>
 
@@ -200,17 +200,17 @@ Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy · 2024-03-06
 
 Authors & citation details
 
-Natalia Szulc, Marlena Gąsior‐Głogowska, P. Żyłka, Monika Szefczyk, Jakub Wiktor Wojciechowski, Andrzej Marek Żak, Witold Dyrka, Aleksandra Kaczorowska, Michał Jan Burdukiewicz, Mounir Tarek, Małgorzata Kotulska
+Natalia Szulc, Marlena Gąsior‐Głogowska, P. Żyłka, Monika Szefczyk, Jakub W. Wojciechowski, Andrzej Marek Żak, Witold Dyrka, Aleksandra Kaczorowska, Michał Burdukiewicz, Mounir Tarek, Małgorzata Kotulska
 
 <https://doi.org/10.1016/j.saa.2024.124094>
 
 [imputomics: web server and R package for missing values imputation in metabolomics data](https://doi.org/10.1093/bioinformatics/btae098)
 
-Bioinformatics · 2024-02-19
+Bioinformatics · 2024-02-20
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Krystyna Grzesiak, Jakub Kała, Dominik Nowakowski, Adam Jacek Kretowski, Rafał Kolenda, Michał Ciborowski, Michał Burdukiewicz
 
 <https://doi.org/10.1093/bioinformatics/btae098>
 
@@ -220,7 +220,7 @@ Antimicrobial Agents and Chemotherapy · 2024-02-13
 
 Authors & citation details
 
-Lucía Román-Álamo, Yunuen Avalos‐Padilla, Valentín Iglesias, Luís Rivas, Roser Fisa, Cristina Riera, David Andreu, Carlos Pintado‐Grima, Salvador Ventura, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Lucía Román-Álamo, Yunuen Avalos‐Padilla, Valentín Iglesias, Luís Rivas, Roser Fisa, Cristina Riera, David Andreu, Carlos Pintado‐Grima, Salvador Ventura, Elsa M. Arce, Diego Muñoz‐Torrero, Xavier Fernàndez‐Busquets
 
 <https://doi.org/10.1128/aac.01127-23>
 
@@ -230,7 +230,7 @@ Nucleic Acids Research · 2023-10-28
 
 Authors & citation details
 
-Aleksandra Elzbieta Badaczewska-Dawid, Carlos Pintado‐Grima, Javier García‐Pardo, Michał Jan Burdukiewicz, Valentín Iglesias, Sebastian Kmiecik, Salvador Ventura
+Aleksandra Elzbieta Badaczewska-Dawid, Carlos Pintado‐Grima, Javier García‐Pardo, Michał Burdukiewicz, Valentín Iglesias, Sebastian Kmiecik, Salvador Ventura
 
 <https://doi.org/10.1093/nar/gkad942>
 
@@ -250,7 +250,7 @@ Scientific Reports · 2023-05-24
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Jakub Kała, Henrik Nielsen, Filip Pietluch, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Jakub Kała, Henrik Nielsen, Filip Pietluch, Paweł Mackiewicz, Michał Burdukiewicz
 
 <https://doi.org/10.1038/s41598-023-35296-0>
 
@@ -260,7 +260,7 @@ Microbial Genomics · 2023-04-27
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Jan Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
+Katarzyna Sidorczuk, Adrianna Aleksandrowicz, Michał Burdukiewicz, Robert A. Kingsley, Rafał Kolenda
 
 <https://doi.org/10.1099/mgen.0.000999>
 
@@ -270,7 +270,7 @@ Scientific Visualization · 2023-04-01
 
 Authors & citation details
 
-Jan Sawicki, Michał Jan Burdukiewicz
+Jan Sawicki, Michał Burdukiewicz
 
 <https://doi.org/10.26583/sv.15.1.11>
 
@@ -300,7 +300,7 @@ International Journal of Molecular Sciences · 2023-01-02
 
 Authors & citation details
 
-Przemysław Gagat, Anna Duda-Madej, Michał Ostrówka, Filip Pietluch, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Przemysław Gagat, Anna Duda-Madej, Michał Ostrówka, Filip Pietluch, Paweł Mackiewicz, Michał Burdukiewicz
 
 <https://doi.org/10.3390/ijms24010804>
 
@@ -310,7 +310,7 @@ Database · 2023-01-01
 
 Authors & citation details
 
-Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Jan Burdukiewicz, Salvador Ventura
+Carlos Pintado‐Grima, Oriol Bárcenas, Valentín Iglesias, Jaime Santos, Zoe Manglano-Artuñedo, Irantzu Pallarès, Michał Burdukiewicz, Salvador Ventura
 
 <https://doi.org/10.1093/database/baad084>
 
@@ -320,7 +320,7 @@ Pharmaceutics · 2022-11-19
 
 Authors & citation details
 
-Carlota Roca, Yunuen Avalos‐Padilla, Beatriz Prieto‐Simón, Valentín Iglesias, Miriam Ramírez, Santıago Imperial, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Carlota Roca, Yunuen Avalos‐Padilla, Beatriz Prieto‐Simón, Valentín Iglesias, Miriam Ramírez, Santıago Imperial, Xavier Fernàndez‐Busquets
 
 <https://doi.org/10.3390/pharmaceutics14112515>
 
@@ -330,7 +330,7 @@ Nucleic Acids Research · 2022-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Natalia Szymańska, Jakub Wiktor Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
+Michał Burdukiewicz, Dominik Rafacz, Agnieszka Barbach, Laura Bąkała, Anna Lassota, Jakub Stecko, Natalia Szymańska, Natalia Szymańska, Jakub W. Wojciechowski, Dominika Kozakiewicz, Natalia Szulc, Jarosław Chilimoniuk, Izabela Jęśkowiak, Marlena Gąsior‐Głogowska, Małgorzata Kotulska
 
 <https://doi.org/10.1093/nar/gkac882>
 
@@ -340,7 +340,7 @@ Briefings in Bioinformatics · 2022-08-21
 
 Authors & citation details
 
-Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Jan Burdukiewicz
+Katarzyna Sidorczuk, Przemysław Gagat, Filip Pietluch, Jakub Kała, Dominik Rafacz, Laura Bąkała, Jadwiga Słowik, Rafał Kolenda, Stefan Rödiger, Legana C H W Fingerhut, Ira Cooke, Paweł Mackiewicz, Michał Burdukiewicz
 
 <https://doi.org/10.1093/bib/bbac343>
 
@@ -350,7 +350,7 @@ The Journal of Open Source Software · 2022-08-21
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Благодатских Константин Александрович, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Dominik Rafacz, Konstantin А. Blagodatskikh, Stefan Rödiger
 
 <https://doi.org/10.21105/joss.04407>
 
@@ -360,9 +360,19 @@ Pharmaceutics · 2022-06-22
 
 Authors & citation details
 
-Arnau Biosca, Miriam Ramírez, Àlex Gomez‐Gómez, Aritz Lafuente, Valentín Iglesias, Óscar J. Pozo, Santıago Imperial, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Arnau Biosca, Miriam Ramírez, Àlex Gomez‐Gómez, Aritz Lafuente, Valentín Iglesias, Óscar J. Pozo, Santıago Imperial, Xavier Fernàndez‐Busquets
 
 <https://doi.org/10.3390/pharmaceutics14071320>
+
+[Prediction of the Effect of pH on the Aggregation and Conditional Folding of Intrinsically Disordered Proteins with SolupHred and DispHred](https://doi.org/10.1007/978-1-0716-2095-3_8)
+
+Methods in molecular biology · 2022-05-05
+
+Authors & citation details
+
+Valentín Iglesias, Carlos Pintado‐Grima, Jaime Santos, Marc Fornt‐Suñé, Salvador Ventura
+
+<https://doi.org/10.1007/978-1-0716-2095-3_8>
 
 [Intracellular Protein S-Nitrosylation—A Cells Response to Extracellular S100B and RAGE Receptor](https://doi.org/10.3390/biom12050613)
 
@@ -370,9 +380,19 @@ Biomolecules · 2022-04-20
 
 Authors & citation details
 
-Monika Zaręba-Kozioł, Michał Jan Burdukiewicz, Aleksandra Wysłouch‐Cieszyńska
+Monika Zaręba-Kozioł, Michał Burdukiewicz, Aleksandra Wysłouch‐Cieszyńska
 
 <https://doi.org/10.3390/biom12050613>
+
+[A3D 2.0 Update for the Prediction and Optimization of Protein Solubility](https://doi.org/10.1007/978-1-0716-1859-2_3)
+
+Methods in molecular biology · 2022-01-28
+
+Authors & citation details
+
+Jordi Pujols, Valentín Iglesias, Jaime Santos, Sebastian Kmiecik, Salvador Ventura
+
+<https://doi.org/10.1007/978-1-0716-1859-2_3>
 
 [Adhesion of Enteropathogenic, Enterotoxigenic, and Commensal Escherichia coli to the Major Zymogen Granule Membrane Glycoprotein 2](https://doi.org/10.1128/aem.02279-21)
 
@@ -390,29 +410,9 @@ Computational and Structural Biotechnology Journal · 2022-01-01
 
 Authors & citation details
 
-Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Jan Burdukiewicz
+Oriol Bárcenas, Carlos Pintado‐Grima, Katarzyna Sidorczuk, Felix Teufel, Henrik Nielsen, Salvador Ventura, Michał Burdukiewicz
 
 <https://doi.org/10.1016/j.csbj.2022.11.043>
-
-[A3D 2.0 Update for the Prediction and Optimization of Protein Solubility](https://doi.org/10.1007/978-1-0716-1859-2_3)
-
-Methods in molecular biology · 2022-01-01
-
-Authors & citation details
-
-Jordi Pujols, Valentín Iglesias, Jaime Santos, Sebastian Kmiecik, Salvador Ventura
-
-<https://doi.org/10.1007/978-1-0716-1859-2_3>
-
-[Prediction of the Effect of pH on the Aggregation and Conditional Folding of Intrinsically Disordered Proteins with SolupHred and DispHred](https://doi.org/10.1007/978-1-0716-2095-3_8)
-
-Methods in molecular biology · 2022-01-01
-
-Authors & citation details
-
-Valentín Iglesias, Carlos Pintado‐Grima, Jaime Santos, Marc Fornt‐Suñé, Salvador Ventura
-
-<https://doi.org/10.1007/978-1-0716-2095-3_8>
 
 [Genome placement of alpha-haemolysin cluster is associated with alpha-haemolysin sequence variation, adhesin and iron acquisition factor profile of Escherichia coli](https://doi.org/10.1099/mgen.0.000743)
 
@@ -420,9 +420,19 @@ Microbial Genomics · 2021-12-23
 
 Authors & citation details
 
-Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Katarzyna Sidorczuk, Mateusz Noszka, Adrianna Aleksandrowicz, Muhammad Moman Khan, Michał Burdukiewicz, Peter Schierack
 
 <https://doi.org/10.1099/mgen.0.000743>
+
+[DisProt in 2022: improved quality and accessibility of protein intrinsic disorder annotation](https://doi.org/10.1093/nar/gkab1082)
+
+Nucleic Acids Research · 2021-11-25
+
+Authors & citation details
+
+Federica Quaglia, Bálint Mészáros, Edoardo Salladini, András Hatos, Rita Pancsa, Lucia Beatriz Chemes, Mátyás Pajkos, Tamás Lázár, Samuel Peña‐Díaz, Jaime Santos, Veronika Ács, Nazanin Farahi, Erzsébet Fichó, Maria Cristina Aspromonte, Claudio Bassot, Anastasia Chasapi, Norman E. Davey, Radoslav Davidović, László Dobson, Arne Elofsson, Gábor Erdős, Pascale Gaudet, Michelle Gwinn Giglio, Juliana Glavina, Javier Iserte, Valentín Iglesias, Zsófia E. Kálmán, Matteo Lambrughi, Emanuela Leonardi, Sonia Longhi, Sandra Macedo‐Ribeiro, Emiliano Maiani, Julia Marchetti, Cristina Marino‐Buslje, Attila Mészáros, Alexander Miguel Monzón, Giovanni Minervini, Suvarna Nadendla, Juliet F. Nilsson, Marián Novotný, Christos Ouzounis, Nicolás Palópoli, Elena Papaleo, Pedro José Barbosa Pereira, Gabriele Pozzati, Vasilis J. Promponas, Jordi Pujols, Alma Carolina Sánchez-Rocha, Martin Salas, Luciana Rodriguez Sawicki, Éva Schád, Aditi Shenoy, Tamás Szaniszló, Konstantinos D. Tsirigos, Nevena Veljković, Gustavo D. Parisi, Salvador Ventura, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
+
+<https://doi.org/10.1093/nar/gkab1082>
 
 [DispHScan: A Multi-Sequence Web Tool for Predicting Protein Disorder as a Function of pH](https://doi.org/10.3390/biom11111596)
 
@@ -434,16 +444,6 @@ Carlos Pintado‐Grima, Valentín Iglesias, Jaime Santos, Vladimir Nikolaevich U
 
 <https://doi.org/10.3390/biom11111596>
 
-[DisProt in 2022: improved quality and accessibility of protein intrinsic disorder annotation](https://doi.org/10.1093/nar/gkab1082)
-
-Nucleic Acids Research · 2021-10-20
-
-Authors & citation details
-
-Federica Quaglia, Bálint Mészáros, Edoardo Salladini, András Hatos, Rita Pancsa, Lucia Beatriz Chemes, Mátyás Pajkos, Tamás Lázár, Samuel Peña‐Díaz, Jaime Santos, Veronika Ács, Nazanin Farahi, Erzsébet Fichó, Maria Cristina Aspromonte, Claudio Bassot, Anastasia Chasapi, Norman E. Davey, Radoslav S. Davidović, László Dobson, Arne Elofsson, Gábor Erdős, Pascale Gaudet, Michelle Gwinn Giglio, Juliana Glavina, Javier Iserte, Valentín Iglesias, Zsófia E. Kálmán, Matteo Lambrughi, Emanuela Leonardi, Sonia Longhi, Sandra Macedo‐Ribeiro, Emiliano Maiani, Julia Marchetti, Cristina Marino‐Buslje, Attila Mészáros, Alexander Miguel Monzón, Giovanni Minervini, Suvarna Nadendla, Juliet F. Nilsson, Marián Novotný, Christos A. Ouzounis, Nicolás Palópoli, Elena Papaleo, Pedro José Barbosa Pereira, Gabriele Pozzati, Vasilis J. Promponas, Jordi Pujols, Alma Carolina Sánchez-Rocha, Martin Salas, Luciana Rodriguez Sawicki, Éva Schád, Aditi Shenoy, Tamás Szaniszló, Konstantinos D. Tsirigos, Nevena Veljković, Gustavo D. Parisi, Salvador Ventura, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
-
-<https://doi.org/10.1093/nar/gkab1082>
-
 [SGnn: A Web Server for the Prediction of Prion-Like Domains Recruitment to Stress Granules Upon Heat Stress](https://doi.org/10.3389/fmolb.2021.718301)
 
 Frontiers in Molecular Biosciences · 2021-08-18
@@ -454,19 +454,9 @@ Valentín Iglesias, Jaime Santos, Juan Santos-Suárez, Carlos Pintado‐Grima, S
 
 <https://doi.org/10.3389/fmolb.2021.718301>
 
-[Identification of amyloidogenic proteins in the microbiomes of a rat Parkinson's disease model and wild‐type rats](https://doi.org/10.1002/pro.4137)
-
-Protein Science · 2021-06-02
-
-Authors & citation details
-
-Line Friis Bakmann Christensen, Michał Jan Burdukiewicz, Florian‐Alexander Herbst, Henrik Kjeldal, Morten Simonsen Dueholm, Daniel E. Otzen
-
-<https://doi.org/10.1002/pro.4137>
-
 [Prion‐like proteins: from computational approaches to proteome‐wide analysis](https://doi.org/10.1002/2211-5463.13213)
 
-FEBS Open Bio · 2021-05-31
+FEBS Open Bio · 2021-06-17
 
 Authors & citation details
 
@@ -474,13 +464,23 @@ Marcos Gil-García, Valentín Iglesias, Irantzu Pallarès, Salvador Ventura
 
 <https://doi.org/10.1002/2211-5463.13213>
 
+[Identification of amyloidogenic proteins in the microbiomes of a rat Parkinson's disease model and wild‐type rats](https://doi.org/10.1002/pro.4137)
+
+Protein Science · 2021-06-09
+
+Authors & citation details
+
+Line Friis Bakmann Christensen, Michał Burdukiewicz, Florian‐Alexander Herbst, Henrik Kjeldal, Morten Simonsen Dueholm, Daniel E. Otzen
+
+<https://doi.org/10.1002/pro.4137>
+
 [Variability of Amyloid Propensity in Imperfect Repeats of CsgA Protein of Salmonella enterica and Escherichia coli](https://doi.org/10.3390/ijms22105127)
 
 International Journal of Molecular Sciences · 2021-05-12
 
 Authors & citation details
 
-Natalia Szulc, Marlena Gąsior‐Głogowska, Jakub Wiktor Wojciechowski, Monika Szefczyk, Andrzej Marek Żak, Michał Jan Burdukiewicz, Małgorzata Kotulska
+Natalia Szulc, Marlena Gąsior‐Głogowska, Jakub W. Wojciechowski, Monika Szefczyk, Andrzej Marek Żak, Michał Burdukiewicz, Małgorzata Kotulska
 
 <https://doi.org/10.3390/ijms22105127>
 
@@ -490,7 +490,7 @@ Scientific Reports · 2021-04-26
 
 Authors & citation details
 
-Natalia Szulc, Michał Jan Burdukiewicz, Marlena Gąsior‐Głogowska, Jakub Wiktor Wojciechowski, Jarosław Chilimoniuk, Paweł Mackiewicz, Tomas Šneideris, Vytautas Smirnovas, Małgorzata Kotulska
+Natalia Szulc, Michał Burdukiewicz, Marlena Gąsior‐Głogowska, Jakub W. Wojciechowski, Jarosław Chilimoniuk, Paweł Mackiewicz, Tomas Šneideris, Vytautas Smirnovas, Małgorzata Kotulska
 
 <https://doi.org/10.1038/s41598-021-86530-6>
 
@@ -500,7 +500,7 @@ Nature Methods · 2021-04-19
 
 Authors & citation details
 
-Marco Necci, Damiano Piovesan, Md Tamjidul Hoque, Ian Walsh, Sumaiya Iqbal, Michele Vendruscolo, Pietro Sormanni, Chen Wang, Daniele Raimondi, Ronesh Sharma, Yaoqi Zhou, Thomas Litfin, Oxana V. Galzitskaya, Wim Vranken, Björn Wallner, Claudio Mirabello, Nawar Malhis, Zsuzsanna Dosztányi, Bálint Mészáros, Jianzhao Gao, Kui Wang, Gang Hu, Zhonghua Wu, Zhonghua Wu, Alok K. Sharma, Alok K. Sharma, Jack Hanson, Kuldip K. Paliwal, Isabelle Callebaut, Tristan Bitard‐Feildel, Gabriele Orlando, Zhenling Peng, Jinbo Xu, Sheng Wang, Sheng Wang, Sheng Wang, David T. Jones, David T. Jones, Domenico Cozzetto, Jing Ru Yan, Jing Ru Yan, Jörg A. Gsponer, Jianlin Jack Cheng, Tianqi Wu, Tianqi Wu, Lukasz Kurgan, Vasilis J. Promponas, Stella Tamana, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Anastasia Chasapi, Christos A. Ouzounis, A. Keith Dunker, Andrey V. Kajava, Jeremy Y. Leclercq, Burcu Aykaç Fas, Matteo Lambrughi, Emiliano Maiani, Elena Papaleo, Lucia Beatriz Chemes, Nicolás S. González Foutel, Valentín Iglesias, Jordi Pujols, Salvador Ventura, Nicolás Palópoli, Gustavo D. Parisi, Claudio Bassot, Arne Elofsson, John Lamb, Marco Salvatore, András Hatos, Alexander Miguel Monzón, Martina Bevilacqua, Ivan Mičetić, Giovanni Minervini, Lisanna Paladin, Federica Quaglia, Emanuela Leonardi, Norman E. Davey, Tamás Horváth, Nikoletta Murvai, Rita Pancsa, Éva Schád, Beáta Szabó, Ágnes Tantos, Sandra Macedo‐Ribeiro, José A. Manso, Pedro José Barbosa Pereira, Radoslav S. Davidović, Nevena Veljković, Mátyás Pajkos, Tamás Szaniszló, Mainak Guharoy, Tamás Lázár, Péter Tompa, Silvio C. E. Tosatto
+Marco Necci, Damiano Piovesan, Md Tamjidul Hoque, Ian Walsh, Sumaiya Iqbal, Michele Vendruscolo, Pietro Sormanni, Chen Wang, Daniele Raimondi, Ronesh Sharma, Yaoqi Zhou, Thomas Litfin, Oxana V. Galzitskaya, Wim Vranken, Björn Wallner, Claudio Mirabello, Nawar Malhis, Zsuzsanna Dosztányi, Gábor Erdős, Bálint Mészáros, Jianzhao Gao, Kui Wang, Gang Hu, Zhonghua Wu, Alok K. Sharma, Jack Hanson, Kuldip K. Paliwal, Isabelle Callebaut, Tristan Bitard‐Feildel, Gabriele Orlando, Zhenling Peng, Jinbo Xu, Sheng Wang, David T. Jones, Domenico Cozzetto, Jing Ru Yan, Joerg Gsponer, Jianlin Cheng, Tianqi Wu, Tianqi Wu, Lukasz Kurgan, Vasilis J. Promponas, Stella Tamana, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Anastasia Chasapi, Christos Ouzounis, A. Keith Dunker, Andrey V. Kajava, Jeremy Y. Leclercq, Burcu Aykaç Fas, Matteo Lambrughi, Emiliano Maiani, Elena Papaleo, Lucia Beatriz Chemes, Lucía Álvarez, Nicolás S. González Foutel, Valentín Iglesias, Jordi Pujols, Salvador Ventura, Nicolás Palópoli, Gustavo D. Parisi, Claudio Bassot, Arne Elofsson, John Lamb, Marco Salvatore, András Hatos, Alexander Miguel Monzón, Martina Bevilacqua, Ivan Mičetić, Giovanni Minervini, Lisanna Paladin, Federica Quaglia, Emanuela Leonardi, Norman E. Davey, Tamás Horváth, Nikoletta Murvai, Rita Pancsa, Éva Schád, Beáta Szabó, Ágnes Tantos, Sandra Macedo‐Ribeiro, José A. Manso, Pedro José Barbosa Pereira, Radoslav Davidović, Nevena Veljković, Mátyás Pajkos, Tamás Szaniszló, Mainak Guharoy, Tamás Lázár, Péter Tompa, Silvio C. E. Tosatto
 
 <https://doi.org/10.1038/s41592-021-01117-3>
 
@@ -510,7 +510,7 @@ Annals of Translational Medicine · 2021-04-01
 
 Authors & citation details
 
-Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Jan Burdukiewicz
+Jarosław Chilimoniuk, Alicja Gosiewska, Jadwiga Słowik, Romano Weiss, Peter Markus Deckert, Stefan Rödiger, Michał Burdukiewicz
 
 <https://doi.org/10.21037/atm-20-6363>
 
@@ -530,7 +530,7 @@ Journal of Proteome Research · 2021-03-04
 
 Authors & citation details
 
-Pieter Verschaffelt, Tim Van Den Bossche, Wassim Gabriel, Michał Jan Burdukiewicz, Alessio Soggiù, Lennart Martens, Lennart Martens, Bernhard Y. Renard, Henning Schiebenhoefer, Bart Mesuere
+Pieter Verschaffelt, Tim Van Den Bossche, Wassim Gabriel, Michał Burdukiewicz, Alessio Soggiù, Lennart Martens, Bernhard Y. Renard, Henning Schiebenhoefer, Bart Mesuere
 
 <https://doi.org/10.1021/acs.jproteome.0c00926>
 
@@ -550,7 +550,7 @@ Frontiers in Molecular Neuroscience · 2020-11-27
 
 Authors & citation details
 
-Pedro Miguel Martins, Susanna Navarro, Alexandra Silva, Maria Filipa Pinto, Zsuzsa Sárkány, Francisco Figueiredo, Pedro José Barbosa Pereira, Francisca Pinheiro, Zuzana Bednáriková, Michał Jan Burdukiewicz, Oxana V. Galzitskaya, Zuzana Gažová, Cláudio M. Gomes, Annalisa Pastore, Louise C. Serpell, Rostislav Škrabana, Vytautas Smirnovas, Mantas Žiaunys, Daniel E. Otzen, Salvador Ventura, Sandra Macedo‐Ribeiro
+Pedro Miguel Martins, Susanna Navarro, Alexandra Silva, Maria Filipa Pinto, Zsuzsa Sárkány, Francisco Figueiredo, Pedro José Barbosa Pereira, Francisca Pinheiro, Zuzana Bednáriková, Michał Burdukiewicz, Oxana V. Galzitskaya, Zuzana Gažová, Cláudio M. Gomes, Annalisa Pastore, Louise C. Serpell, Rostislav Škrabana, Vytautas Smirnovas, Mantas Žiaunys, Daniel E. Otzen, Salvador Ventura, Sandra Macedo‐Ribeiro
 
 <https://doi.org/10.3389/fnmol.2020.582488>
 
@@ -560,7 +560,7 @@ Applied and Environmental Microbiology · 2020-11-02
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Adrianna Aleksandrowicz, Aamir Ali, István Szabó, Karsten Tedin, Josefin Bartholdson Scott, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Adrianna Aleksandrowicz, Aamir Ali, István Szabó, Karsten Tedin, Josefin Bartholdson Scott, Peter Schierack
 
 <https://doi.org/10.1128/aem.02177-20>
 
@@ -570,13 +570,13 @@ Pharmaceutics · 2020-10-31
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Laura Bąkała, Jadwiga Słowik, Przemysław Gagat
 
 <https://doi.org/10.3390/pharmaceutics12111045>
 
 [SolupHred: a server to predict the pH-dependent aggregation of intrinsically disordered proteins](https://doi.org/10.1093/bioinformatics/btaa909)
 
-Bioinformatics · 2020-10-09
+Bioinformatics · 2020-10-24
 
 Authors & citation details
 
@@ -594,25 +594,25 @@ Jaime Santos, Valentín Iglesias, Carlos Pintado‐Grima, Juan Santos-Suárez, S
 
 <https://doi.org/10.3390/ijms21165814>
 
+[HaDeX: an R package and web-server for analysis of data from hydrogen–deuterium exchange mass spectrometry experiments](https://doi.org/10.1093/bioinformatics/btaa587)
+
+Bioinformatics · 2020-06-24
+
+Authors & citation details
+
+Weronika Puchała, Michał Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
+
+<https://doi.org/10.1093/bioinformatics/btaa587>
+
 [Proteomic Screening for Prediction and Design of Antimicrobial Peptides with AmpGram](https://doi.org/10.3390/ijms21124310)
 
 International Journal of Molecular Sciences · 2020-06-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
+Michał Burdukiewicz, Katarzyna Sidorczuk, Dominik Rafacz, Filip Pietluch, Jarosław Chilimoniuk, Stefan Rödiger, Przemysław Gagat
 
 <https://doi.org/10.3390/ijms21124310>
-
-[HaDeX: an R package and web-server for analysis of data from hydrogen–deuterium exchange mass spectrometry experiments](https://doi.org/10.1093/bioinformatics/btaa587)
-
-Bioinformatics · 2020-06-16
-
-Authors & citation details
-
-Weronika Puchała, Michał Jan Burdukiewicz, Michał Kistowski, Katarzyna Dąbrowska, Aleksandra Elzbieta Badaczewska-Dawid, Dominik Cysewski, Michał Dadlez
-
-<https://doi.org/10.1093/bioinformatics/btaa587>
 
 [Classification of dead and living microalgae Chlorella vulgaris by bioimage informatics and machine learning](https://doi.org/10.1016/j.algal.2020.101908)
 
@@ -620,7 +620,7 @@ Algal Research · 2020-04-28
 
 Authors & citation details
 
-Ronny Reimann, Michał Jan Burdukiewicz, Peter Schierack, Stefan Rödiger
+Ronny Reimann, Michał Burdukiewicz, Peter Schierack, Stefan Rödiger
 
 <https://doi.org/10.1016/j.algal.2020.101908>
 
@@ -630,7 +630,7 @@ Antimicrobial Agents and Chemotherapy · 2020-04-11
 
 Authors & citation details
 
-Arnau Biosca, Inga Sidén‐Kiamos, Valentín Iglesias, Salvador Ventura, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets
+Arnau Biosca, Inga Sidén‐Kiamos, Valentín Iglesias, Salvador Ventura, Xavier Fernàndez‐Busquets
 
 <https://doi.org/10.1128/aac.02135-19>
 
@@ -640,7 +640,7 @@ Biophysical Journal · 2020-02-01
 
 Authors & citation details
 
-Małgorzata Kotulska, Jakub Wiktor Wojciechowski, Michał Jan Burdukiewicz
+Małgorzata Kotulska, Jakub W. Wojciechowski, Michał Burdukiewicz
 
 <https://doi.org/10.1016/j.bpj.2019.11.225>
 
@@ -674,25 +674,25 @@ Jaime Santos, Valentín Iglesias, Salvador Ventura
 
 <https://doi.org/10.1016/bs.pmbts.2019.11.002>
 
+[DisProt: intrinsic protein disorder annotation in 2020](https://doi.org/10.1093/nar/gkz975)
+
+Nucleic Acids Research · 2019-11-12
+
+Authors & citation details
+
+András Hatos, Alexander Miguel Monzón, Nicolás Palópoli, Lucía Álvarez, Burcu Aykaç Fas, Claudio Bassot, Martina Bevilacqua, Anastasia Chasapi, Lucia Beatriz Chemes, Norman E. Davey, Radoslav Davidović, A. Keith Dunker, Arne Elofsson, Julien Gobeill, Nicolás S. González Foutel, Mainak Guharoy, Tamás Horváth, Valentín Iglesias, Andrey V. Kajava, John Lamb, Matteo Lambrughi, Tamás Lázár, Jeremy Y. Leclercq, Emanuela Leonardi, Sandra Macedo‐Ribeiro, Emiliano Maiani, José A. Manso, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Bálint Mészáros, Ivan Mičetić, Giovanni Minervini, Nikoletta Murvai, Marco Necci, Christos Ouzounis, Mátyás Pajkos, Lisanna Paladin, Rita Pancsa, Elena Papaleo, Gustavo D. Parisi, Emilie Pasche, Vasilis J. Promponas, Jordi Pujols, Federica Quaglia, Patrick Ruch, Marco Salvatore, Éva Schád, Beáta Szabó, Tamás Szaniszló, Stella Tamana, Ágnes Tantos, Nevena Veljković, Salvador Ventura, Wim Vranken, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
+
+<https://doi.org/10.1093/nar/gkz975>
+
 [Simultaneous detection and quantification of DNA and protein biomarkers in spectrum of cardiovascular diseases in a microfluidic microbead chip](https://doi.org/10.1007/s00216-019-02199-x)
 
 Analytical and Bioanalytical Chemistry · 2019-11-01
 
 Authors & citation details
 
-Franziska Dinter, Michał Jan Burdukiewicz, Peter Schierack, Gregory Dame, Stefan Rödiger
+Franziska Dinter, Michał Burdukiewicz, Peter Schierack, Gregory Dame, Stefan Rödiger
 
 <https://doi.org/10.1007/s00216-019-02199-x>
-
-[DisProt: intrinsic protein disorder annotation in 2020](https://doi.org/10.1093/nar/gkz975)
-
-Nucleic Acids Research · 2019-10-12
-
-Authors & citation details
-
-András Hatos, Alexander Miguel Monzón, Nicolás Palópoli, Lucı́a Álvarez, Burcu Aykaç Fas, Claudio Bassot, Martina Bevilacqua, Anastasia Chasapi, Lucia Beatriz Chemes, Norman E. Davey, Radoslav S. Davidović, A. Keith Dunker, Arne Elofsson, Julien Gobeill, Nicolás S. González Foutel, Mainak Guharoy, Tamás Horváth, Valentín Iglesias, Andrey V. Kajava, John Lamb, Matteo Lambrughi, Tamás Lázár, Jeremy Y. Leclercq, Emanuela Leonardi, Sandra Macedo‐Ribeiro, Emiliano Maiani, José A. Manso, Cristina Marino‐Buslje, Elizabeth Martínez‐Pérez, Bálint Mészáros, Ivan Mičetić, Giovanni Minervini, Nikoletta Murvai, Marco Necci, Christos A. Ouzounis, Mátyás Pajkos, Lisanna Paladin, Rita Pancsa, Elena Papaleo, Gustavo D. Parisi, Emilie Pasche, Vasilis J. Promponas, Jordi Pujols, Federica Quaglia, Patrick Ruch, Marco Salvatore, Éva Schád, Beáta Szabó, Tamás Szaniszló, Stella Tamana, Ágnes Tantos, Nevena Veljković, Salvador Ventura, Wim Vranken, Zsuzsanna Dosztányi, Péter Tompa, Silvio C. E. Tosatto, Damiano Piovesan
-
-<https://doi.org/10.1093/nar/gkz975>
 
 [Phylogenetic grouping and biofilm formation of multidrug resistant Escherichia coli isolates from humans, animals and food products in South-West Nigeria](https://doi.org/10.1016/j.sciaf.2019.e00158)
 
@@ -700,7 +700,7 @@ Scientific African · 2019-09-12
 
 Authors & citation details
 
-Olugbenga Adekunle Olowe, Olusolabomi Jose Adefioye, Titilayo Adenike Ajayeoba, Aamir Ali, Michał Jan Burdukiewicz, Stefan Rödiger, Peter Schierack
+Olugbenga Adekunle Olowe, Olusolabomi Jose Adefioye, Titilayo Adenike Ajayeoba, Aamir Ali, Michał Burdukiewicz, Stefan Rödiger, Peter Schierack
 
 <https://doi.org/10.1016/j.sciaf.2019.e00158>
 
@@ -716,13 +716,23 @@ Anita Čarija, Francisca Pinheiro, Valentín Iglesias, Salvador Ventura
 
 [Aggrescan3D (A3D) 2.0: prediction and engineering of protein solubility](https://doi.org/10.1093/nar/gkz321)
 
-Nucleic Acids Research · 2019-04-21
+Nucleic Acids Research · 2019-05-03
 
 Authors & citation details
 
 Valentín Iglesias, Jordi Pujols, Mateusz Kurciński, Sebastian Kmiecik, Salvador Ventura
 
 <https://doi.org/10.1093/nar/gkz321>
+
+[Formation of Cross-Beta Supersecondary Structure by Soft-Amyloid Cores: Strategies for Their Prediction and Characterization](https://doi.org/10.1007/978-1-4939-9161-7_12)
+
+Methods in molecular biology · 2019-04-04
+
+Authors & citation details
+
+M. Rosario Fernández, Irantzu Pallarès, Valentín Iglesias, Jaime Santos, Salvador Ventura
+
+<https://doi.org/10.1007/978-1-4939-9161-7_12>
 
 [In silico Characterization of Human Prion-Like Proteins: Beyond Neurological Diseases](https://doi.org/10.3389/fphys.2019.00314)
 
@@ -736,7 +746,7 @@ Valentín Iglesias, Lisanna Paladin, Teresa Juan-Blanco, Irantzu Pallarès, Patr
 
 [Aggrescan3D standalone package for structure-based prediction of protein aggregation properties](https://doi.org/10.1093/bioinformatics/btz143)
 
-Bioinformatics · 2019-02-27
+Bioinformatics · 2019-03-02
 
 Authors & citation details
 
@@ -754,23 +764,13 @@ Valentín Iglesias, Oscar Conchillo‐Solé, Cristina Batlle, Salvador Ventura
 
 <https://doi.org/10.1186/s12859-019-2601-3>
 
-[Formation of Cross-Beta Supersecondary Structure by Soft-Amyloid Cores: Strategies for Their Prediction and Characterization](https://doi.org/10.1007/978-1-4939-9161-7_12)
-
-Methods in molecular biology · 2019-01-01
-
-Authors & citation details
-
-M. Rosario Fernández, Irantzu Pallarès, Valentín Iglesias, Jaime Santos, Salvador Ventura
-
-<https://doi.org/10.1007/978-1-4939-9161-7_12>
-
 [Prediction of Signal Peptides in Proteins from Malaria Parasites](https://doi.org/10.3390/ijms19123709)
 
 International Journal of Molecular Sciences · 2018-11-22
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Piotr Sobczyk, Jarosław Chilimoniuk, Przemysław Gagat, Paweł Mackiewicz
+Michał Burdukiewicz, Piotr Sobczyk, Jarosław Chilimoniuk, Przemysław Gagat, Paweł Mackiewicz
 
 <https://doi.org/10.3390/ijms19123709>
 
@@ -780,7 +780,7 @@ Biomolecular Detection and Quantification · 2018-10-16
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Благодатских Константин Александрович, Peter Schierack, Stefan Rödiger
+Michał Burdukiewicz, Andrej‐Nikolai Spiess, Konstantin А. Blagodatskikh, Peter Schierack, Stefan Rödiger
 
 <https://doi.org/10.1016/j.bdq.2018.08.001>
 
@@ -790,7 +790,7 @@ Frontiers in Microbiology · 2018-08-22
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Stefan Rödiger, István Szabó, Alexander Böhm, Ulrike Gerber, Dirk Roggenbuck, Peter Schierack
 
 <https://doi.org/10.3389/fmicb.2018.01905>
 
@@ -800,29 +800,39 @@ Frontiers in Microbiology · 2018-08-07
 
 Authors & citation details
 
-Irantzu Pallarès, Natalia Sánchez de Groot, Valentín Iglesias, Ricardo Sant’Anna, Arnau Biosca, Xavier Fernàndez‐Busquets, Xavier Fernàndez‐Busquets, Salvador Ventura
+Irantzu Pallarès, Natalia Sánchez de Groot, Valentín Iglesias, Ricardo Sant’Anna, Arnau Biosca, Xavier Fernàndez‐Busquets, Salvador Ventura
 
 <https://doi.org/10.3389/fmicb.2018.01737>
 
 [Role of recombination and faithfulness to partner in sex chromosome degeneration](https://doi.org/10.1038/s41598-018-27219-1)
 
-Scientific Reports · 2018-06-06
+Scientific Reports · 2018-06-12
 
 Authors & citation details
 
-Dorota Mackiewicz, Michał Jan Burdukiewicz, Paweł Błażej
+Dorota Mackiewicz, Michał Burdukiewicz, Paweł Błażej
 
 <https://doi.org/10.1038/s41598-018-27219-1>
 
-[PhyMet 2 : a database and toolkit for phylogenetic and metabolic analyses of methanogens](https://doi.org/10.1111/1758-2229.12648)
+[PhyMet 2: a database and toolkit for phylogenetic and metabolic analyses of methanogens](https://doi.org/10.1111/1758-2229.12648)
 
-Environmental Microbiology Reports · 2018-04-06
+Environmental Microbiology Reports · 2018-05-17
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Przemysław Gagat, Sławomir Jan Jabłoński, Jarosław Chilimoniuk, Michał Gaworski, Paweł Mackiewicz, Marcin Łukaszewicz
+Michał Burdukiewicz, Przemysław Gagat, Sławomir Jan Jabłoński, Jarosław Chilimoniuk, Michał Gaworski, Paweł Mackiewicz, Marcin Łukaszewicz
 
 <https://doi.org/10.1111/1758-2229.12648>
+
+[Amyloidogenic motifs revealed by n-gram analysis](https://doi.org/10.1038/s41598-017-13210-9)
+
+Scientific Reports · 2017-10-11
+
+Authors & citation details
+
+Michał Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
+
+<https://doi.org/10.1038/s41598-017-13210-9>
 
 [Genotypic and Phenotypic Characteristics Associated with Biofilm Formation by Human Clinical Escherichia coli Isolates of Different Pathotypes](https://doi.org/10.1128/aem.01660-17)
 
@@ -830,23 +840,13 @@ Applied and Environmental Microbiology · 2017-10-06
 
 Authors & citation details
 
-Alexander Böhm, Michał Jan Burdukiewicz, Aamir Ali, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
+Alexander Böhm, Michał Burdukiewicz, Aamir Ali, Dirk Roggenbuck, Stefan Rödiger, Peter Schierack
 
 <https://doi.org/10.1128/aem.01660-17>
 
-[Amyloidogenic motifs revealed by n-gram analysis](https://doi.org/10.1038/s41598-017-13210-9)
-
-Scientific Reports · 2017-10-05
-
-Authors & citation details
-
-Michał Jan Burdukiewicz, Piotr Sobczyk, Stefan Rödiger, Anna Duda-Madej, Paweł Mackiewicz, Małgorzata Kotulska
-
-<https://doi.org/10.1038/s41598-017-13210-9>
-
 [Characterization of Soft Amyloid Cores in Human Prion-Like Proteins](https://doi.org/10.1038/s41598-017-09714-z)
 
-Scientific Reports · 2017-09-15
+Scientific Reports · 2017-09-21
 
 Authors & citation details
 
@@ -856,17 +856,17 @@ Cristina Batlle, Natalia Sánchez de Groot, Valentín Iglesias, Susanna Navarro,
 
 [Enabling reproducible real-time quantitative PCR research: the RDML package](https://doi.org/10.1093/bioinformatics/btx528)
 
-Bioinformatics · 2017-08-24
+Bioinformatics · 2017-08-26
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Andrej‐Nikolai Spiess, Благодатских Константин Александрович
+Stefan Rödiger, Michał Burdukiewicz, Andrej‐Nikolai Spiess, Konstantin А. Blagodatskikh
 
 <https://doi.org/10.1093/bioinformatics/btx528>
 
 [Perfecting prediction of mutational impact on the aggregation propensity of the ALS ‐associated hn RNPA 2 prion‐like protein](https://doi.org/10.1002/1873-3468.12698)
 
-FEBS Letters · 2017-05-25
+FEBS Letters · 2017-06-18
 
 Authors & citation details
 
@@ -876,7 +876,7 @@ Cristina Batlle, M. Rosario Fernández, Valentín Iglesias, Salvador Ventura
 
 [Prion-like proteins and their computational identification in proteomes](https://doi.org/10.1080/14789450.2017.1304214)
 
-Expert Review of Proteomics · 2017-03-08
+Expert Review of Proteomics · 2017-03-20
 
 Authors & citation details
 
@@ -890,7 +890,7 @@ Scientific Reports · 2016-12-13
 
 Authors & citation details
 
-Andrej‐Nikolai Spiess, Stefan Rödiger, Michał Jan Burdukiewicz, Joel Tellinghuisen
+Andrej‐Nikolai Spiess, Stefan Rödiger, Michał Burdukiewicz, Joel Tellinghuisen
 
 <https://doi.org/10.1038/srep38951>
 
@@ -900,7 +900,7 @@ Biomolecular Detection and Quantification · 2016-08-10
 
 Authors & citation details
 
-Michał Jan Burdukiewicz, Stefan Rödiger, Piotr Sobczyk, Mario Menschikowski, Peter Schierack, Paweł Mackiewicz
+Michał Burdukiewicz, Stefan Rödiger, Piotr Sobczyk, Mario Menschikowski, Peter Schierack, Paweł Mackiewicz
 
 <https://doi.org/10.1016/j.bdq.2016.06.004>
 
@@ -940,7 +940,7 @@ Bioinformatics · 2015-04-24
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Peter Schierack
+Stefan Rödiger, Michał Burdukiewicz, Peter Schierack
 
 <https://doi.org/10.1093/bioinformatics/btv205>
 
@@ -950,9 +950,19 @@ Frontiers in Cellular and Infection Microbiology · 2015-03-12
 
 Authors & citation details
 
-Rafał Kolenda, Michał Jan Burdukiewicz, Peter Schierack
+Rafał Kolenda, Michał Burdukiewicz, Peter Schierack
 
 <https://doi.org/10.3389/fcimb.2015.00023>
+
+[Impact of Smoothing on Parameter Estimation in Quantitative DNA Amplification Experiments](https://doi.org/10.1373/clinchem.2014.230656)
+
+Clinical Chemistry · 2015-02-01
+
+Authors & citation details
+
+Andrej‐Nikolai Spiess, Claudia Deutschmann, Michał Burdukiewicz, Peter Schierack, Stefan Rödiger
+
+<https://doi.org/10.1373/clinchem.2014.230656>
 
 [R as an Environment for Reproducible Analysis of DNA Amplification Experiments](https://doi.org/10.32614/rj-2015-011)
 
@@ -960,19 +970,9 @@ The R Journal · 2015-01-01
 
 Authors & citation details
 
-Stefan Rödiger, Michał Jan Burdukiewicz, Благодатских Константин Александрович, Michael Jahn, Peter Schierack
+Stefan Rödiger, Michał Burdukiewicz, Konstantin А. Blagodatskikh, Michael Jahn, Peter Schierack
 
 <https://doi.org/10.32614/rj-2015-011>
-
-[Impact of Smoothing on Parameter Estimation in Quantitative DNA Amplification Experiments](https://doi.org/10.1373/clinchem.2014.230656)
-
-Clinical Chemistry · 2014-12-05
-
-Authors & citation details
-
-Andrej‐Nikolai Spiess, Claudia Deutschmann, Michał Jan Burdukiewicz, Peter Schierack, Stefan Rödiger
-
-<https://doi.org/10.1373/clinchem.2014.230656>
 
 ## Explore the research topics
 

@@ -1,22 +1,11 @@
-source('R/create_ppl_page.R')
+source("R/create_ppl_page.R", local = TRUE)
 
-for (i in team %>% filter(team == "main") %>% .$who) {
-  print(i)
-  temp_df <- team %>% filter(who == i)
-  whois <- i
-  whois_full_name <- temp_df$whois_full_name
-  file_name <- paste0("subsite/team/", temp_df$file_name)
-  
-  create_ppl_page(whois_full_name, whois, file_name)
-}
+profile_dirs <- c(main = "subsite/team", colab = "subsite/colab")
+profiles <- team[team$team %in% names(profile_dirs), ]
 
-
-for (i in team %>% filter(team == "colab") %>% .$who) {
-  print(i)
-  temp_df <- team %>% filter(who == i)
-  whois <- i
-  whois_full_name <- temp_df$whois_full_name
-  file_name <- paste0("subsite/colab/", temp_df$file_name)
-  
-  create_ppl_page(whois_full_name, whois, file_name)
+for (i in seq_len(nrow(profiles))) {
+  profile <- profiles[i, ]
+  message(profile$who)
+  file_name <- file.path(profile_dirs[[profile$team]], profile$file_name)
+  create_ppl_page(profile$whois_full_name, profile$who, file_name)
 }

@@ -1,6 +1,6 @@
 # Joanna (Asia) Pokora
 
-Research profile and academic CV of Joanna Pokora: publications, experience, education and BioGenies news.
+Academic CV, research experience and publications of Joanna (Asia) Pokora at BioGenies.
 
 ![Joanna (Asia) Pokora](../fig/ppl/jp.jpeg)
 
